@@ -10,7 +10,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/privacy"
 }
 
 // Update this date whenever the policy text changes.
-const UPDATED = "2026-09-25";
+const UPDATED = "2026-11-29";
 
 type Section = { title: string; p?: string[]; items?: string[]; p2?: string[] };
 
