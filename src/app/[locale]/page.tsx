@@ -4,6 +4,7 @@ import { use } from "react";
 import { Link } from "@/i18n/navigation";
 import { CONTACT_EMAIL, type ServiceId } from "@/lib/services";
 import { Reveal } from "@/components/Reveal";
+import { AgustinaArt } from "@/components/art/AgustinaArt";
 import { LactaArt, PflegeArt, NightArt } from "@/components/art/Art";
 import { HeroMosaic } from "@/components/art/HeroMosaic";
 import { SERVICE_ART } from "@/components/art/serviceArt";
@@ -21,6 +22,7 @@ const SERVICE_CARDS: { id: ServiceId; Art: React.ComponentType; big: boolean }[]
 
 const PROJECTS = [
   { key: "lacta", name: "Lacta", url: "https://lacta.ro", Art: LactaArt },
+  { key: "agustina", name: "Agustina Flamenco", url: "https://agustinaflamenco.com", Art: AgustinaArt },
   { key: "pflege", name: "Pflege mit Kopf und Herz", url: "https://pflegemitkopfundherz.at", Art: PflegeArt },
 ] as const;
 
