@@ -4,6 +4,7 @@ import { use } from "react";
 import { Link } from "@/i18n/navigation";
 import { CONTACT_EMAIL, type ServiceId } from "@/lib/services";
 import { Reveal } from "@/components/Reveal";
+import { CallBack } from "@/components/CallBack";
 import { AgustinaArt } from "@/components/art/AgustinaArt";
 import { LactaArt, PflegeArt, NightArt } from "@/components/art/Art";
 import { HeroMosaic } from "@/components/art/HeroMosaic";
@@ -182,6 +183,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                 </svg>
                 {CONTACT_EMAIL}
               </a>
+              <CallBack variant="dark" />
             </div>
           </div>
         </div>

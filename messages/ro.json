@@ -27,6 +27,35 @@
     "home": "Pagina principală Hantari",
     "skip": "Sari la conținut"
   },
+  "callback": {
+    "button": "Te sunăm noi",
+    "eyebrow": "Te sunăm",
+    "title": "Hai să vorbim",
+    "intro": "Lasă-ne numărul tău și te sunăm pentru o discuție scurtă, fără obligații, despre proiectul tău.",
+    "name": "Numele tău",
+    "namePlaceholder": "ex. Maria",
+    "phone": "Număr de telefon",
+    "phonePlaceholder": "+40 …",
+    "time": "Când preferi să te sunăm",
+    "morning": "Dimineața",
+    "afternoon": "După-amiaza",
+    "evening": "Seara",
+    "submit": "Sunați-mă",
+    "sending": "Se trimite…",
+    "promise": "Te sunăm în cel mult o zi lucrătoare.",
+    "privacy": "Folosim numărul tău doar ca să te sunăm.",
+    "errorName": "Te rugăm să-ți scrii numele.",
+    "errorPhone": "Te rugăm să scrii un număr de telefon la care te putem suna.",
+    "errorGeneric": "Ceva n-a mers. Încearcă din nou sau scrie-ne la hello@hantari.ro.",
+    "thanks": "Mulțumim!",
+    "thanksName": "Mulțumim, {name}!",
+    "done": "Te sunăm în cel mult o zi lucrătoare. Vorbim curând.",
+    "doneMorning": "Te sunăm în cel mult o zi lucrătoare, dimineața. Vorbim curând.",
+    "doneAfternoon": "Te sunăm în cel mult o zi lucrătoare, după-amiaza. Vorbim curând.",
+    "doneEvening": "Te sunăm în cel mult o zi lucrătoare, seara. Vorbim curând.",
+    "close": "Gata",
+    "closeLabel": "Închide"
+  },
   "services": {
     "apps": {
       "name": "Aplicații web & desktop",
@@ -556,7 +585,9 @@
     "studio": "Studio",
     "contact": "Contact",
     "privacy": "Confidențialitate",
-    "rights": "© {year} Hantari"
+    "rights": "© {year} Hantari",
+    "instagram": "Hantari pe Instagram",
+    "x": "Hantari pe X"
   },
   "notFound": {
     "title": "Pagina asta a luat-o pe alt drum.",

@@ -13,3 +13,9 @@ export const FORM_OPTIONS = [...SERVICE_IDS, "unsure"] as const;
 export type FormOption = (typeof FORM_OPTIONS)[number];
 
 export const CONTACT_EMAIL = "hello@hantari.ro";
+
+/** Social profiles (@hantari_ro), linked from the footer. */
+export const SOCIAL = {
+  instagram: "https://www.instagram.com/hantari_ro/",
+  x: "https://x.com/hantari_ro",
+} as const;

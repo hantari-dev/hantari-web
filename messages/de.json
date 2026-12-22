@@ -27,6 +27,35 @@
     "home": "Hantari Startseite",
     "skip": "Zum Inhalt springen"
   },
+  "callback": {
+    "button": "Rückruf anfordern",
+    "eyebrow": "Rückruf",
+    "title": "Lassen Sie uns sprechen",
+    "intro": "Hinterlassen Sie Ihre Nummer, und wir rufen Sie für ein kurzes, unverbindliches Gespräch über Ihr Projekt zurück.",
+    "name": "Ihr Name",
+    "namePlaceholder": "z. B. Maria",
+    "phone": "Telefonnummer",
+    "phonePlaceholder": "+43 …",
+    "time": "Wann passt es Ihnen am besten?",
+    "morning": "Vormittags",
+    "afternoon": "Nachmittags",
+    "evening": "Abends",
+    "submit": "Rückruf anfordern",
+    "sending": "Wird gesendet …",
+    "promise": "Wir rufen Sie innerhalb eines Werktags zurück.",
+    "privacy": "Wir nutzen Ihre Nummer nur für den Rückruf.",
+    "errorName": "Bitte geben Sie Ihren Namen ein.",
+    "errorPhone": "Bitte geben Sie eine Telefonnummer mit Ländervorwahl ein.",
+    "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut oder schreiben Sie an hello@hantari.ro.",
+    "thanks": "Danke!",
+    "thanksName": "Danke, {name}!",
+    "done": "Wir rufen Sie innerhalb eines Werktags zurück. Bis bald!",
+    "doneMorning": "Wir rufen Sie innerhalb eines Werktags vormittags zurück. Bis bald!",
+    "doneAfternoon": "Wir rufen Sie innerhalb eines Werktags nachmittags zurück. Bis bald!",
+    "doneEvening": "Wir rufen Sie innerhalb eines Werktags abends zurück. Bis bald!",
+    "close": "Fertig",
+    "closeLabel": "Schließen"
+  },
   "services": {
     "apps": {
       "name": "Web- & Desktop-Apps",
@@ -555,7 +584,9 @@
     "studio": "Studio",
     "contact": "Kontakt",
     "privacy": "Datenschutz",
-    "rights": "© {year} Hantari"
+    "rights": "© {year} Hantari",
+    "instagram": "Hantari auf Instagram",
+    "x": "Hantari auf X"
   },
   "notFound": {
     "title": "Diese Seite hat sich verlaufen.",

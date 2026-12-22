@@ -6,6 +6,7 @@ import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { LANG_NAMES, routing, type Locale } from "@/i18n/routing";
 import { SERVICE_IDS } from "@/lib/services";
 import { HMark } from "./Logo";
+import { CallBack } from "./CallBack";
 import { SERVICE_ART } from "./art/serviceArt";
 import type { ServiceId } from "@/lib/services";
 
@@ -244,18 +245,23 @@ export function Header() {
             )}
           </div>
 
-          <Link
-            href="/start"
-            className="rounded-lg bg-ink px-[18px] py-[11px] text-sm font-medium text-paper transition-opacity hover:opacity-85"
-          >
-            {t("start")}
-          </Link>
+          <div className="flex items-center gap-2.5">
+            <CallBack variant="header" />
+            <Link
+              href="/start"
+              className="rounded-lg bg-ink px-[18px] py-[11px] text-sm font-medium text-paper transition-opacity hover:opacity-85"
+            >
+              {t("start")}
+            </Link>
+          </div>
         </nav>
 
-        {/* Mobile menu button */}
+        {/* Mobile: call-back button + menu button */}
+        <div className="flex items-center gap-1 lg:hidden">
+        <CallBack variant="mobile" />
         <button
           type="button"
-          className="-mr-2 flex h-11 w-11 items-center justify-center lg:hidden"
+          className="-mr-2 flex h-11 w-11 items-center justify-center"
           aria-label={mobileOpen ? t("closeMenu") : t("openMenu")}
           aria-expanded={mobileOpen}
           onClick={() => setMobileOpen((v) => !v)}
@@ -270,6 +276,7 @@ export function Header() {
             </svg>
           )}
         </button>
+        </div>
       </div>
     </header>
 

@@ -27,6 +27,35 @@
     "home": "Hantari home",
     "skip": "Skip to content"
   },
+  "callback": {
+    "button": "Get a call back",
+    "eyebrow": "Call back",
+    "title": "Let’s talk it through",
+    "intro": "Leave your number and we’ll call you back for a short, no-obligation chat about your project.",
+    "name": "Your name",
+    "namePlaceholder": "e.g. Maria",
+    "phone": "Phone number",
+    "phonePlaceholder": "+40 …",
+    "time": "Best time to call",
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "evening": "Evening",
+    "submit": "Call me back",
+    "sending": "Sending…",
+    "promise": "We’ll call you back within 1 business day.",
+    "privacy": "We only use your number to call you back.",
+    "errorName": "Please enter your name.",
+    "errorPhone": "Please enter a phone number we can call, with the country code.",
+    "errorGeneric": "Something went wrong. Please try again, or write to hello@hantari.ro.",
+    "thanks": "Thanks!",
+    "thanksName": "Thanks, {name}!",
+    "done": "We’ll call you back within 1 business day. Talk soon.",
+    "doneMorning": "We’ll call you back within 1 business day, in the morning. Talk soon.",
+    "doneAfternoon": "We’ll call you back within 1 business day, in the afternoon. Talk soon.",
+    "doneEvening": "We’ll call you back within 1 business day, in the evening. Talk soon.",
+    "close": "Done",
+    "closeLabel": "Close"
+  },
   "services": {
     "apps": {
       "name": "Web & desktop apps",
@@ -556,7 +585,9 @@
     "studio": "Studio",
     "contact": "Contact",
     "privacy": "Privacy",
-    "rights": "© {year} Hantari"
+    "rights": "© {year} Hantari",
+    "instagram": "Hantari on Instagram",
+    "x": "Hantari on X"
   },
   "notFound": {
     "title": "This page took a wrong turn.",

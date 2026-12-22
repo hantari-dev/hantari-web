@@ -1,4 +1,5 @@
 import type { LeadInput } from "../leadSchema";
+import type { CallbackRequest } from "../callback/shared";
 
 type Lang = "en" | "ro" | "es" | "de";
 
@@ -165,4 +166,24 @@ ${row(c.services, services)}${row(c.desc, lead.description)}
   );
   const text = `${c.hello(first)}\n\n${c.body}\n\n${c.ref}: ${reference}\n${c.services}: ${services}\n\n${c.desc}:\n${lead.description}\n\n${c.reply}\n\n${c.sign}\n— ${c.ethos}`;
   return { subject: c.subject(reference), html, text };
+}
+
+const SLOT_LABELS: Record<string, string> = { morning: "Morning", afternoon: "Afternoon", evening: "Evening" };
+
+/** "Get a call back" request — internal, always in English. Promise on the site: a call within 1 business day. */
+export function callbackOwnerEmail(req: CallbackRequest) {
+  const when = req.slot ? SLOT_LABELS[req.slot] : "Any time";
+  const tel = req.phone.replace(/[^\d+]/g, "");
+  const subject = `Call back: ${req.name} · ${req.phone}`;
+  const html = layout(
+    `<h1 style="font-size:22px;font-weight:normal;margin:0 0 16px">Call back request</h1>
+<p style="margin:0 0 16px">We promised a call within 1 business day.</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px">
+${row("Name", req.name)}<tr><td style="padding:10px 0;border-top:1px solid #E6E2D9;color:#5B5E63;width:150px">Phone</td><td style="padding:10px 0;border-top:1px solid #E6E2D9"><a href="tel:${esc(tel)}" style="color:#2E4FC4">${esc(req.phone)}</a></td></tr>
+${row("Best time", when)}${row("Site language", req.locale.toUpperCase())}
+</table>`,
+    `${req.name} · ${req.phone} · ${when}`,
+  );
+  const text = `Call back request\n\nName: ${req.name}\nPhone: ${req.phone}\nBest time: ${when}\nSite language: ${req.locale.toUpperCase()}\n\nWe promised a call within 1 business day.`;
+  return { subject, html, text };
 }

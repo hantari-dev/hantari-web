@@ -27,6 +27,35 @@
     "home": "Inicio de Hantari",
     "skip": "Ir al contenido"
   },
+  "callback": {
+    "button": "Te llamamos",
+    "eyebrow": "Te llamamos",
+    "title": "Hablemos",
+    "intro": "Déjanos tu número y te llamamos para una charla corta, sin compromiso, sobre tu proyecto.",
+    "name": "Tu nombre",
+    "namePlaceholder": "p. ej. María",
+    "phone": "Número de teléfono",
+    "phonePlaceholder": "+40 …",
+    "time": "Mejor momento para llamarte",
+    "morning": "Por la mañana",
+    "afternoon": "Por la tarde",
+    "evening": "Por la noche",
+    "submit": "Llámame",
+    "sending": "Enviando…",
+    "promise": "Te llamamos en un máximo de 1 día hábil.",
+    "privacy": "Solo usamos tu número para llamarte.",
+    "errorName": "Escribe tu nombre, por favor.",
+    "errorPhone": "Escribe un número de teléfono al que podamos llamarte, con el prefijo del país.",
+    "errorGeneric": "Algo salió mal. Inténtalo de nuevo o escríbenos a hello@hantari.ro.",
+    "thanks": "¡Gracias!",
+    "thanksName": "¡Gracias, {name}!",
+    "done": "Te llamamos en un máximo de 1 día hábil. ¡Hablamos pronto!",
+    "doneMorning": "Te llamamos por la mañana, en un máximo de 1 día hábil. ¡Hablamos pronto!",
+    "doneAfternoon": "Te llamamos por la tarde, en un máximo de 1 día hábil. ¡Hablamos pronto!",
+    "doneEvening": "Te llamamos por la noche, en un máximo de 1 día hábil. ¡Hablamos pronto!",
+    "close": "Listo",
+    "closeLabel": "Cerrar"
+  },
   "services": {
     "apps": {
       "name": "Aplicaciones web & de escritorio",
@@ -555,7 +584,9 @@
     "studio": "Estudio",
     "contact": "Contacto",
     "privacy": "Privacidad",
-    "rights": "© {year} Hantari"
+    "rights": "© {year} Hantari",
+    "instagram": "Hantari en Instagram",
+    "x": "Hantari en X"
   },
   "notFound": {
     "title": "Esta página tomó un camino equivocado.",
