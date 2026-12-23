@@ -56,6 +56,30 @@
     "close": "Fertig",
     "closeLabel": "Schließen"
   },
+  "ada": {
+    "button": "Ada fragen",
+    "role": "KI-Assistentin von Hantari",
+    "greeting": "Hallo, ich bin Ada, die KI-Assistentin von Hantari. Fragen Sie mich zu Websites, Online-Buchung oder KI, in Ihrer Sprache. Wenn Sie lieber mit Ben sprechen, rufen wir Sie zurück.",
+    "log": "Chat mit Ada",
+    "suggest1": "Können Kunden online buchen?",
+    "suggest2": "Was kostet das?",
+    "suggest3": "Welche Projekte gibt es?",
+    "call": "Bitte rufen Sie mich zurück",
+    "placeholder": "Schreiben Sie Ada …",
+    "send": "Senden",
+    "thinking": "Ada denkt nach …",
+    "close": "Schließen",
+    "formTitle": "Soll Ben Sie zurückrufen?",
+    "name": "Name",
+    "phone": "Telefon",
+    "formNote": "Innerhalb eines Werktags. Ben erhält auch diesen Chat mit einer kurzen Zusammenfassung.",
+    "formDone": "Erledigt. Ben ruft Sie innerhalb eines Werktags zurück.",
+    "error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut oder schreiben Sie an hello@hantari.ro.",
+    "off": "Ich kann gerade nicht antworten. Schreiben Sie an hello@hantari.ro oder hinterlassen Sie Ihre Nummer, und wir rufen Sie zurück.",
+    "limit": "Das Limit für diesen Chat ist erreicht. Hinterlassen Sie Ihre Nummer, und Ben ruft Sie zurück, oder schreiben Sie an hello@hantari.ro.",
+    "notice": "Ada ist eine KI und kann Fehler machen. Chats werden 90 Tage gespeichert.",
+    "privacy": "Datenschutz"
+  },
   "services": {
     "apps": {
       "name": "Web- & Desktop-Apps",
@@ -497,6 +521,8 @@
           "Was Sie im Formular „Projekt starten“ eingeben: Name, E-Mail und optional Unternehmen oder Organisation und Telefonnummer.",
           "Was Sie uns über das Projekt erzählen: die Leistungen, die Sie interessieren, die Beschreibung, die Programme, die Sie heute nutzen, wann Sie starten möchten und Ihr geschätztes Budget.",
           "Die Sprache, in der wir Ihnen antworten sollen.",
+          "Was Sie im Rückruf-Formular eingeben: Name, Telefonnummer und die beste Zeit für den Anruf.",
+          "Wenn Sie mit Ada, unserer KI-Assistentin, chatten: Ihre Nachrichten und Adas Antworten. Bitte geben Sie dort keine sensiblen Daten an. Um Missbrauch zu verhindern, speichern wir außerdem einen aus Ihrer IP-Adresse abgeleiteten Code, nicht die Adresse selbst. Er ändert sich täglich.",
           "E-Mail-Korrespondenz, wenn Sie uns direkt schreiben.",
           "Minimale technische Daten, die unser Hosting-Anbieter aus Sicherheitsgründen automatisch speichert (zum Beispiel IP-Adresse und Browsertyp)."
         ]
@@ -505,6 +531,7 @@
         "title": "3. Wofür wir sie verwenden und auf welcher Rechtsgrundlage",
         "items": [
           "Um Ihnen zu antworten und auf Ihren Wunsch ein Angebot zu erstellen — vorvertragliche Maßnahmen (Art. 6 Abs. 1 lit. b DSGVO) und auf Grundlage der Einwilligung, die Sie im Formular erteilen (Art. 6 Abs. 1 lit. a).",
+          "Um Ihre Fragen über Ada auf Ihre Anfrage hin zu beantworten (Art. 6 Abs. 1 lit. b) sowie um Adas Antworten zu verbessern und Missbrauch zu verhindern: unser berechtigtes Interesse (Art. 6 Abs. 1 lit. f). Ada ist eine KI. Sie trifft keine Entscheidungen über Sie, und Sie können jederzeit mit einem Menschen sprechen.",
           "Um die Website sicher und funktionsfähig zu halten — unser berechtigtes Interesse (Art. 6 Abs. 1 lit. f).",
           "Wenn wir zusammenarbeiten, für gesetzliche Pflichten zu Rechnungsstellung und Buchhaltung (Art. 6 Abs. 1 lit. c)."
         ],
@@ -521,7 +548,8 @@
           "Vercel — Hosting der Website.",
           "Neon — die Datenbank, in der Anfragen gespeichert werden (Hosting in der EU).",
           "Resend — Versand von Bestätigungs- und Benachrichtigungs-E-Mails.",
-          "Google Workspace — unsere E-Mail."
+          "Google Workspace — unsere E-Mail.",
+          "Anthropic — die KI (Claude), die Adas Antworten und die kurze Zusammenfassung für uns schreibt. Sie erhält die Nachrichten aus dem Chat, nicht Ihre Angaben im Rückruf-Formular."
         ],
         "p2": [
           "Einige dieser Anbieter sind US-Unternehmen. Wenn Daten den Europäischen Wirtschaftsraum verlassen, stützt sich die Übermittlung auf das EU-US Data Privacy Framework oder auf die Standardvertragsklauseln der Europäischen Kommission."
@@ -530,7 +558,8 @@
       {
         "title": "5. Wie lange wir sie speichern",
         "items": [
-          "Über das Formular gesendete Anfragen: bis zu 24 Monate, danach werden sie gelöscht.",
+          "Über unsere Formulare oder über Ada gesendete Anfragen: bis zu 24 Monate, danach werden sie gelöscht.",
+          "Chats mit Ada: 90 Tage nach der letzten Nachricht oder bis zu 24 Monate, wenn Sie im Chat um einen Rückruf gebeten haben.",
           "Wenn Sie Kunde werden: für die Dauer der Zusammenarbeit, danach so lange, wie es das Gesetz für Finanz- und Buchhaltungsunterlagen verlangt.",
           "Technische Sicherheitsdaten: einige Tage, gemäß den Einstellungen des Hosting-Anbieters."
         ]

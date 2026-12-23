@@ -6,6 +6,7 @@ import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { LANG_NAMES, routing, type Locale } from "@/i18n/routing";
 import { SERVICE_IDS } from "@/lib/services";
 import { HMark } from "./Logo";
+import { AskAda } from "./AskAda";
 import { CallBack } from "./CallBack";
 import { SERVICE_ART } from "./art/serviceArt";
 import type { ServiceId } from "@/lib/services";
@@ -49,7 +50,8 @@ const getScrolledServer = () => false;
 const panel =
   "absolute top-full z-40 mt-2 rounded-[14px] border border-hairline bg-paper-raised shadow-[0_18px_40px_rgba(25,26,28,0.10)]";
 
-export function Header() {
+/** `ada`: whether the AI assistant is set up; without it her button isn't shown. */
+export function Header({ ada }: { ada: boolean }) {
   const t = useTranslations("nav");
   const ts = useTranslations("services");
   const locale = useLocale() as Locale;
@@ -246,6 +248,7 @@ export function Header() {
           </div>
 
           <div className="flex items-center gap-2.5">
+            {ada && <AskAda variant="header" />}
             <CallBack variant="header" />
             <Link
               href="/start"
@@ -256,8 +259,9 @@ export function Header() {
           </div>
         </nav>
 
-        {/* Mobile: call-back button + menu button */}
+        {/* Mobile: Ada, call-back and menu buttons */}
         <div className="flex items-center gap-1 lg:hidden">
+        {ada && <AskAda variant="mobile" />}
         <CallBack variant="mobile" />
         <button
           type="button"

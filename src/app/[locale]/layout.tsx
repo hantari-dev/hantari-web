@@ -8,6 +8,7 @@ import { Footer } from "@/components/Footer";
 import { ComingSoon } from "@/components/ComingSoon";
 import { SameHashScroll } from "@/components/SameHashScroll";
 import { HideOnDemo } from "@/components/HideOnDemo";
+import { adaConfigured } from "@/lib/ada/config";
 
 /** Set COMING_SOON=true (e.g. in Vercel) to show only the holding page. Redeploy after changing it. */
 const COMING_SOON = process.env.COMING_SOON === "true";
@@ -77,7 +78,7 @@ export default async function LocaleLayout({
           </a>
           <SameHashScroll />
           <HideOnDemo>
-            <Header />
+            <Header ada={adaConfigured()} />
           </HideOnDemo>
           <main id="main" className="flex-1">
             {children}

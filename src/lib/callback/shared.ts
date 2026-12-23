@@ -7,4 +7,4 @@ export type CallbackState =
   | { status: "error"; fields: ("name" | "phone")[]; form?: "generic" }
   | { status: "ok"; name: string; slot?: CallbackSlot };
 
-export type CallbackRequest = { name: string; phone: string; slot?: CallbackSlot; locale: "en" | "ro" | "es" | "de" };
+export type CallbackRequest = { name: string; phone: string; slot?: CallbackSlot; locale: "en" | "ro" | "es" | "de"; conversationId?: string };

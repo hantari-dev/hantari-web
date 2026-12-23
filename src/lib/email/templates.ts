@@ -171,7 +171,7 @@ ${row(c.services, services)}${row(c.desc, lead.description)}
 const SLOT_LABELS: Record<string, string> = { morning: "Morning", afternoon: "Afternoon", evening: "Evening" };
 
 /** "Get a call back" request — internal, always in English. Promise on the site: a call within 1 business day. */
-export function callbackOwnerEmail(req: CallbackRequest) {
+export function callbackOwnerEmail(req: CallbackRequest, extra: { summary?: string | null; panelUrl?: string } = {}) {
   const when = req.slot ? SLOT_LABELS[req.slot] : "Any time";
   const tel = req.phone.replace(/[^\d+]/g, "");
   const subject = `Call back: ${req.name} · ${req.phone}`;
@@ -180,10 +180,22 @@ export function callbackOwnerEmail(req: CallbackRequest) {
 <p style="margin:0 0 16px">We promised a call within 1 business day.</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px">
 ${row("Name", req.name)}<tr><td style="padding:10px 0;border-top:1px solid #E6E2D9;color:#5B5E63;width:150px">Phone</td><td style="padding:10px 0;border-top:1px solid #E6E2D9"><a href="tel:${esc(tel)}" style="color:#2E4FC4">${esc(req.phone)}</a></td></tr>
-${row("Best time", when)}${row("Site language", req.locale.toUpperCase())}
-</table>`,
+${row("Best time", when)}${row("Site language", req.locale.toUpperCase())}${row("Chat with Ada", extra.summary ?? undefined)}
+</table>${extra.panelUrl ? `
+<p style="margin:20px 0 0"><a href="${esc(extra.panelUrl)}" style="color:#2E4FC4">Open in the admin panel</a></p>` : ""}`,
     `${req.name} · ${req.phone} · ${when}`,
   );
-  const text = `Call back request\n\nName: ${req.name}\nPhone: ${req.phone}\nBest time: ${when}\nSite language: ${req.locale.toUpperCase()}\n\nWe promised a call within 1 business day.`;
+  const text = `Call back request\n\nName: ${req.name}\nPhone: ${req.phone}\nBest time: ${when}\nSite language: ${req.locale.toUpperCase()}${extra.summary ? `\n\nChat with Ada: ${extra.summary}` : ""}\n\nWe promised a call within 1 business day.`;
   return { subject, html, text };
+}
+
+/** One-time link to the admin panel. */
+export function loginEmail(url: string) {
+  const html = layout(
+    `<h1 style="font-size:22px;font-weight:normal;margin:0 0 16px">Sign in to the admin panel</h1>
+<p style="margin:0 0 20px"><a href="${esc(url)}" style="display:inline-block;background:#191A1C;color:#F4F2ED;text-decoration:none;padding:13px 22px;border-radius:8px">Sign in</a></p>
+<p style="margin:0;color:#5B5E63;font-size:14px">The link works once, for 15 minutes. If you didn't ask for it, you can ignore this email.</p>`,
+    "Your link works once, for 15 minutes.",
+  );
+  return { subject: "Sign in to Hantari admin", html, text: `Sign in to the Hantari admin panel:\n${url}\n\nThe link works once, for 15 minutes. If you didn't ask for it, you can ignore this email.` };
 }

@@ -4,6 +4,7 @@ import { eq } from "drizzle-orm";
 import { Resend } from "resend";
 import { getDb } from "@/lib/db";
 import { leads } from "@/lib/db/schema";
+import { insertLead } from "@/lib/leads";
 import { leadSchema, type LeadInput } from "@/lib/leadSchema";
 import { customerEmail, ownerEmail } from "@/lib/email/templates";
 import { CONTACT_EMAIL } from "@/lib/services";
@@ -22,30 +23,21 @@ function fallbackReference() {
   return `HNT-${new Date().getFullYear()}-${rand}`;
 }
 
-async function saveLead(lead: LeadInput, locale: string): Promise<{ id: number; reference: string } | null> {
-  const db = getDb();
-  if (!db) return null;
-  const [row] = await db
-    .insert(leads)
-    .values({
-      reference: `tmp-${crypto.randomUUID()}`,
-      locale,
-      services: lead.services,
-      description: lead.description,
-      tools: lead.tools,
-      timeline: lead.timeline,
-      budget: lead.budget,
-      name: lead.name,
-      email: lead.email,
-      company: lead.company,
-      phone: lead.phone,
-      replyLang: lead.replyLang,
-    })
-    .returning({ id: leads.id });
-  const reference = `HNT-${new Date().getFullYear()}-${String(row.id).padStart(4, "0")}`;
-  await db.update(leads).set({ reference }).where(eq(leads.id, row.id));
-  return { id: row.id, reference };
-}
+const saveLead = (lead: LeadInput, locale: string) =>
+  insertLead({
+    source: "project",
+    locale,
+    services: lead.services,
+    description: lead.description,
+    tools: lead.tools,
+    timeline: lead.timeline,
+    budget: lead.budget,
+    name: lead.name,
+    email: lead.email,
+    company: lead.company,
+    phone: lead.phone,
+    replyLang: lead.replyLang,
+  });
 
 async function sendEmails(lead: LeadInput, reference: string, locale: string) {
   const key = process.env.RESEND_API_KEY;

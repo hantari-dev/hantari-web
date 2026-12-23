@@ -5,6 +5,7 @@ import { createPortal } from "react-dom";
 import { useLocale, useTranslations } from "next-intl";
 import { requestCallBack } from "@/lib/callback/actions";
 import { CALLBACK_SLOTS, type CallbackSlot, type CallbackState } from "@/lib/callback/shared";
+import { keepValues } from "./keepValues";
 
 /**
  * "Get a call back": a pill that opens a short form (name, phone, best time).
@@ -163,7 +164,7 @@ function CallBackForm({ onClose }: { onClose: () => void }) {
     "h-11 w-full rounded-lg border bg-white px-3.5 text-base text-ink outline-none transition-[border-color,box-shadow] placeholder:text-[#6F7277] focus:border-[#1E7A4A] focus:shadow-[0_0_0_3px_rgba(30,122,74,0.16)]";
 
   return (
-    <form action={action} className="relative flex flex-col">
+    <form onSubmit={keepValues(action)} className="relative flex flex-col">
       <div className="flex items-center justify-between">
         <span className="flex items-center gap-2.5 font-mono text-[12px] font-medium uppercase tracking-[0.14em] text-[#17663F]">
           <LiveDot />

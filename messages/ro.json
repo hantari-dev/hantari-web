@@ -56,6 +56,30 @@
     "close": "Gata",
     "closeLabel": "Închide"
   },
+  "ada": {
+    "button": "Întreab-o pe Ada",
+    "role": "Asistentul AI al Hantari",
+    "greeting": "Bună, sunt Ada, asistentul AI al Hantari. Întreabă-mă despre site-uri, programări online sau AI, în limba ta. Dacă preferi să vorbești cu Ben, te sunăm noi.",
+    "log": "Conversația cu Ada",
+    "suggest1": "Se pot face programări online?",
+    "suggest2": "Cât costă?",
+    "suggest3": "Ce proiecte aveți?",
+    "call": "Vreau să mă sunați",
+    "placeholder": "Scrie-i Adei…",
+    "send": "Trimite",
+    "thinking": "Ada se gândește…",
+    "close": "Închide",
+    "formTitle": "Vrei să te sune Ben?",
+    "name": "Nume",
+    "phone": "Telefon",
+    "formNote": "În cel mult o zi lucrătoare. Ben primește și conversația, cu un scurt rezumat.",
+    "formDone": "Gata. Ben te sună în cel mult o zi lucrătoare.",
+    "error": "Ceva n-a mers. Încearcă din nou sau scrie-ne la hello@hantari.ro.",
+    "off": "Acum nu pot răspunde. Scrie-ne la hello@hantari.ro sau lasă-ne numărul tău și te sunăm.",
+    "limit": "Am ajuns la limita acestei conversații. Lasă-ne numărul tău și te sună Ben, sau scrie-ne la hello@hantari.ro.",
+    "notice": "Ada este un AI și poate greși. Conversațiile se păstrează 90 de zile.",
+    "privacy": "Confidențialitate"
+  },
   "services": {
     "apps": {
       "name": "Aplicații web & desktop",
@@ -498,6 +522,8 @@
           "Datele pe care le completezi în formularul „Începe un proiect”: nume, email și, opțional, companie sau organizație și telefon.",
           "Ce ne spui despre proiect: serviciile care te interesează, descrierea, programele pe care le folosești, când ai vrea să începi și bugetul estimativ.",
           "Limba în care preferi să-ți răspundem.",
+          "Datele din formularul „Te sunăm noi”: numele, numărul de telefon și când preferi să te sunăm.",
+          "Dacă vorbești cu Ada, asistentul nostru AI: mesajele tale și răspunsurile ei. Te rugăm să nu scrii acolo date sensibile. Pentru a preveni abuzurile, păstrăm și un cod derivat din adresa ta IP, nu adresa în sine. Codul se schimbă în fiecare zi.",
           "Corespondența prin email, dacă ne scrii direct.",
           "Date tehnice minime, păstrate automat de furnizorul de găzduire din motive de securitate (de exemplu adresa IP și tipul browserului)."
         ]
@@ -506,6 +532,7 @@
         "title": "3. De ce folosim datele și pe ce bază legală",
         "items": [
           "Ca să-ți răspundem și să pregătim o propunere, la cererea ta — pași înainte de încheierea unui contract (art. 6 alin. (1) lit. b din GDPR) și pe baza acordului pe care ni-l dai în formular (art. 6 alin. (1) lit. a).",
+          "Ca să-ți răspundem la întrebări prin Ada, la cererea ta (art. 6 alin. (1) lit. b), și ca să-i îmbunătățim răspunsurile și să prevenim abuzurile: interesul nostru legitim (art. 6 alin. (1) lit. f). Ada este un AI. Nu ia decizii despre tine și poți vorbi oricând cu un om.",
           "Ca să ținem site-ul sigur și funcțional — interesul nostru legitim (art. 6 alin. (1) lit. f).",
           "Dacă lucrăm împreună, pentru obligațiile legale de facturare și contabilitate (art. 6 alin. (1) lit. c)."
         ],
@@ -522,7 +549,8 @@
           "Vercel — găzduirea site-ului.",
           "Neon — baza de date în care se salvează cererile (găzduită în UE).",
           "Resend — trimiterea emailurilor de confirmare și notificare.",
-          "Google Workspace — adresa noastră de email."
+          "Google Workspace — adresa noastră de email.",
+          "Anthropic — AI-ul (Claude) care scrie răspunsurile Adei și scurtul rezumat pe care îl primim. Primește mesajele din conversație, nu și datele din formularul „Te sunăm noi”."
         ],
         "p2": [
           "Unii dintre acești furnizori sunt companii din SUA. Când datele ajung în afara Spațiului Economic European, transferul se face pe baza Cadrului UE-SUA privind protecția datelor sau a clauzelor contractuale standard aprobate de Comisia Europeană."
@@ -531,7 +559,8 @@
       {
         "title": "5. Cât timp le păstrăm",
         "items": [
-          "Cererile trimise prin formular: cel mult 24 de luni, apoi le ștergem.",
+          "Cererile trimise prin formularele noastre sau prin Ada: cel mult 24 de luni, apoi le ștergem.",
+          "Conversațiile cu Ada: 90 de zile de la ultimul mesaj sau cel mult 24 de luni, dacă ne-ai cerut din conversație să te sunăm.",
           "Dacă devii client: pe durata colaborării și apoi cât cere legea pentru documentele financiar-contabile.",
           "Datele tehnice de securitate: câteva zile, conform setărilor furnizorului de găzduire."
         ]

@@ -1,0 +1,178 @@
+"use server";
+
+import { randomBytes } from "node:crypto";
+import { revalidatePath } from "next/cache";
+import { redirect } from "next/navigation";
+import { and, eq, gt, inArray, isNull, lt, ne, sql } from "drizzle-orm";
+import { Resend } from "resend";
+import { z } from "zod";
+import { db, summarise } from "@/lib/ada/store";
+import { adminLogins, conversations, leads, questions } from "@/lib/db/schema";
+import { loginEmail } from "@/lib/email/templates";
+import { insertLead } from "@/lib/leads";
+import { SITE_URL } from "@/lib/services";
+import { adminConfigured, adminEmails, endSession, hashToken, requireAdmin, startSession } from "./session";
+import { STATUSES, type LoginState } from "./shared";
+
+const MINUTES = 15;
+
+// ——— Signing in ———
+
+export async function requestLogin(_prev: LoginState, formData: FormData): Promise<LoginState> {
+  if (!adminConfigured()) return { status: "error", message: "The panel isn't set up yet: DATABASE_URL or AUTH_SECRET is missing." };
+  const parsed = z.email().safeParse(String(formData.get("email") ?? "").trim().toLowerCase());
+  if (!parsed.success) return { status: "error", message: "Please enter a full email address." };
+  const email = parsed.data;
+  // Same answer for every address, so nobody can find out who has access.
+  const sent: LoginState = { status: "sent", email };
+  if (!adminEmails().includes(email)) return sent;
+
+  try {
+    await db().delete(adminLogins).where(lt(adminLogins.expiresAt, new Date()));
+    const [{ open }] = await db().select({ open: sql<number>`count(*)::int` }).from(adminLogins).where(eq(adminLogins.email, email));
+    if (open >= 5) return sent;
+
+    const token = randomBytes(32).toString("base64url");
+    await db().insert(adminLogins).values({ tokenHash: hashToken(token), email, expiresAt: new Date(Date.now() + MINUTES * 60_000) });
+    const base = process.env.NODE_ENV === "production" ? SITE_URL : `http://localhost:${process.env.PORT || 3000}`;
+    const url = `${base}/admin/verify?token=${token}`;
+
+    const key = process.env.RESEND_API_KEY;
+    if (!key) {
+      if (process.env.NODE_ENV === "production") throw new Error("RESEND_API_KEY is not set");
+      console.info(`[admin] dev mode — sign in here: ${url}`);
+      return sent;
+    }
+    const { error } = await new Resend(key).emails.send({
+      from: process.env.EMAIL_FROM ?? "Hantari <notifications@send.hantari.ro>",
+      to: email,
+      ...loginEmail(url),
+    });
+    if (error) throw new Error(error.message);
+    return sent;
+  } catch (err) {
+    console.error("[admin] login link failed", err);
+    return { status: "error", message: "The link couldn't be sent. Please try again in a minute." };
+  }
+}
+
+/** The link opens a page with a button; only the button uses it up, so email scanners can't. */
+export async function signIn(formData: FormData) {
+  const token = String(formData.get("token") ?? "");
+  if (!adminConfigured() || !token) redirect("/admin/login?expired=1");
+  const [login] = await db()
+    .delete(adminLogins)
+    .where(and(eq(adminLogins.tokenHash, hashToken(token)), gt(adminLogins.expiresAt, new Date())))
+    .returning({ email: adminLogins.email });
+  if (!login || !adminEmails().includes(login.email)) redirect("/admin/login?expired=1");
+  await startSession(login.email);
+  redirect("/admin");
+}
+
+export async function signOut() {
+  await endSession();
+  redirect("/admin/login");
+}
+
+// ——— Conversations ———
+
+export async function deleteConversation(formData: FormData) {
+  await requireAdmin();
+  await db().delete(conversations).where(eq(conversations.id, String(formData.get("id"))));
+  revalidatePath("/admin", "layout");
+  redirect("/admin");
+}
+
+export async function writeSummary(formData: FormData) {
+  await requireAdmin();
+  const id = String(formData.get("id"));
+  const summary = await summarise(id);
+  if (summary) await db().update(conversations).set({ summary }).where(eq(conversations.id, id));
+  revalidatePath("/admin", "layout");
+}
+
+// ——— Leads ———
+
+export async function setLeadStatus(id: number, status: string) {
+  await requireAdmin();
+  const next = z.enum(STATUSES).parse(status);
+  await db().update(leads).set({ status: next }).where(eq(leads.id, z.int().parse(id)));
+  revalidatePath("/admin", "layout");
+}
+
+export async function setLeadNextStep(id: number, text: string) {
+  await requireAdmin();
+  await db().update(leads).set({ nextStep: z.string().parse(text).trim().slice(0, 300) || null }).where(eq(leads.id, z.int().parse(id)));
+  revalidatePath("/admin/leads");
+}
+
+const newLead = z.object({
+  name: z.string().trim().min(2).max(120),
+  phone: z.string().trim().max(40),
+  email: z.union([z.literal(""), z.email()]),
+  description: z.string().trim().max(2000),
+});
+
+export async function addLead(formData: FormData) {
+  await requireAdmin();
+  const lead = newLead.parse({
+    name: formData.get("name") ?? "",
+    phone: formData.get("phone") ?? "",
+    email: String(formData.get("email") ?? "").trim(),
+    description: formData.get("description") ?? "",
+  });
+  await insertLead({
+    source: "manual",
+    locale: "en",
+    replyLang: "en",
+    services: [],
+    name: lead.name,
+    phone: lead.phone || null,
+    email: lead.email || null,
+    description: lead.description || null,
+  });
+  revalidatePath("/admin", "layout");
+  redirect("/admin/leads");
+}
+
+/** Removes the request and the chat it came from. */
+export async function deleteLead(formData: FormData) {
+  await requireAdmin();
+  const id = z.coerce.number().int().parse(formData.get("id"));
+  await db().delete(conversations).where(eq(conversations.leadId, id));
+  await db().delete(leads).where(eq(leads.id, id));
+  revalidatePath("/admin", "layout");
+  redirect("/admin/leads");
+}
+
+// ——— What Ada knows ———
+
+const answerSchema = z.string().trim().min(2).max(1500);
+
+/** Saves the answer and tidies up open repeats of the same question. */
+export async function teachAda(formData: FormData) {
+  await requireAdmin();
+  const id = z.coerce.number().int().parse(formData.get("id"));
+  const answer = answerSchema.parse(formData.get("answer"));
+  const [row] = await db().update(questions).set({ answer, answeredAt: new Date() }).where(eq(questions.id, id)).returning({ question: questions.question });
+  if (row) {
+    await db()
+      .delete(questions)
+      .where(and(isNull(questions.answer), ne(questions.id, id), sql`lower(${questions.question}) = lower(${row.question})`));
+  }
+  revalidatePath("/admin", "layout");
+}
+
+export async function addAnswer(formData: FormData) {
+  await requireAdmin();
+  const question = z.string().trim().min(3).max(300).parse(formData.get("question"));
+  await db().insert(questions).values({ question, answer: answerSchema.parse(formData.get("answer")), answeredAt: new Date() });
+  revalidatePath("/admin", "layout");
+}
+
+export async function removeQuestion(formData: FormData) {
+  await requireAdmin();
+  const ids = z.array(z.coerce.number().int()).min(1).parse(String(formData.get("ids") ?? "").split(","));
+  await db().delete(questions).where(inArray(questions.id, ids));
+  revalidatePath("/admin", "layout");
+}

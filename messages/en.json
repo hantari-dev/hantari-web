@@ -56,6 +56,30 @@
     "close": "Done",
     "closeLabel": "Close"
   },
+  "ada": {
+    "button": "Ask Ada",
+    "role": "Hantari’s AI assistant",
+    "greeting": "Hi, I’m Ada, Hantari’s AI assistant. Ask me about websites, booking or AI, in your own language. If you’d rather talk to Ben, I can arrange a call back.",
+    "log": "Chat with Ada",
+    "suggest1": "Can clients book online?",
+    "suggest2": "How much does it cost?",
+    "suggest3": "What have you built?",
+    "call": "I’d like a call back",
+    "placeholder": "Write to Ada…",
+    "send": "Send",
+    "thinking": "Ada is thinking…",
+    "close": "Close",
+    "formTitle": "Shall Ben call you back?",
+    "name": "Name",
+    "phone": "Phone",
+    "formNote": "Within 1 business day. Ben also gets this chat and a short summary.",
+    "formDone": "Done. Ben will call you back within 1 business day.",
+    "error": "Something went wrong. Please try again, or write to hello@hantari.ro.",
+    "off": "I can’t answer right now. Write to hello@hantari.ro or leave your number and we’ll call you back.",
+    "limit": "We’ve reached the limit for this chat. Leave your number and Ben will call you back, or write to hello@hantari.ro.",
+    "notice": "Ada is an AI and can make mistakes. Chats are saved for 90 days.",
+    "privacy": "Privacy"
+  },
   "services": {
     "apps": {
       "name": "Web & desktop apps",
@@ -498,6 +522,8 @@
           "What you enter in the “Start a project” form: name, email and, optionally, company or organisation and phone.",
           "What you tell us about the project: the services you’re interested in, the description, the tools you use today, when you’d like to start and your estimated budget.",
           "The language you’d like us to reply in.",
+          "What you enter in the call-back form: your name, phone number and the best time to call.",
+          "If you chat with Ada, our AI assistant: the messages you write and her answers. Please don’t share sensitive details there. To prevent abuse, we also keep a code derived from your IP address, not the address itself. It changes every day.",
           "Email correspondence, if you write to us directly.",
           "Minimal technical data kept automatically by our hosting provider for security (for example IP address and browser type)."
         ]
@@ -506,6 +532,7 @@
         "title": "3. Why we use it and on what legal basis",
         "items": [
           "To reply to you and prepare a proposal at your request — steps prior to entering a contract (Art. 6(1)(b) GDPR) and on the basis of the consent you give in the form (Art. 6(1)(a)).",
+          "To answer your questions through Ada, at your request (Art. 6(1)(b)), and to improve her answers and prevent abuse: our legitimate interest (Art. 6(1)(f)). Ada is an AI. She makes no decisions about you, and a person is always available.",
           "To keep the website secure and working — our legitimate interest (Art. 6(1)(f)).",
           "If we work together, for legal invoicing and accounting obligations (Art. 6(1)(c))."
         ],
@@ -522,7 +549,8 @@
           "Vercel — website hosting.",
           "Neon — the database where requests are stored (hosted in the EU).",
           "Resend — sending confirmation and notification emails.",
-          "Google Workspace — our email."
+          "Google Workspace — our email.",
+          "Anthropic — the AI (Claude) that writes Ada’s answers and the short summary we receive. It gets the messages in the chat, not what you enter in the call-back form."
         ],
         "p2": [
           "Some of these providers are US companies. When data leaves the European Economic Area, the transfer relies on the EU–US Data Privacy Framework or on the European Commission’s standard contractual clauses."
@@ -531,7 +559,8 @@
       {
         "title": "5. How long we keep it",
         "items": [
-          "Requests sent through the form: up to 24 months, then deleted.",
+          "Requests sent through our forms or through Ada: up to 24 months, then deleted.",
+          "Chats with Ada: 90 days after the last message, or up to 24 months if you asked us to call you back from the chat.",
           "If you become a client: for the duration of our work together, then as long as the law requires for financial and accounting records.",
           "Technical security data: a few days, according to the hosting provider’s settings."
         ]

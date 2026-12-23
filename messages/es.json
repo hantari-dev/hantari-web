@@ -56,6 +56,30 @@
     "close": "Listo",
     "closeLabel": "Cerrar"
   },
+  "ada": {
+    "button": "Pregúntale a Ada",
+    "role": "Asistente de IA de Hantari",
+    "greeting": "Hola, soy Ada, la asistente de IA de Hantari. Pregúntame sobre sitios web, reservas online o IA, en tu idioma. Si prefieres hablar con Ben, te llamamos.",
+    "log": "Chat con Ada",
+    "suggest1": "¿Se puede reservar online?",
+    "suggest2": "¿Cuánto cuesta?",
+    "suggest3": "¿Qué proyectos han hecho?",
+    "call": "Quiero que me llamen",
+    "placeholder": "Escríbele a Ada…",
+    "send": "Enviar",
+    "thinking": "Ada está pensando…",
+    "close": "Cerrar",
+    "formTitle": "¿Quieres que Ben te llame?",
+    "name": "Nombre",
+    "phone": "Teléfono",
+    "formNote": "En un máximo de 1 día hábil. Ben también recibe este chat, con un breve resumen.",
+    "formDone": "Listo. Ben te llama en un máximo de 1 día hábil.",
+    "error": "Algo salió mal. Inténtalo de nuevo o escríbenos a hello@hantari.ro.",
+    "off": "Ahora no puedo responder. Escríbenos a hello@hantari.ro o déjanos tu número y te llamamos.",
+    "limit": "Llegamos al límite de este chat. Déjanos tu número y Ben te llama, o escríbenos a hello@hantari.ro.",
+    "notice": "Ada es una IA y puede equivocarse. Los chats se guardan 90 días.",
+    "privacy": "Privacidad"
+  },
   "services": {
     "apps": {
       "name": "Aplicaciones web & de escritorio",
@@ -497,6 +521,8 @@
           "Lo que escribes en el formulario “Empieza un proyecto”: nombre, correo y, de forma opcional, empresa u organización y teléfono.",
           "Lo que nos cuentas sobre el proyecto: los servicios que te interesan, la descripción, las herramientas que usas hoy, cuándo quieres empezar y tu presupuesto estimado.",
           "El idioma en el que prefieres que te respondamos.",
+          "Lo que escribes en el formulario “Te llamamos”: tu nombre, tu teléfono y el mejor momento para llamarte.",
+          "Si chateas con Ada, nuestra asistente de IA: tus mensajes y sus respuestas. Por favor, no compartas ahí datos sensibles. Para evitar abusos, también guardamos un código derivado de tu dirección IP, no la dirección en sí. Cambia cada día.",
           "La correspondencia por correo, si nos escribes directamente.",
           "Datos técnicos mínimos que nuestro proveedor de hosting guarda automáticamente por seguridad (por ejemplo, la dirección IP y el tipo de navegador)."
         ]
@@ -505,6 +531,7 @@
         "title": "3. Para qué los usamos y con qué base legal",
         "items": [
           "Para responderte y preparar una propuesta cuando nos la pides — medidas previas a un contrato (art. 6(1)(b) del RGPD) y sobre la base del consentimiento que das en el formulario (art. 6(1)(a)).",
+          "Para responder a tus preguntas a través de Ada, a petición tuya (art. 6(1)(b)), y para mejorar sus respuestas y evitar abusos: nuestro interés legítimo (art. 6(1)(f)). Ada es una IA. No toma decisiones sobre ti y siempre puedes hablar con una persona.",
           "Para mantener el sitio web seguro y en funcionamiento — nuestro interés legítimo (art. 6(1)(f)).",
           "Si trabajamos juntos, para las obligaciones legales de facturación y contabilidad (art. 6(1)(c))."
         ],
@@ -521,7 +548,8 @@
           "Vercel — hosting del sitio web.",
           "Neon — la base de datos donde se guardan las solicitudes (alojada en la UE).",
           "Resend — envío de los correos de confirmación y notificación.",
-          "Google Workspace — nuestro correo."
+          "Google Workspace — nuestro correo.",
+          "Anthropic — la IA (Claude) que escribe las respuestas de Ada y el breve resumen que recibimos. Recibe los mensajes del chat, no lo que escribes en el formulario “Te llamamos”."
         ],
         "p2": [
           "Algunos de estos proveedores son empresas de EE. UU. Cuando los datos salen del Espacio Económico Europeo, la transferencia se basa en el Marco de Privacidad de Datos UE–EE. UU. o en las cláusulas contractuales tipo de la Comisión Europea."
@@ -530,7 +558,8 @@
       {
         "title": "5. Cuánto tiempo los guardamos",
         "items": [
-          "Solicitudes enviadas por el formulario: hasta 24 meses; después se eliminan.",
+          "Solicitudes enviadas por nuestros formularios o a través de Ada: hasta 24 meses; después se eliminan.",
+          "Chats con Ada: 90 días desde el último mensaje, o hasta 24 meses si nos pediste desde el chat que te llamáramos.",
           "Si te conviertes en cliente: mientras dure nuestra colaboración y luego el tiempo que exija la ley para los registros financieros y contables.",
           "Datos técnicos de seguridad: unos pocos días, según la configuración del proveedor de hosting."
         ]
