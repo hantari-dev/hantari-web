@@ -7,7 +7,9 @@ export const SOURCE_LABELS: Record<string, string> = { project: "Start a project
 export const SLOT_LABELS: Record<string, string> = { morning: "Best time: morning", afternoon: "Best time: afternoon", evening: "Best time: evening" };
 export const LOCALE_LABELS: Record<string, string> = { en: "English", ro: "Romanian", es: "Spanish", de: "German" };
 
-export type LoginState = { status: "idle" } | { status: "sent"; email: string } | { status: "error"; message: string };
+export const MIN_PASSWORD = 12;
+
+export type FormState = { status: "idle" } | { status: "sent"; email: string } | { status: "error"; message: string };
 
 const TZ = "Europe/Bucharest";
 const dayKey = (d: Date) => d.toLocaleDateString("en-CA", { timeZone: TZ });

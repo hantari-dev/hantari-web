@@ -73,7 +73,26 @@ export const questions = pgTable("ada_questions", {
   answeredAt: timestamp("answered_at", { withTimezone: true }),
 });
 
-/** One-time login links for the admin panel. Only a hash of the token is stored. */
+/** Who can sign in to the admin panel. Only a salted hash of the password is stored. */
+export const adminUsers = pgTable("admin_users", {
+  email: text("email").primaryKey(),
+  passwordHash: text("password_hash").notNull(),
+  updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+});
+
+/** Recent sign-in attempts, to slow down guessing. Deleted after a day. */
+export const adminAttempts = pgTable(
+  "admin_attempts",
+  {
+    id: serial("id").primaryKey(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    email: text("email").notNull(),
+    visitor: text("visitor").notNull(),
+  },
+  (t) => [index("admin_attempts_created_idx").on(t.createdAt)],
+);
+
+/** One-time links to choose a password for the admin panel. Only a hash of the token is stored. */
 export const adminLogins = pgTable("admin_logins", {
   tokenHash: text("token_hash").primaryKey(),
   email: text("email").notNull(),

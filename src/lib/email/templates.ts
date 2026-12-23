@@ -189,13 +189,13 @@ ${row("Best time", when)}${row("Site language", req.locale.toUpperCase())}${row(
   return { subject, html, text };
 }
 
-/** One-time link to the admin panel. */
-export function loginEmail(url: string) {
+/** One-time link to choose a password for the admin panel. */
+export function passwordEmail(url: string) {
   const html = layout(
-    `<h1 style="font-size:22px;font-weight:normal;margin:0 0 16px">Sign in to the admin panel</h1>
-<p style="margin:0 0 20px"><a href="${esc(url)}" style="display:inline-block;background:#191A1C;color:#F4F2ED;text-decoration:none;padding:13px 22px;border-radius:8px">Sign in</a></p>
-<p style="margin:0;color:#5B5E63;font-size:14px">The link works once, for 15 minutes. If you didn't ask for it, you can ignore this email.</p>`,
+    `<h1 style="font-size:22px;font-weight:normal;margin:0 0 16px">Choose your admin password</h1>
+<p style="margin:0 0 20px"><a href="${esc(url)}" style="display:inline-block;background:#191A1C;color:#F4F2ED;text-decoration:none;padding:13px 22px;border-radius:8px">Choose a password</a></p>
+<p style="margin:0;color:#5B5E63;font-size:14px">The link works once, for 15 minutes. If you didn't ask for it, ignore this email: your password stays the same.</p>`,
     "Your link works once, for 15 minutes.",
   );
-  return { subject: "Sign in to Hantari admin", html, text: `Sign in to the Hantari admin panel:\n${url}\n\nThe link works once, for 15 minutes. If you didn't ask for it, you can ignore this email.` };
+  return { subject: "Choose your Hantari admin password", html, text: `Choose your password for the Hantari admin panel:\n${url}\n\nThe link works once, for 15 minutes. If you didn't ask for it, ignore this email: your password stays the same.` };
 }

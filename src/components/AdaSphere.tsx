@@ -10,10 +10,13 @@ const COLORS = [
   [124, 76, 224], [46, 79, 196], [16, 156, 178], [46, 79, 196],
 ];
 
-function color(u: number) {
+function color(u: number, light: number) {
   const x = (((u % 1) + 1) % 1) * 8;
   const i = Math.floor(x);
-  return COLORS[i].map((v, k) => Math.round(v + (COLORS[i + 1][k] - v) * (x - i))).join(",");
+  return COLORS[i]
+    .map((v, k) => v + (COLORS[i + 1][k] - v) * (x - i))
+    .map((v) => Math.round(v + (255 - v) * light)) // lighter dots on dark backgrounds
+    .join(",");
 }
 
 /** Evenly spread points on a sphere */
@@ -27,7 +30,7 @@ function spherePoints(n: number) {
 }
 
 /** Ada: a small sphere of moving dots. Turns slowly, swirls while she thinks, ripples while she answers. */
-export function AdaSphere({ size, mode = "idle" }: { size: number; mode?: AdaMode }) {
+export function AdaSphere({ size, mode = "idle", dark = false }: { size: number; mode?: AdaMode; dark?: boolean }) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const current = useRef<AdaMode>(mode);
 
@@ -72,7 +75,7 @@ export function AdaSphere({ size, mode = "idle" }: { size: number; mode?: AdaMod
       for (const [x, y, z, u] of dots) {
         const d = (z + 1) / 2;
         ctx.beginPath();
-        ctx.fillStyle = `rgba(${color(u)},${(small ? 0.22 + 0.78 * d * d : 0.14 + 0.86 * d * d).toFixed(3)})`;
+        ctx.fillStyle = `rgba(${color(u, dark ? 0.32 : 0)},${(small ? 0.22 + 0.78 * d * d : 0.14 + 0.86 * d * d).toFixed(3)})`;
         ctx.arc(size / 2 + x * R, size / 2 + y * R, dot * (0.5 + 0.75 * d), 0, 6.2832);
         ctx.fill();
       }
@@ -113,7 +116,7 @@ export function AdaSphere({ size, mode = "idle" }: { size: number; mode?: AdaMod
       observer.disconnect();
       still.removeEventListener("change", update);
     };
-  }, [size]);
+  }, [size, dark]);
 
   return <canvas ref={canvas} aria-hidden style={{ width: size, height: size }} className="block shrink-0" />;
 }
