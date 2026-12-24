@@ -59,11 +59,13 @@
   "ada": {
     "button": "Ask Ada",
     "role": "Hantari’s AI assistant",
-    "greeting": "Hi, I’m Ada, Hantari’s AI assistant. Ask me about websites, booking or AI, in your own language. If you’d rather talk to Ben, I can arrange a call back.",
+    "greeting": "Hi, I’m Ada, Hantari’s AI assistant. Tell me what you’d like to build or improve, and I’ll show you how we can help. If you’d rather talk to Ben, I can arrange a call back.",
     "log": "Chat with Ada",
-    "suggest1": "Can clients book online?",
-    "suggest2": "How much does it cost?",
-    "suggest3": "What have you built?",
+    "suggest1": "Can my customers book online?",
+    "suggest2": "How much does a website cost?",
+    "suggest3": "What can AI do for my business?",
+    "suggest4": "Can you improve my current website?",
+    "suggest5": "What have you built so far?",
     "call": "I’d like a call back",
     "placeholder": "Write to Ada…",
     "send": "Send",
@@ -77,7 +79,7 @@
     "error": "Something went wrong. Please try again, or write to hello@hantari.ro.",
     "off": "I can’t answer right now. Write to hello@hantari.ro or leave your number and we’ll call you back.",
     "limit": "We’ve reached the limit for this chat. Leave your number and Ben will call you back, or write to hello@hantari.ro.",
-    "notice": "Ada is an AI and can make mistakes. Chats are saved for 90 days.",
+    "notice": "Ada is an AI and can make mistakes. Chats are saved for 90 days, or longer if you ask for a call back.",
     "privacy": "Privacy"
   },
   "services": {

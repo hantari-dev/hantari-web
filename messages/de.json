@@ -59,11 +59,13 @@
   "ada": {
     "button": "Ada fragen",
     "role": "KI-Assistentin von Hantari",
-    "greeting": "Hallo, ich bin Ada, die KI-Assistentin von Hantari. Fragen Sie mich zu Websites, Online-Buchung oder KI, in Ihrer Sprache. Wenn Sie lieber mit Ben sprechen, rufen wir Sie zurück.",
+    "greeting": "Hallo, ich bin Ada, die KI-Assistentin von Hantari. Erzählen Sie mir, was Sie aufbauen oder verbessern möchten, und ich zeige Ihnen, wie wir helfen können. Wenn Sie lieber mit Ben sprechen, rufen wir Sie zurück.",
     "log": "Chat mit Ada",
-    "suggest1": "Können Kunden online buchen?",
-    "suggest2": "Was kostet das?",
-    "suggest3": "Welche Projekte gibt es?",
+    "suggest1": "Können meine Kunden online buchen?",
+    "suggest2": "Was kostet eine Website?",
+    "suggest3": "Was kann KI für mein Geschäft tun?",
+    "suggest4": "Können Sie meine Website verbessern?",
+    "suggest5": "Welche Projekte gibt es schon?",
     "call": "Bitte rufen Sie mich zurück",
     "placeholder": "Schreiben Sie Ada …",
     "send": "Senden",
@@ -77,7 +79,7 @@
     "error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut oder schreiben Sie an hello@hantari.ro.",
     "off": "Ich kann gerade nicht antworten. Schreiben Sie an hello@hantari.ro oder hinterlassen Sie Ihre Nummer, und wir rufen Sie zurück.",
     "limit": "Das Limit für diesen Chat ist erreicht. Hinterlassen Sie Ihre Nummer, und Ben ruft Sie zurück, oder schreiben Sie an hello@hantari.ro.",
-    "notice": "Ada ist eine KI und kann Fehler machen. Chats werden 90 Tage gespeichert.",
+    "notice": "Ada ist eine KI und kann Fehler machen. Chats werden 90 Tage gespeichert, bei einem Rückrufwunsch länger.",
     "privacy": "Datenschutz"
   },
   "services": {

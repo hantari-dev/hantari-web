@@ -58,12 +58,14 @@
   },
   "ada": {
     "button": "Întreab-o pe Ada",
-    "role": "Asistentul AI al Hantari",
-    "greeting": "Bună, sunt Ada, asistentul AI al Hantari. Întreabă-mă despre site-uri, programări online sau AI, în limba ta. Dacă preferi să vorbești cu Ben, te sunăm noi.",
+    "role": "Asistenta AI a Hantari",
+    "greeting": "Bună, sunt Ada, asistenta AI a Hantari. Spune-mi ce vrei să construiești sau să îmbunătățești și îți arăt cum te putem ajuta. Dacă preferi să vorbești cu Ben, te sunăm noi.",
     "log": "Conversația cu Ada",
-    "suggest1": "Se pot face programări online?",
-    "suggest2": "Cât costă?",
-    "suggest3": "Ce proiecte aveți?",
+    "suggest1": "Clienții mei se pot programa online?",
+    "suggest2": "Cât costă un site?",
+    "suggest3": "Cu ce mă poate ajuta AI-ul?",
+    "suggest4": "Îmi puteți îmbunătăți site-ul actual?",
+    "suggest5": "Ce proiecte ați făcut până acum?",
     "call": "Vreau să mă sunați",
     "placeholder": "Scrie-i Adei…",
     "send": "Trimite",
@@ -77,7 +79,7 @@
     "error": "Ceva n-a mers. Încearcă din nou sau scrie-ne la hello@hantari.ro.",
     "off": "Acum nu pot răspunde. Scrie-ne la hello@hantari.ro sau lasă-ne numărul tău și te sunăm.",
     "limit": "Am ajuns la limita acestei conversații. Lasă-ne numărul tău și te sună Ben, sau scrie-ne la hello@hantari.ro.",
-    "notice": "Ada este un AI și poate greși. Conversațiile se păstrează 90 de zile.",
+    "notice": "Ada este un AI și poate greși. Conversațiile se păstrează 90 de zile sau mai mult, dacă ceri să te sunăm.",
     "privacy": "Confidențialitate"
   },
   "services": {

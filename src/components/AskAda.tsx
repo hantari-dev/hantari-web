@@ -10,6 +10,8 @@ import type { AdaEvent } from "@/app/api/ada/route";
 import { AdaSphere, type AdaMode } from "./AdaSphere";
 import { keepValues } from "./keepValues";
 
+const SUGGESTIONS = ["suggest1", "suggest2", "suggest3", "suggest4", "suggest5"] as const;
+
 type Item = { id: number; from: "visitor" | "ada"; text: string } | { id: number; from: "form" };
 
 /** One chat: what was said, and what Ada is doing. Kept while the visitor moves between pages. */
@@ -238,6 +240,11 @@ function Chat({ ada, onClose, sheet = false }: { ada: Ada; onClose: () => void; 
 
   const chip = "min-h-9 rounded-lg border px-3 py-1.5 text-left text-[13.5px] transition-colors disabled:opacity-60 max-lg:min-h-11 max-lg:text-[15px]";
   const newest = items.at(-1);
+  // Questions not asked yet: three to start with (two on phones), then one at a time, until the chat is well under way
+  const said = items.flatMap((i) => (i.from === "visitor" ? [i.text] : []));
+  const ideas = SUGGESTIONS.map((s) => t(s))
+    .filter((q) => !said.includes(q))
+    .slice(0, said.length === 0 ? (sheet ? 2 : 3) : said.length < 4 && !hasForm ? 1 : 0);
 
   return (
     <>
@@ -257,7 +264,7 @@ function Chat({ ada, onClose, sheet = false }: { ada: Ada; onClose: () => void; 
       <div ref={scroller} className="flex min-h-0 flex-1 flex-col gap-3.5 overflow-y-auto overscroll-contain px-5 py-[18px] text-[14.5px] leading-normal max-lg:text-base">
         {sheet && items.length === 0 && (
           <div className="shrink-0 self-center">
-            <AdaSphere size={96} />
+            <AdaSphere size={72} />
           </div>
         )}
         <p className="max-w-[350px]">{t("greeting")}</p>
@@ -270,7 +277,7 @@ function Chat({ ada, onClose, sheet = false }: { ada: Ada; onClose: () => void; 
             </p>
           ) : (
             <p key={item.id} className="max-w-[350px] whitespace-pre-wrap [overflow-wrap:anywhere]">
-              {item.text}
+              <WithLinks text={item.text} />
             </p>
           ),
         )}
@@ -280,14 +287,13 @@ function Chat({ ada, onClose, sheet = false }: { ada: Ada; onClose: () => void; 
       </div>
 
       <div className="flex flex-col gap-3 border-t border-stone px-5 pb-4 pt-3">
-        {(items.length === 0 || !hasForm) && (
+        {(ideas.length > 0 || !hasForm) && (
           <div className="flex flex-wrap gap-2">
-            {items.length === 0 &&
-              (["suggest1", "suggest2", "suggest3"] as const).map((s) => (
-                <button key={s} type="button" disabled={busy} onClick={() => void ada.ask(t(s))} className={`${chip} border-hairline hover:border-signal hover:text-[#233C99]`}>
-                  {t(s)}
-                </button>
-              ))}
+            {ideas.map((idea) => (
+              <button key={idea} type="button" disabled={busy} onClick={() => void ada.ask(idea)} className={`${chip} border-hairline hover:border-signal hover:text-[#233C99]`}>
+                {idea}
+              </button>
+            ))}
             {!hasForm && (
               <button type="button" disabled={busy} onClick={ada.showForm} className={`${chip} border-[#9ED0B2] bg-[#E3F1E8] font-medium text-[#145C38] hover:border-[#1E7A4A]`}>
                 {t("call")}
@@ -392,4 +398,25 @@ function ChatForm({ conversationId }: { conversationId?: string }) {
       )}
     </div>
   );
+}
+
+// Only our own addresses become links, so nothing else Ada might write can be clicked.
+const LINKS: Record<string, string> = {
+  "hello@hantari.ro": "mailto:hello@hantari.ro",
+  "lacta.ro": "https://lacta.ro",
+  "pflegemitkopfundherz.at": "https://pflegemitkopfundherz.at",
+  "agustinaflamenco.com": "https://agustinaflamenco.com",
+};
+const LINK_PATTERN = new RegExp(`(?<![\\w@./-])(${Object.keys(LINKS).map((k) => k.replace(/\./g, "\\.")).join("|")})(?![\\w@/-]|\\.\\w)`, "g");
+
+function WithLinks({ text }: { text: string }) {
+  return text.split(LINK_PATTERN).map((part, i) => {
+    const href = i % 2 ? LINKS[part] : undefined;
+    if (!href) return part;
+    return (
+      <a key={i} href={href} {...(href.startsWith("https") ? { target: "_blank", rel: "noopener" } : {})} className="text-signal underline underline-offset-2">
+        {part}
+      </a>
+    );
+  });
 }
