@@ -203,3 +203,36 @@
 .demo-nudge { display: inline-block; animation: demo-nudge 1.6s ease-in-out infinite; }
 @keyframes demo-nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
 @media (prefers-reduced-motion: reduce) { .demo-nudge { animation: none; } }
+
+/* ── Header logo: the bridge builds itself (AnimatedMark) ──
+   Three copies of the same mark, each showing one part, so the finished logo is exactly the still one. */
+.bridge-logo { position: relative; display: block; flex-shrink: 0; height: 26px; aspect-ratio: 66 / 76; }
+.bridge-logo-part { position: absolute; inset: 0; width: 100%; height: 100%; }
+.bridge-logo-left { clip-path: inset(0 74% 0 0); animation: bridge-left 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) 0.1s backwards; }
+.bridge-logo-right { clip-path: inset(0 0 0 74%); animation: bridge-right 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) 0.28s backwards; }
+.bridge-logo-span { clip-path: inset(0 24% 0 24%); animation: bridge-span 0.55s cubic-bezier(0.6, 0, 0.2, 1) 0.8s backwards; }
+.bridge-logo-light {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: linear-gradient(105deg, transparent 38%, rgb(255 255 255 / 0.85) 50%, transparent 62%) no-repeat 160% 0 / 300% 100%;
+  -webkit-mask: var(--bridge-mask) center / 100% 100% no-repeat;
+  mask: var(--bridge-mask) center / 100% 100% no-repeat;
+  --bridge-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 66 76'%3E%3Cpath d='M1.933 2.532A2.6 2.6 0 0 1 4.532 0L12.468 0A2.6 2.6 0 0 1 15.067 2.532L15.75 28.495A3.6 3.6 0 0 0 19.349 32L46.651 32A3.6 3.6 0 0 0 50.25 28.495L50.933 2.532A2.6 2.6 0 0 1 53.532 0L61.468 0A2.6 2.6 0 0 1 64.067 2.532L65.93 73.332A2.6 2.6 0 0 1 63.331 76L51.669 76A2.6 2.6 0 0 1 49.07 73.332L49.745 47.695A3.6 3.6 0 0 0 46.146 44L19.854 44A3.6 3.6 0 0 0 16.255 47.695L16.93 73.332A2.6 2.6 0 0 1 14.331 76L2.669 76A2.6 2.6 0 0 1 0.07 73.332Z'/%3E%3C/svg%3E");
+  animation: bridge-light 0.9s ease-in-out 1.3s;
+}
+/* The divider and the name follow the bridge when the page opens */
+.bridge-logo-name { animation: bridge-name 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) 0.95s backwards; }
+
+@keyframes bridge-left { from { clip-path: inset(100% 74% 0 0); } }
+@keyframes bridge-right { from { clip-path: inset(100% 0 0 74%); } }
+@keyframes bridge-span { from { clip-path: inset(0 76% 0 24%); } }
+@keyframes bridge-light {
+  0% { opacity: 1; background-position: 100% 0; }
+  100% { opacity: 1; background-position: 0% 0; }
+}
+@keyframes bridge-name { from { opacity: 0; clip-path: inset(0 100% 0 0); transform: translateX(-8px); } to { opacity: 1; clip-path: inset(0 0 0 0); transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .bridge-logo-part, .bridge-logo-light, .bridge-logo-name { animation: none; }
+}

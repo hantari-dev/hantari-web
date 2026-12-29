@@ -150,7 +150,7 @@ export function AskAda({ variant }: { variant: "header" | "mobile" }) {
           <div
             role="dialog"
             aria-label={t("log")}
-            className="absolute right-0 top-full z-40 mt-3 flex h-[min(720px,calc(100dvh-112px))] w-[432px] flex-col overflow-hidden rounded-[14px] border border-hairline bg-white text-ink shadow-[0_28px_56px_-20px_rgba(25,26,28,0.34)]"
+            className="absolute right-0 top-full z-40 mt-[18px] font-normal flex h-[min(720px,calc(100dvh-112px))] w-[432px] flex-col overflow-hidden rounded-[14px] border border-hairline bg-white text-ink shadow-[0_28px_56px_-20px_rgba(25,26,28,0.34)]"
           >
             <Chat ada={ada} onClose={close} />
           </div>

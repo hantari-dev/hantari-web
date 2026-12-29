@@ -70,7 +70,7 @@ export function CallBack({ variant }: { variant: "header" | "dark" | "mobile" })
           <div
             role="dialog"
             aria-label={t("button")}
-            className="absolute right-0 top-full z-40 mt-3 w-[392px] rounded-[14px] border border-hairline bg-white p-6 shadow-[0_28px_56px_-20px_rgba(25,26,28,0.28)]"
+            className="absolute right-0 top-full z-40 mt-[18px] font-normal w-[392px] rounded-[14px] border border-hairline bg-white p-6 shadow-[0_28px_56px_-20px_rgba(25,26,28,0.28)]"
           >
             <CallBackForm key={session} onClose={close} />
           </div>

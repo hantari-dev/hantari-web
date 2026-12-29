@@ -5,6 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { LANG_NAMES, routing, type Locale } from "@/i18n/routing";
 import { SERVICE_IDS } from "@/lib/services";
+import { AnimatedMark } from "./AnimatedMark";
 import { HMark } from "./Logo";
 import { AskAda } from "./AskAda";
 import { CallBack } from "./CallBack";
@@ -48,7 +49,7 @@ const getScrolled = () => window.scrollY > 24;
 const getScrolledServer = () => false;
 
 const panel =
-  "absolute top-full z-40 mt-2 rounded-[14px] border border-hairline bg-paper-raised shadow-[0_18px_40px_rgba(25,26,28,0.10)]";
+  "absolute top-full z-40 mt-2 rounded-[14px] border border-hairline bg-paper-raised font-normal shadow-[0_18px_40px_rgba(25,26,28,0.10)]";
 
 /** `ada`: whether the AI assistant is set up; without it her button isn't shown. */
 export function Header({ ada }: { ada: boolean }) {
@@ -127,7 +128,7 @@ export function Header({ ada }: { ada: boolean }) {
     setOpen(id);
   };
   const hoverClose = () => {
-    closeTimer.current = setTimeout(() => setOpen(null), 150);
+    closeTimer.current = setTimeout(() => setOpen(null), 260);
   };
   const toggle = (id: MenuId) => () => setOpen((cur) => (cur === id ? null : id));
 
@@ -143,32 +144,31 @@ export function Header({ ada }: { ada: boolean }) {
 
   return (
     <>
-    <header
-      className={`sticky top-0 z-30 transition-[background-color,border-color,box-shadow] duration-300 ${
-        mobileOpen
-          ? "border-b border-hairline bg-paper"
-          : scrolled
-            ? "border-b border-hairline bg-paper/90 backdrop-blur-md"
-            : "border-b border-transparent bg-paper"
-      }`}
-    >
-      <div className="container-page flex h-[72px] items-center justify-between lg:h-[84px]">
+    {/* A floating bar: the page scrolls behind it, and stays clickable on either side of it */}
+    <header className="pointer-events-none sticky top-0 z-30 px-3 pt-3 md:px-6 lg:pt-4">
+      <div
+        className={`pointer-events-auto relative mx-auto flex h-[60px] max-w-[1160px] items-center justify-between rounded-xl border pl-4 pr-2 transition-[background-color,border-color,box-shadow] duration-300 lg:h-[66px] lg:pl-5 lg:pr-[11px] ${
+          scrolled ? "border-hairline bg-white/95 shadow-[0_14px_36px_-16px_rgba(25,26,28,0.28)] backdrop-blur-md" : "border-hairline/70 bg-white"
+        }`}
+      >
         <Link href="/" aria-label={t("home")} className="flex items-center text-ink">
-          <HMark className="h-[24px] w-auto shrink-0" />
-          {/* The word collapses into the H once you scroll */}
-          <span
-            aria-hidden={scrolled}
-            className={`overflow-hidden whitespace-nowrap text-[15px] font-medium tracking-[0.22em] transition-[max-width,opacity,margin] duration-500 ease-out ${
-              scrolled ? "ml-0 max-w-0 opacity-0" : "ml-3 max-w-[140px] opacity-100"
-            }`}
-          >
-            HANTARI
-          </span>
+          <AnimatedMark>
+            {/* The divider and the name collapse into the H once you scroll */}
+            <span
+              aria-hidden={scrolled}
+              className={`overflow-hidden transition-[max-width,opacity] duration-500 max-[359px]:hidden ease-out ${scrolled ? "max-w-0 opacity-0" : "max-w-[170px] opacity-100"}`}
+            >
+              <span className="bridge-logo-name flex items-center whitespace-nowrap text-[15px] font-medium tracking-[0.2em]">
+                <span className="mx-3 h-7 w-px bg-ink/25" />
+                HANTARI
+              </span>
+            </span>
+          </AnimatedMark>
         </Link>
 
         {/* Desktop navigation */}
-        <nav ref={navRef} aria-label="Main" onClick={closeOnLink} className="hidden items-center gap-8 text-[15px] lg:flex">
-          <div className="relative" onMouseEnter={hoverOpen("services")} onMouseLeave={hoverClose}>
+        <nav ref={navRef} aria-label="Main" onClick={closeOnLink} className="hidden items-center gap-6 text-[15px] font-medium lg:flex xl:gap-7">
+          <div onMouseEnter={hoverOpen("services")} onMouseLeave={hoverClose}>
             <button
               type="button"
               className={trigger("services")}
@@ -198,7 +198,7 @@ export function Header({ ada }: { ada: boolean }) {
               <Chevron open={open === "studio"} />
             </button>
             {open === "studio" && (
-              <div id="menu-studio" className={`${panel} left-1/2 flex w-[320px] -translate-x-1/2 flex-col p-4`}>
+              <div id="menu-studio" className={`${panel} !mt-[18px] left-1/2 flex w-[320px] -translate-x-1/2 flex-col p-4`}>
                 {[
                   { href: "/about", label: t("about"), line: t("aboutLine") },
                   { href: "/#approach", label: t("approach"), line: t("approachLine") },
@@ -230,7 +230,7 @@ export function Header({ ada }: { ada: boolean }) {
               <Chevron open={open === "lang"} />
             </button>
             {open === "lang" && (
-              <div className={`${panel} -right-2 flex w-[180px] flex-col p-2`}>
+              <div className={`${panel} !mt-[18px] -right-2 flex w-[180px] flex-col p-2`}>
                 {routing.locales.map((l) => (
                   <button
                     key={l}
@@ -252,7 +252,7 @@ export function Header({ ada }: { ada: boolean }) {
             <CallBack variant="header" />
             <Link
               href="/start"
-              className="rounded-lg bg-ink px-[18px] py-[11px] text-sm font-medium text-paper transition-opacity hover:opacity-85"
+              className="flex h-[42px] items-center whitespace-nowrap rounded-lg bg-signal px-5 text-sm font-medium text-white transition-colors hover:bg-[#233C99]"
             >
               {t("start")}
             </Link>
@@ -265,7 +265,7 @@ export function Header({ ada }: { ada: boolean }) {
         <CallBack variant="mobile" />
         <button
           type="button"
-          className="-mr-2 flex h-11 w-11 items-center justify-center"
+          className="flex h-11 w-11 items-center justify-center"
           aria-label={mobileOpen ? t("closeMenu") : t("openMenu")}
           aria-expanded={mobileOpen}
           onClick={() => setMobileOpen((v) => !v)}
@@ -287,15 +287,16 @@ export function Header({ ada }: { ada: boolean }) {
       {/* Mobile menu: a full-screen layer with its own top bar, independent of the page header */}
       {mobileOpen && (
         <div className="fixed inset-0 z-50 flex flex-col bg-paper lg:hidden" role="dialog" aria-modal="true" aria-label={t("menu")}>
-          <div className="border-b border-hairline">
-            <div className="container-page flex h-[72px] items-center justify-between">
+          <div className="px-3 pt-3 md:px-6">
+            <div className="flex h-[60px] items-center justify-between rounded-xl border border-hairline bg-white pl-4 pr-2">
               <Link href="/" aria-label={t("home")} onClick={closeOnLink} className="flex items-center text-ink">
-                <HMark className="h-[24px] w-auto shrink-0" />
-                <span className="ml-3 text-[15px] font-medium tracking-[0.22em]">HANTARI</span>
+                <HMark className="h-[26px] w-auto shrink-0" />
+                <span className="mx-3 h-7 w-px bg-ink/25" />
+                <span className="text-[15px] font-medium tracking-[0.2em]">HANTARI</span>
               </Link>
               <button
                 type="button"
-                className="-mr-2 flex h-11 w-11 items-center justify-center"
+                className="flex h-11 w-11 items-center justify-center"
                 aria-label={t("closeMenu")}
                 onClick={() => setMobileOpen(false)}
               >
@@ -306,7 +307,7 @@ export function Header({ ada }: { ada: boolean }) {
             </div>
           </div>
           <div onClick={closeOnLink} className="flex-1 overflow-y-auto overscroll-contain">
-          <div className="container-page flex flex-col gap-8 pb-12 pt-4">
+          <div className="container-page flex flex-col gap-8 pb-12 pt-6">
             <div className="flex flex-col">
               <p className="eyebrow pb-2 !text-[11px]">{t("services")}</p>
               {SERVICE_IDS.map((id) => (
