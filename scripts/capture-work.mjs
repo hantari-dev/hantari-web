@@ -1,9 +1,10 @@
 /**
- * Takes the portfolio screenshots (public/work/*.jpg) from the live websites, on a computer and on a phone.
+ * Takes the portfolio's desktop screenshots (public/work/*-desktop.jpg) from the live websites.
+ * It replaces the pictures that are there, so name the project you want to refresh.
  *
  *   npm install --no-save playwright-core
- *   node scripts/capture-work.mjs            all projects
- *   node scripts/capture-work.mjs lacta      only one
+ *   node scripts/capture-work.mjs lacta      one project
+ *   node scripts/capture-work.mjs            all of them
  *
  * Uses the Chrome or Chromium installed on this computer.
  */
@@ -16,10 +17,8 @@ const SITES = {
   pflege: "https://pflegemitkopfundherz.at",
 };
 /** The window has a normal size, so each site looks as visitors see it; the picture goes further down the page. */
-const SCREENS = {
-  desktop: { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1.5, picture: 1500 },
-  mobile: { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, picture: 1100 },
-};
+const SCREEN = { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1.5 };
+const PICTURE_HEIGHT = 1500;
 /** Opening videos and entrance animations get this long before the picture is taken */
 const WAIT_MS = Number(process.env.WAIT_MS) || 5000;
 
@@ -41,25 +40,23 @@ mkdirSync("public/work", { recursive: true });
 let failed = false;
 for (const [key, url] of Object.entries(SITES)) {
   if (only.length && !only.includes(key)) continue;
-  for (const [kind, { picture, ...screen }] of Object.entries(SCREENS)) {
-    const context = await browser.newContext(screen);
-    try {
-      const page = await context.newPage();
-      await page.goto(url, { waitUntil: "load", timeout: 45_000 });
-      // Scroll down and back, so images and sections that load on scroll are there
-      await page.mouse.wheel(0, picture);
-      await page.waitForTimeout(1500);
-      await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
-      await page.waitForTimeout(WAIT_MS);
-      const path = `public/work/${key}-${kind}.jpg`;
-      await page.screenshot({ path, type: "jpeg", quality: 85, fullPage: true, clip: { x: 0, y: 0, width: screen.viewport.width, height: picture } });
-      console.log(`Saved ${path}`);
-    } catch (err) {
-      failed = true;
-      console.error(`${key} ${kind}: ${err.message.split("\n")[0]}`);
-    }
-    await context.close();
+  const context = await browser.newContext(SCREEN);
+  try {
+    const page = await context.newPage();
+    await page.goto(url, { waitUntil: "load", timeout: 45_000 });
+    // Scroll down and back, so images and sections that load on scroll are there
+    await page.mouse.wheel(0, PICTURE_HEIGHT);
+    await page.waitForTimeout(1500);
+    await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
+    await page.waitForTimeout(WAIT_MS);
+    const path = `public/work/${key}-desktop.jpg`;
+    await page.screenshot({ path, type: "jpeg", quality: 85, fullPage: true, clip: { x: 0, y: 0, width: SCREEN.viewport.width, height: PICTURE_HEIGHT } });
+    console.log(`Saved ${path}`);
+  } catch (err) {
+    failed = true;
+    console.error(`${key}: ${err.message.split("\n")[0]}`);
   }
+  await context.close();
 }
 await browser.close();
 process.exit(failed ? 1 : 0);

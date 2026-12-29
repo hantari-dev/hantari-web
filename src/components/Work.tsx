@@ -8,8 +8,8 @@ import { LactaArt, PflegeArt } from "@/components/art/Art";
 /**
  * The portfolio: one large card and smaller ones next to it, each with the website on a computer and on a phone.
  *
- * Screenshots are public/work/<key>-desktop.jpg and <key>-mobile.jpg; scripts/capture-work.mjs takes them.
- * A project without screenshots shows its drawing instead. New projects go at the end of the list (and need
+ * Screenshots: public/work/<key>-desktop.jpg (taken by scripts/capture-work.mjs) and <key>-phone.jpg (from a real
+ * phone, only the page without the browser bars, 1179 × 1940). Without a desktop one, the project's drawing is shown. New projects go at the end of the list (and need
  * their texts in messages/*.json); after the first three, cards continue two per row.
  */
 const PROJECTS = [
@@ -18,7 +18,7 @@ const PROJECTS = [
   { key: "pflege", name: "Pflege mit Kopf und Herz", url: "https://pflegemitkopfundherz.at", Art: PflegeArt, tint: "linear-gradient(155deg,#10231F 0%,#23483E 60%,#4C7A6B 100%)" },
 ] as const;
 
-const shot = (key: string, kind: "desktop" | "mobile") => {
+const shot = (key: string, kind: "desktop" | "phone") => {
   const file = `/work/${key}-${kind}.jpg`;
   return existsSync(join(process.cwd(), "public", file)) ? file : null;
 };
@@ -33,7 +33,7 @@ export function Work() {
           {PROJECTS.map(({ key, name, url, Art, tint }, i) => {
             const big = i === 0;
             const desktop = shot(key, "desktop");
-            const mobile = shot(key, "mobile");
+            const phone = shot(key, "phone");
             return (
               <a
                 key={key}
@@ -68,7 +68,7 @@ export function Work() {
                     }`}
                   >
                     {desktop ? (
-                      <Image src={desktop} alt="" fill sizes={big ? "(min-width: 1024px) 720px, 100vw" : "(min-width: 768px) 620px, 100vw"} className="object-cover object-left-top" />
+                      <Image src={desktop} alt="" fill sizes={big ? "(min-width: 1024px) 720px, 100vw" : "(min-width: 768px) 620px, 100vw"} className={`object-cover ${key === "agustina" ? "object-right-top" : "object-left-top"}`} />
                     ) : (
                       // The drawings show a browser window in the middle of a background: zoom in on the window
                       <div className={`absolute left-0 top-0 aspect-[716/420] max-w-none -translate-x-[21%] -translate-y-[16.5%] ${big ? "h-[140%]" : "w-[190%]"}`}>
@@ -76,13 +76,13 @@ export function Work() {
                       </div>
                     )}
                   </div>
-                  {mobile && (
+                  {phone && (
                     <div
-                      className={`absolute -bottom-4 overflow-hidden rounded-t-[14px] border-[3px] border-b-0 border-[#0B0D16] bg-[#0B0D16] shadow-[0_-8px_36px_rgba(0,0,0,0.45)] transition-transform duration-500 ease-out motion-safe:group-hover:-translate-y-3.5 ${
-                        big ? "left-6 top-[30%] w-[30%] md:left-9" : "left-6 top-[18%] w-[24%] md:left-7"
+                      className={`absolute -bottom-4 aspect-[1179/1940] overflow-hidden rounded-t-[14px] border-[3px] border-b-0 border-[#0B0D16] bg-[#0B0D16] shadow-[0_-8px_36px_rgba(0,0,0,0.45)] transition-transform duration-500 ease-out motion-safe:group-hover:-translate-y-3.5 ${
+                        big ? "left-5 top-[34%] md:left-9 lg:top-[43%]" : "left-5 top-[16%] md:left-7"
                       }`}
                     >
-                      <Image src={mobile} alt="" fill sizes="220px" className="object-cover object-top" />
+                      <Image src={phone} alt="" fill sizes="260px" className="object-cover object-top" />
                     </div>
                   )}
                 </div>
