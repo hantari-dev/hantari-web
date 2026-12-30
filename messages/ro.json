@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Hantari — Studio de software & AI",
-    "description": "Hantari este un studio de software & AI. Digitalizăm afaceri, modernizăm software și dăm viață ideilor — pentru afaceri, organizații și oameni cu o idee, din Timișoara pentru oriunde.",
+    "title": "Hantari — Site-uri, branduri și aplicații",
+    "description": "Hantari creează site-uri, branduri, aplicații de programări și asistenți AI, pentru afaceri, organizații și oameni cu o idee. De la prima schiță la găzduire și îngrijire, cu preț stabilit de la început.",
     "aboutTitle": "Despre noi",
     "startTitle": "Începe un proiect",
     "privacyTitle": "Confidențialitate"
@@ -83,12 +83,121 @@
     "privacy": "Confidențialitate"
   },
   "services": {
-    "apps": {
-      "name": "Aplicații web & desktop",
-      "line": "Software-ul de care are nevoie afacerea ta",
-      "long": "Construim aplicațiile de care ai nevoie — portaluri pentru clienți, instrumente interne și aplicații desktop — ușor de folosit și făcute să dureze.",
+    "websites": {
+      "name": "Site-uri & web design",
+      "line": "Rapide, clare și gândite pentru telefon",
+      "long": "Un site care te reprezintă și le spune oamenilor în câteva secunde ce faci și cum te găsesc.",
       "page": {
-        "intro": "Aplicații web și desktop gândite în jurul oamenilor care le folosesc — de la instrumente interne până la platforme pentru clienții tăi. Le vezi cum prind formă, cu o versiune de test încă din primele săptămâni, iar codul rămâne al tău.",
+        "intro": "Gândim site-ul în jurul oamenilor care îl vizitează și îl construim în cod propriu, fără o temă gata făcută. Nou de la zero sau cel vechi, renovat: vezi o versiune de test din primele săptămâni, iar totul rămâne al tău.",
+        "process": [
+          {
+            "t": "Ne cunoaștem",
+            "d": "Ce faci, pentru cine și ce ar trebui să facă mai departe cel care intră pe site."
+          },
+          {
+            "t": "Direcția vizuală",
+            "d": "Întâi aspectul: culori, fonturi, stilul fotografiilor și prima pagină, pe telefon și pe calculator."
+          },
+          {
+            "t": "Conținutul",
+            "d": "Te ajutăm să așezi paginile, să scrii textele și să alegi fotografiile."
+          },
+          {
+            "t": "Construcția",
+            "d": "Cod propriu, făcut să se încarce repede. Îl încerci pe un link de test și ne spui ce părere ai."
+          },
+          {
+            "t": "Lansarea",
+            "d": "Configurăm domeniul, conexiunea securizată și emailul, iar linkurile vechi duc la paginile noi."
+          },
+          {
+            "t": "Îngrijirea",
+            "d": "Găzduire, backup-uri, actualizări și mici modificări, dacă vrei să avem noi grijă de el."
+          }
+        ],
+        "get": [
+          "Un design făcut pentru tine, pe telefon, tabletă și calculator",
+          "Pagini care se încarcă repede și se citesc ușor",
+          "Una sau mai multe limbi",
+          "Un formular de contact sau de cerere care ajunge în emailul tău",
+          "Baza pentru Google: titluri, descrieri și structură clare",
+          "Domeniu, găzduire și certificat de securitate configurate",
+          "Un panou de administrare simplu, dacă vrei să schimbi singur texte și poze",
+          "Codul, conținutul și conturile sunt ale tale"
+        ],
+        "fit": [
+          "Primul site pentru o afacere sau o idee",
+          "Un site vechi în WordPress, lent sau greu de modificat",
+          "Cabinete, magazine, studiouri și meseriași",
+          "Artiști și portofolii",
+          "ONG-uri și asociații",
+          "Bloguri"
+        ],
+        "tools": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "PostgreSQL",
+          "Vercel"
+        ]
+      }
+    },
+    "branding": {
+      "name": "Branding & identitate vizuală",
+      "line": "Logo, culori, fonturi și direcție vizuală",
+      "long": "Un logo, culori, fonturi și un stil al fotografiilor care se potrivesc între ele, ca oamenii să te recunoască oriunde.",
+      "page": {
+        "intro": "Oamenii simt în câteva secunde dacă o afacere li se potrivește. Aflăm cum ar trebui să se simtă a ta, îți arătăm două direcții clare și o transformăm pe cea aleasă într-un brand pe care îl folosești în fiecare zi.",
+        "process": [
+          {
+            "t": "Ne cunoaștem",
+            "d": "O discuție scurtă despre afacerea ta, clienții tăi și impresia pe care vrei s-o lași."
+          },
+          {
+            "t": "Ce îți place și ce nu",
+            "d": "Ne arăți trei exemple care îți plac și trei care nu. Spun mai mult decât un chestionar lung."
+          },
+          {
+            "t": "Două direcții",
+            "d": "Două variante diferite, fiecare cu culori, fonturi, stil al fotografiilor și o pagină de exemplu, ca să poți compara."
+          },
+          {
+            "t": "Finisarea",
+            "d": "Lucrăm la cea aleasă până când se potrivește fiecare detaliu."
+          },
+          {
+            "t": "Predarea",
+            "d": "Primești toate fișierele și un ghid scurt de stil, pe care îl poate urma oricine."
+          }
+        ],
+        "get": [
+          "Un logo pentru ecran și tipar, în toate formatele uzuale",
+          "Culorile și fonturile tale, gata de folosit",
+          "Stilul fotografiilor și al imaginilor, cu exemple",
+          "Un ghid de stil pe o pagină",
+          "Șabloane pentru postări pe rețelele sociale",
+          "Carte de vizită și semnătură de email"
+        ],
+        "fit": [
+          "Afaceri noi, fără logo",
+          "Un brand care a îmbătrânit",
+          "Un logo neclar sau care nu poate fi mărit",
+          "Un site, cărți de vizită și postări care nu se potrivesc între ele"
+        ],
+        "tools": [
+          "Logo vectorial (SVG, PDF)",
+          "Culori pentru web și tipar",
+          "Șabloane Canva"
+        ]
+      }
+    },
+    "apps": {
+      "name": "Programări & aplicații",
+      "line": "Programări online, comenzi și panouri de administrare",
+      "long": "Clienții se programează sau comandă online, iar tu vezi totul într-un singur loc, în loc de notițe și Excel.",
+      "page": {
+        "intro": "Aplicații de programări, comenzi și administrare, gândite în jurul oamenilor care le folosesc, de la clienții tăi la echipa ta. Le vezi cum prind formă, cu o versiune de test din primele săptămâni, iar codul rămâne al tău.",
         "process": [
           {
             "t": "Descoperire",
@@ -127,7 +236,7 @@
         "fit": [
           "Portaluri pentru clienți și rezervări",
           "Instrumente interne: stocuri, comenzi, rapoarte",
-          "Site-uri de prezentare cu funcții reale",
+          "Cabinete, saloane și studiouri care fac programări la telefon",
           "Primul produs (MVP) pentru o idee nouă",
           "Aplicații de programări, ca Lacta",
           "Înlocuirea fișierelor Excel folosite de toată echipa"
@@ -143,222 +252,115 @@
         ]
       }
     },
-    "automation": {
-      "name": "Automatizare",
-      "line": "Mai puțină muncă manuală",
-      "long": "Pașii care se repetă — copiat date, trimis emailuri, făcut facturi și rapoarte — rulează singuri, corect și la timp.",
+    "search": {
+      "name": "Căutare Google & AI",
+      "line": "Găsit de oameni și de asistenții AI",
+      "long": "Pregătim site-ul și profilul tău Google, ca motoarele de căutare și asistenții AI să înțeleagă ce oferi.",
       "page": {
-        "intro": "Pașii care se repetă — copiat date, trimis emailuri, generat documente — pot rula singuri, corect și la timp, iar echipa ta câștigă ore pentru munca ce contează. Începem cu ce îți consumă cel mai mult timp și îți arătăm, în cifre, câte ore câștigi.",
+        "intro": "Oamenii caută pe Google, pe hartă și, tot mai des, întreabă un asistent AI. Avem grijă ca toate să găsească informații clare și corecte despre tine. Nimeni nu poate promite primul loc; noi putem face să fii ușor de găsit și ușor de înțeles.",
         "process": [
           {
-            "t": "Cartografiere",
-            "d": "Urmărim procesul de la cap la coadă și vedem ce se repetă și ce poate rula singur."
+            "t": "Cum stai azi",
+            "d": "Ce găsesc oamenii când te caută pe tine și ceea ce oferi."
           },
           {
-            "t": "Prioritizare",
-            "d": "Începem cu automatizările care aduc cel mai mult timp înapoi."
+            "t": "Întrebările potrivite",
+            "d": "Facem lista cu ce întreabă clienții tăi, în cuvintele lor."
           },
           {
-            "t": "Construire",
-            "d": "Fluxuri, scripturi și integrări care fac munca repetitivă în locul tău."
+            "t": "Pagini clare",
+            "d": "Fiecare serviciu are o pagină care răspunde la întrebările acestea, cu titluri și descrieri bune."
           },
           {
-            "t": "Testare pe date reale",
-            "d": "Rulăm în paralel cu felul în care lucrezi azi, până când totul iese corect."
+            "t": "Baza tehnică",
+            "d": "Viteză, afișare pe telefon, structura paginilor și date pe care le pot citi motoarele de căutare și asistenții AI."
           },
           {
-            "t": "Predare și monitorizare",
-            "d": "Îți arătăm cum funcționează și primești alerte dacă ceva are nevoie de atenție."
+            "t": "Profilul tău Google",
+            "d": "Program, fotografii, servicii și date de contact, complete și la fel peste tot."
+          },
+          {
+            "t": "Ce s-a schimbat",
+            "d": "Conectăm Google Search Console, ca să vezi ce căutări aduc oameni la tine."
           }
         ],
         "get": [
-          "Documente, facturi și rapoarte generate automat",
-          "Emailuri și notificări trimise la momentul potrivit",
-          "Date sincronizate între aplicații, fără copiere manuală",
-          "Un tablou de bord cu tot ce rulează",
-          "AI care citește emailuri și documente și completează singur datele",
-          "Alerte când ceva nu merge, înainte să observe clienții"
+          "Un raport scurt cu ce merită îmbunătățit întâi",
+          "Titluri și descrieri potrivite cu ce caută oamenii",
+          "Date structurate: cine ești, unde ești, ce oferi",
+          "Profilul Google Business creat sau pus la punct",
+          "Harta site-ului și Search Console conectate",
+          "Răspunsuri la întrebările frecvente, scrise ca să le poată folosi și asistenții AI",
+          "Limba potrivită pentru fiecare vizitator, la site-urile în mai multe limbi"
         ],
         "fit": [
-          "Rapoarte săptămânale sau lunare",
-          "Procesarea comenzilor și a facturilor",
-          "Onboarding pentru clienți sau angajați",
-          "Importuri și exporturi de date",
-          "Reminder-e pentru programări și plăți",
-          "Oferte și contracte generate din șabloane"
+          "Afaceri locale care vor să fie găsite în zonă",
+          "Site-uri noi care încă nu apar",
+          "Site-uri care trec la un design sau o adresă nouă",
+          "Afaceri cu clienți în mai multe țări"
         ],
         "tools": [
-          "Python",
-          "Node.js",
-          "n8n",
-          "API-uri",
-          "Google Workspace",
-          "Sarcini programate"
+          "Google Search Console",
+          "Google Business Profile",
+          "Schema.org",
+          "PageSpeed Insights"
         ]
       }
     },
     "ai": {
-      "name": "Soluții AI",
-      "line": "AI care lucrează pentru afacerea ta",
-      "long": "Punem AI la lucru în afacerea ta: agenți vocali care răspund la telefon, asistenți care îți cunosc documentele și procesarea automată a facturilor și emailurilor.",
+      "name": "AI & automatizare",
+      "line": "Asistenți, agenți vocali și mai puțină rutină",
+      "long": "Un asistent răspunde la întrebări și la telefon, iar sarcinile care se repetă, ca reminderele, facturile și rapoartele, merg singure.",
       "page": {
-        "intro": "Agenți vocali, asistenți, procesare de documente și căutare inteligentă — AI conectat la datele și instrumentele tale. Începem cu o sarcină concretă, măsurăm rezultatele și păstrăm un om în buclă acolo unde contează.",
+        "intro": "Începem cu o sarcină care îți ia timp: apeluri pierdute, aceleași întrebări în fiecare zi, date copiate dintr-o aplicație în alta. Construim ceva care o face în locul tău, testăm pe exemple reale și păstrăm un om acolo unde contează.",
         "process": [
           {
             "t": "Alegem sarcina",
-            "d": "Pornim de la o activitate concretă în care AI aduce valoare pe care o poți măsura."
+            "d": "Căutăm munca ce se repetă cel mai des și îți aduce cel mai mult timp înapoi."
           },
           {
             "t": "Date și acces",
-            "d": "Stabilim ce informații folosește și ce are voie să facă — datele rămân sub controlul tău."
+            "d": "Stabilim împreună ce poate citi și ce are voie să facă. Datele rămân sub controlul tău."
           },
           {
-            "t": "Prototip",
-            "d": "Un prototip funcțional în câteva zile, testat pe exemple reale."
+            "t": "Prototipul",
+            "d": "O primă versiune funcțională, testată pe exemplele tale reale."
           },
           {
-            "t": "Integrare",
-            "d": "Conectăm AI-ul la aplicațiile tale — calendar, email, bază de date, facturare — și, pentru agentul vocal, la linia ta de telefon."
+            "t": "Conectarea",
+            "d": "O legăm de ce folosești deja: calendar, email, magazin, facturare sau linia de telefon."
           },
           {
-            "t": "Evaluare continuă",
-            "d": "Măsurăm calitatea răspunsurilor și îmbunătățim pe parcurs."
+            "t": "Funcționare și îmbunătățire",
+            "d": "Verificăm rezultatele, primim o alertă dacă se oprește ceva și o îmbunătățim pe parcurs."
           }
         ],
         "get": [
-          "Agent vocal care răspunde la telefon 24/7, în română și în alte limbi",
-          "Programări, întrebări frecvente și comenzi preluate prin telefon, cu transfer la un om când e nevoie",
-          "Transcriere și rezumat după fiecare apel, direct în email sau CRM",
-          "Asistent care răspunde din documentele tale",
-          "Date extrase automat din PDF-uri, facturi și emailuri",
-          "Căutare în documente, în limbaj natural",
-          "Agenți care fac acțiuni: programări, comenzi, rezumate"
+          "Un asistent în chat care răspunde din informațiile tale",
+          "Un agent vocal care răspunde la telefon, face programări și dă apelul unui om când e nevoie",
+          "Remindere, confirmări și rapoarte trimise singure",
+          "Comenzi care devin facturi și AWB-uri, fără copiere",
+          "Date citite automat din emailuri, PDF-uri și facturi",
+          "Aplicațiile tale conectate: magazin, SmartBill sau Oblio, e-Factura, curieri, plăți, calendar",
+          "O alertă când ceva are nevoie de atenția ta"
         ],
         "fit": [
-          "Cabinete, clinici și saloane care pierd apeluri",
-          "Linii de suport și call center",
-          "Relații cu clienții și întrebări frecvente",
-          "Procesarea facturilor și a documentelor",
-          "Rezumate de emailuri și rapoarte",
-          "Programări și rezervări"
+          "Cabinete și saloane care pierd apeluri",
+          "Magazine online",
+          "Firme care emit multe facturi",
+          "Echipe care copiază date între aplicații",
+          "Întrebări ale clienților care se repetă zilnic"
         ],
         "tools": [
           "Claude (Anthropic)",
           "OpenAI",
-          "RAG",
-          "Agenți & tool use",
-          "PostgreSQL + pgvector",
-          "Voice AI (STT / TTS)",
-          "Telefonie VoIP"
-        ]
-      }
-    },
-    "integrations": {
-      "name": "Integrări",
-      "line": "Instrumentele tale — și AI — lucrând împreună",
-      "long": "Facem ca programele pe care le folosești deja — magazin, facturare, curieri, calendar — să comunice între ele și conectăm AI la instrumentele tale.",
-      "page": {
-        "intro": "Programele pe care le folosești deja pot lucra împreună — datele circulă singure între magazin, facturare, curieri și calendar. Fără copiere manuală și fără greșeli de tastare: o comandă nouă devine factură, AWB și email către client în câteva secunde.",
-        "process": [
-          {
-            "t": "Inventar",
-            "d": "Facem lista aplicațiilor tale și a datelor care trebuie să circule între ele."
-          },
-          {
-            "t": "Planul fluxului",
-            "d": "Stabilim cine trimite ce, când și ce se întâmplă în fiecare caz."
-          },
-          {
-            "t": "Conectare",
-            "d": "Construim legăturile prin API-urile oficiale ale fiecărui serviciu."
-          },
-          {
-            "t": "Testare",
-            "d": "Verificăm fiecare flux cu date reale, inclusiv cazurile mai rare."
-          },
-          {
-            "t": "Monitorizare",
-            "d": "Primești alerte dacă o conexiune are nevoie de atenție."
-          }
-        ],
-        "get": [
-          "e-Factura (ANAF) trimisă automat din magazin sau aplicație",
-          "SmartBill sau Oblio conectat la WooCommerce: comanda devine factură",
-          "AWB-uri generate automat (FAN Courier, Sameday, Cargus)",
-          "Programări sincronizate cu Google Calendar și Meet",
-          "Plăți online cu Stripe sau Netopia",
-          "AI peste toate: rezumate, răspunsuri, date extrase",
-          "Un singur loc în care vezi clienții, comenzile și plățile"
-        ],
-        "fit": [
-          "Magazine online",
-          "Cabinete și servicii cu programări",
-          "Firme care emit multe facturi",
-          "Echipe care mută date între aplicații",
-          "Afaceri care cresc mai repede decât procesele lor"
-        ],
-        "tools": [
-          "API-uri REST",
-          "Webhooks",
+          "Voice AI",
+          "n8n",
+          "Python",
           "e-Factura",
           "SmartBill / Oblio",
-          "WooCommerce",
           "Stripe",
-          "Netopia",
-          "Google APIs"
-        ]
-      }
-    },
-    "modernisation": {
-      "name": "Modernizare",
-      "line": "Software vechi, la standarde moderne",
-      "long": "Aducem software-ul tău vechi la standarde moderne — mai rapid, mai sigur și ușor de întreținut — fără să oprești activitatea.",
-      "page": {
-        "intro": "Software-ul care îți ține afacerea în mișcare poate fi adus la zi — mai rapid, mai sigur și ușor de întreținut, fără să oprești activitatea. Păstrăm ce funcționează, mutăm datele în siguranță și adăugăm ce lipsea: acces de pe telefon, rapoarte și integrări.",
-        "process": [
-          {
-            "t": "Evaluare",
-            "d": "Analizăm ce ai: cod, date, găzduire, securitate — și ce merită păstrat."
-          },
-          {
-            "t": "Strategie",
-            "d": "Alegem drumul potrivit: actualizare, reconstruire pe etape sau înlocuire."
-          },
-          {
-            "t": "Migrare pe etape",
-            "d": "Mutăm funcțiile pe rând, fără pauze în activitatea ta."
-          },
-          {
-            "t": "Date în siguranță",
-            "d": "Migrăm datele cu verificări și backup-uri la fiecare pas."
-          },
-          {
-            "t": "Cloud și susținere",
-            "d": "Găzduire modernă, backup-uri automate și actualizări regulate."
-          }
-        ],
-        "get": [
-          "Aplicație adusă pe tehnologii moderne",
-          "Mutare în cloud (AWS sau Vercel) cu backup-uri automate",
-          "Securitate mai bună și acces controlat",
-          "Performanță mai bună și costuri de găzduire clare",
-          "Documentație pentru tot sistemul",
-          "Acces de oriunde, inclusiv de pe telefon"
-        ],
-        "fit": [
-          "Aplicații interne folosite de ani de zile",
-          "Sisteme care au crescut odată cu afacerea",
-          "Servere proprii care pot trece în cloud",
-          "Evidențe în Excel sau Access care au devenit prea mari",
-          "Programe pentru care nu mai există suport"
-        ],
-        "tools": [
-          "AWS",
-          "Terraform",
-          "Docker",
-          "Linux",
-          "PostgreSQL",
-          "CI/CD"
+          "Netopia"
         ]
       }
     },
@@ -368,9 +370,9 @@
     }
   },
   "home": {
-    "title": "<services>Digitalizăm</services> afaceri, modernizăm software și dăm viață ideilor.",
-    "intro": "Hantari este un studio de software & AI pentru afaceri, organizații și oameni cu o idee — de la prima schiță până la lansare și mai departe, cu prețuri și termene clare, stabilite de la început.",
-    "ctaSecondary": "Ce facem",
+    "title": "<services>Site-uri</services>, branduri și aplicații care lucrează pentru afacerea ta.",
+    "intro": "Hantari creează ce văd clienții tăi și ce folosește echipa ta: de la logo și site la programări online și AI, cu preț și termen stabilite de la început.",
+    "ctaSecondary": "Vezi proiectele",
     "featureEyebrow": "Software & AI",
     "featureTitle": "Mai puțină muncă manuală. Mai mult timp pentru clienți.",
     "featureCta": "Cum lucrăm",
@@ -379,7 +381,7 @@
     "motionPlay": "Pornește animația",
     "servicesEyebrow": "Ce facem",
     "servicesTitle": "Cinci lucruri, făcute bine.",
-    "servicesIntro": "O echipă mică, care se mișcă repede și livrează — de la prima discuție până la software-ul care rulează în afacerea ta.",
+    "servicesIntro": "Începe cu unul și adaugă-le pe celelalte când ai nevoie de ele.",
     "workTitle": "Proiecte selectate",
     "lactaEyebrow": "Studiu de caz · Aplicație web",
     "lactaText": "Site cu programări online și asistent AI în chat pentru un consilier în alăptare, în română și spaniolă.",
@@ -393,22 +395,29 @@
     "approachEyebrow": "Viziunea noastră",
     "approachTitle": "Digitalul, la îndemâna oricui.",
     "approachLead": "Credem că orice afacere și orice idee merită să ajungă în digital. De aceea construim: digitalizăm afaceri, aducem software-ul vechi la zi și transformăm ideile în aplicații reale — făcute cu grijă, explicate simplu și pregătite pentru viitor.",
-    "step1Label": "01 · Înțelegem",
-    "step1Title": "Pornim de la idee — sau de la felul în care lucrezi azi.",
-    "step1Text": "O afacere de digitalizat, un sistem vechi de modernizat sau o idee nouă: întâi înțelegem ce există și stabilim împreună ce înseamnă „mai bine”.",
-    "step2Label": "02 · Construim",
-    "step2Title": "Pași pe care îi vezi.",
-    "step2Text": "Versiuni funcționale devreme și des — ideea prinde contur sub ochii tăi și știi mereu pentru ce plătești.",
-    "step3Label": "03 · Întreținem",
-    "step3Title": "Pe termen lung.",
-    "step3Text": "Rămânem alături și după lansare: găzduire, monitorizare și actualizări. Cei care au construit au grijă în continuare — ca mâine să meargă mai bine decât azi.",
     "ctaTitle": "Ai o idee sau o afacere pe care vrei s-o duci în digital?",
-    "ctaText": "Povestește-ne. Îți răspundem în cel mult o zi lucrătoare, cu un pas clar înainte."
+    "ctaText": "Povestește-ne. Îți răspundem în cel mult o zi lucrătoare, cu un pas clar înainte.",
+    "refreshTitle": "Site vechi? Păstrăm ce merge, înnoim restul.",
+    "refreshText": "Multe firme bune au încă un site WordPress de acum mulți ani, lent și încărcat. Păstrăm conținutul și adresa web și reconstruim restul în cod propriu, cu un aspect care ți se potrivește azi. Trage ca să compari.",
+    "change1Old": "WordPress cu o temă gata făcută",
+    "change1New": "Cod propriu, făcut doar pentru tine",
+    "change2Old": "Câțiva gigabytes, găzduire lentă",
+    "change2New": "Un site ușor, pe găzduire rapidă și modernă",
+    "change3Old": "Totul înghesuit pe o singură pagină",
+    "change3New": "Un mesaj clar și un singur pas următor",
+    "change4Old": "Nu are nimeni grijă de el",
+    "change4New": "Hantari îl găzduiește și îl ține la zi",
+    "zeroTitle": "De la zero la erou, cu o singură echipă.",
+    "zeroText": "Nu ai nevoie de un designer, un programator, o firmă de găzduire și încă cineva care să-i pună în legătură. Hantari se ocupă de tot, la un preț corect, stabilit de la început.",
+    "careTitle": "După lansare, rămânem alături.",
+    "careText": "Găzduire, backup-uri, actualizări și mici modificări, pentru un abonament lunar corect. Tu ai grijă de clienți, noi avem grijă de site.",
+    "careAdmin": "Vrei să schimbi singur textele și pozele? Adăugăm un panou de administrare simplu.",
+    "refreshNote": "Kestrova este o firmă inventată pentru acest exemplu. Roboții sunt creați de noi în 3D."
   },
   "about": {
     "eyebrow": "Despre Hantari",
-    "title": "Un studio mic pentru software practic.",
-    "intro": "Hantari este un studio de software & AI din Timișoara, care lucrează cu oameni de oriunde. Viziunea noastră e simplă: să ajutăm afacerile să se digitalizeze, să aducem software-ul vechi la standarde moderne și să transformăm ideile bune în produse care funcționează — folosind AI acolo unde rezolvă o problemă reală.",
+    "title": "Un studio mic pentru site-uri, branduri și aplicații.",
+    "intro": "Hantari este un studio de design și software din Timișoara, care lucrează cu oameni de oriunde. Ducem o afacere sau o idee până la capăt în online: aspectul, site-ul sau aplicația, găzduirea și îngrijirea, cu AI acolo unde rezolvă o problemă reală.",
     "imageLine": "Aducem ideile la lumină.",
     "howEyebrow": "Cum lucrăm",
     "p1Title": "Simplu, nu sofisticat.",
@@ -646,7 +655,7 @@
     "exitFullscreen": "Ieși din ecran complet",
     "introEyebrow": "Studio de software & AI · Timișoara",
     "introTitle": "Digitalul, la îndemâna oricui.",
-    "introText": "Digitalizăm afaceri, modernizăm software și dăm viață ideilor — cu prețuri și termene clare, stabilite de la început.",
+    "introText": "Creăm site-uri, branduri și aplicații și avem grijă de ele, cu prețuri și termene clare, stabilite de la început.",
     "servicesEyebrow": "Ce construim",
     "servicesTitle": "Cinci lucruri, făcute bine.",
     "howEyebrow": "Cum lucrăm",
@@ -775,5 +784,175 @@
     "scan": "Scanează pentru a începe un proiect",
     "fillNow": "Completăm formularul acum",
     "orEmail": "sau scrie-ne la"
+  },
+  "visuals": {
+    "care": {
+      "label": "O listă cu tot ce are Hantari în grijă la un site, bifată pe rând",
+      "url": "Îngrijire Hantari",
+      "site": "Site-ul Kestrova",
+      "live": "Online",
+      "title": "Verificat azi",
+      "m1": "Privire generală",
+      "m2": "Texte și poze",
+      "m3": "Mesaje",
+      "m4": "Setări",
+      "online": [
+        "Site-ul este online",
+        "Verificat zi și noapte"
+      ],
+      "backup": [
+        "Backup salvat",
+        "Azi-noapte, 03:00"
+      ],
+      "updates": [
+        "Actualizări instalate",
+        "Nu ai nimic de făcut"
+      ],
+      "emails": [
+        "Emailuri livrate",
+        "Cererile ajung la tine"
+      ],
+      "google": [
+        "Vizibil pe Google",
+        "Toate paginile pot fi găsite"
+      ],
+      "askWho": "Mesaj către Hantari",
+      "ask": "Pe 2 și 3 ianuarie suntem închiși. Puteți adăuga?",
+      "reply": "Gata, este pe site."
+    },
+    "site": {
+      "label": "Un site care prinde formă pe calculator și pe telefon",
+      "url": "pensiunea-alba.example",
+      "n1": "Camere",
+      "n2": "Mic dejun",
+      "n3": "Cum ajungi",
+      "title": "Dimineți peste nori.",
+      "text": "Șase camere liniștite la 1.200 m, cu mic dejun din grădina noastră.",
+      "btn": "Vezi datele libere",
+      "f1": "6 camere",
+      "f2": "Deschis tot anul",
+      "done": "Site publicat"
+    },
+    "brand": {
+      "label": "Un logo care se construiește și un brand în trei direcții",
+      "letters": "Clar pe hârtie\nși pe telefon",
+      "poster": "Dimineți peste nori.",
+      "role": "Gazda ta",
+      "direction": "Direcția {n}"
+    },
+    "search": {
+      "label": "O pensiune găsită într-o căutare și recomandată de un asistent AI",
+      "tab": "căutare",
+      "query": "pensiune liniștită la munte",
+      "biz": "Pensiunea Alba",
+      "url": "pensiunea-alba.example",
+      "title": "Camere liniștite peste nori",
+      "text": "Șase camere la 1.200 m, mic dejun din grădina noastră și parcare gratuită. Rezervi direct la noi.",
+      "assistant": "Asistent AI",
+      "question": "Unde putem sta două nopți la munte, cu un câine?",
+      "answer": "are șase camere liniștite, primește câini și ia rezervări pe site."
+    }
+  },
+  "zero": {
+    "label": "Un robot trece de la desen în linii la piese separate, este pornit și face cu mâna",
+    "play": "Pornește animația",
+    "pause": "Pune animația pe pauză",
+    "s1": {
+      "title": "Aspectul",
+      "i1": "Direcție vizuală",
+      "i2": "Logo, culori și fonturi",
+      "i3": "Designul paginilor, pentru telefon și calculator",
+      "i4": "Ajutor cu textele și fotografiile"
+    },
+    "s2": {
+      "title": "Construcția",
+      "i1": "Cod propriu, fără șabloane",
+      "i2": "Programări sau comenzi online",
+      "i3": "Emailuri automate",
+      "i4": "Serviciile pe care le folosești deja, conectate"
+    },
+    "s3": {
+      "title": "Lansarea",
+      "i1": "Domeniu și conexiune securizată",
+      "i2": "Adrese de email pentru firmă",
+      "i3": "Linkurile vechi duc la paginile noi",
+      "i4": "Pregătit pentru Google și căutarea AI"
+    },
+    "s4": {
+      "title": "Îngrijirea",
+      "i1": "Găzduire rapidă",
+      "i2": "Backup-uri și actualizări de securitate",
+      "i3": "Modificări când ai nevoie",
+      "i4": "O singură persoană căreia îi scrii"
+    },
+    "cards": {
+      "font": "Litere cu personalitate",
+      "b1": "Programări",
+      "b2": "Emailuri",
+      "b3": "Plăți",
+      "domain": "firmata.ro",
+      "online": "Online",
+      "result": "Firma ta, ușor de găsit",
+      "resultText": "Ce faci, unde ești și cum te găsesc, clar pentru oameni, Google și asistenți AI.",
+      "c1": "Backup salvat azi-noapte",
+      "c2": "Actualizări de securitate instalate",
+      "c3": "Site-ul este online",
+      "ask": "Puteți adăuga noul nostru program?",
+      "reply": "Gata, este pe site."
+    }
+  },
+  "refresh": {
+    "before": "2009",
+    "after": "Azi",
+    "label": "Compară site-ul vechi cu cel nou",
+    "old": {
+      "tag": "Roboți industriali & sisteme de automatizare",
+      "contact": "Tel./Fax: 0000-000.000",
+      "m1": "ACASA",
+      "m2": "DESPRE NOI",
+      "m3": "PRODUSE",
+      "m4": "DOWNLOAD",
+      "m5": "GALERIE",
+      "m6": "CONTACT",
+      "cat": "Categorii",
+      "c1": "Roboti sudura",
+      "c2": "Paletizare",
+      "c3": "Piese schimb",
+      "c4": "Controlere",
+      "c5": "Second hand",
+      "login": "Login clienti",
+      "title": "Bine ati venit pe site-ul nostru!",
+      "text": "Firma noastra este specializata in vanzarea, instalarea si service-ul robotilor industriali pentru diverse aplicatii. Oferim solutii complete la cele mai inalte standarde de calitate, pentru orice tip de industrie. Pentru o oferta de pret va rugam sa ne contactati telefonic sau prin fax.",
+      "more": "citeste...",
+      "r1": "Model|Sarcina|Detalii",
+      "r2": "KV-6 S|6 kg|PDF (14 MB)",
+      "r3": "KV-16 S|16 kg|PDF (22 MB)",
+      "r4": "KV-45 L|45 kg|la cerere",
+      "news": "Noutati",
+      "news1": "Vom fi prezenti la targul industrial, pavilionul 3.",
+      "news2": "Catalogul nou poate fi descarcat.",
+      "visits": "Vizitatori:",
+      "partners": "Partenerii nostri",
+      "partnersText": "Pagina in constructie. Va rugam reveniti!",
+      "foot": "Copyright 2009 Kestrova. Toate drepturile rezervate.",
+      "best": "Optimizat pentru 1024 x 768"
+    },
+    "new": {
+      "m1": "Roboți",
+      "m2": "Industrii",
+      "m3": "Suport",
+      "m4": "Companie",
+      "cta": "Vorbește cu noi",
+      "p1": "Umanoid",
+      "p2": "Brațe",
+      "p3": "Mobili",
+      "p4": "Software",
+      "title": "Lucrează\nalături\nde tine.",
+      "text": "K1 ridică, sortează și cară, și învață o sarcină nouă privind.",
+      "btn": "Vezi K1",
+      "s1": "172 cm|înălțime",
+      "s2": "15 kg|pe braț",
+      "s3": "8 h|cu o încărcare"
+    }
   }
 }

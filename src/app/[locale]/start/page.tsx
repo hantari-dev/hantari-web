@@ -15,7 +15,7 @@ export default async function StartPage({ params, searchParams }: PageProps<"/[l
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "start" });
 
-  // Links like /start?service=automation preselect that option.
+  // Links like /start?service=branding preselect that option.
   const sp = await searchParams;
   const requested = Array.isArray(sp.service) ? sp.service : sp.service ? [sp.service] : [];
   const initial = requested.filter((s): s is FormOption => (FORM_OPTIONS as readonly string[]).includes(s));

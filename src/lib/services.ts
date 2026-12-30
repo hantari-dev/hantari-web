@@ -1,9 +1,9 @@
 export const SERVICE_IDS = [
+  "websites",
+  "branding",
   "apps",
+  "search",
   "ai",
-  "automation",
-  "integrations",
-  "modernisation",
 ] as const;
 
 export type ServiceId = (typeof SERVICE_IDS)[number];

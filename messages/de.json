@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Hantari — Studio für Software & KI",
-    "description": "Hantari ist ein Studio für Software & KI. Wir digitalisieren Unternehmen, modernisieren ihre Software und erwecken Ideen zum Leben — für Unternehmen, Organisationen und Menschen mit einer Idee, von Timișoara aus, für überall.",
+    "title": "Hantari — Websites, Marken und Apps",
+    "description": "Hantari gestaltet und baut Websites, Marken, Buchungs-Apps und KI-Assistenten für Unternehmen, Organisationen und Menschen mit einer Idee. Von der ersten Skizze bis zu Hosting und Betreuung, mit einem Preis, der von Anfang an feststeht.",
     "aboutTitle": "Über uns",
     "startTitle": "Projekt starten",
     "privacyTitle": "Datenschutz"
@@ -83,12 +83,121 @@
     "privacy": "Datenschutz"
   },
   "services": {
-    "apps": {
-      "name": "Web- & Desktop-Apps",
-      "line": "Die Software, die Ihr Unternehmen braucht",
-      "long": "Wir entwickeln die Anwendungen, die Sie brauchen — Kundenportale, interne Tools und Desktop-Apps — einfach zu bedienen und für lange Zeit gebaut.",
+    "websites": {
+      "name": "Websites & Webdesign",
+      "line": "Schnell, klar und fürs Handy gemacht",
+      "long": "Eine Website, die zu Ihnen passt und in wenigen Sekunden zeigt, was Sie tun und wie man Sie erreicht.",
       "page": {
-        "intro": "Web- und Desktop-Anwendungen, gestaltet rund um die Menschen, die sie nutzen — von internen Tools bis zu Plattformen für Ihre Kunden. Sie sehen, wie sie Form annehmen, mit einer Testversion schon in den ersten Wochen, und der Code gehört Ihnen.",
+        "intro": "Wir gestalten Ihre Website für die Menschen, die sie besuchen, und bauen sie mit eigenem Code, ohne fertige Vorlage. Ganz neu oder Ihre alte Website erneuert: Eine Testversion sehen Sie schon in den ersten Wochen, und alles gehört Ihnen.",
+        "process": [
+          {
+            "t": "Kennenlernen",
+            "d": "Was Sie tun, für wen und was Besucher als Nächstes tun sollen."
+          },
+          {
+            "t": "Visuelle Richtung",
+            "d": "Zuerst das Aussehen: Farben, Schriften, Bildstil und die erste Seite, auf Handy und Computer."
+          },
+          {
+            "t": "Inhalte",
+            "d": "Wir helfen Ihnen, die Seiten zu ordnen, Texte zu schreiben und Fotos auszuwählen."
+          },
+          {
+            "t": "Umsetzung",
+            "d": "Eigener Code, der schnell lädt. Sie probieren alles über einen Testlink aus und geben Rückmeldung."
+          },
+          {
+            "t": "Online gehen",
+            "d": "Domain, sichere Verbindung und E-Mail sind eingerichtet, alte Links führen zu den neuen Seiten."
+          },
+          {
+            "t": "Betreuung",
+            "d": "Hosting, Backups, Updates und kleine Änderungen, wenn wir uns darum kümmern sollen."
+          }
+        ],
+        "get": [
+          "Ein Design nur für Sie, auf Handy, Tablet und Computer",
+          "Seiten, die schnell laden und gut lesbar sind",
+          "Eine oder mehrere Sprachen",
+          "Ein Kontakt- oder Anfrageformular, das in Ihrem Postfach ankommt",
+          "Die Grundlagen für Google: klare Titel, Beschreibungen und Struktur",
+          "Domain, Hosting und Sicherheitszertifikat eingerichtet",
+          "Ein einfacher Admin-Bereich, wenn Sie Texte und Fotos selbst ändern möchten",
+          "Code, Inhalte und Zugänge gehören Ihnen"
+        ],
+        "fit": [
+          "Die erste Website für ein Unternehmen oder eine Idee",
+          "Eine alte WordPress-Seite, die langsam oder schwer zu ändern ist",
+          "Praxen, Geschäfte, Studios und Handwerk",
+          "Künstlerinnen, Künstler und Portfolios",
+          "Vereine und gemeinnützige Organisationen",
+          "Blogs"
+        ],
+        "tools": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "PostgreSQL",
+          "Vercel"
+        ]
+      }
+    },
+    "branding": {
+      "name": "Branding & visuelle Identität",
+      "line": "Logo, Farben, Schrift und visuelle Richtung",
+      "long": "Logo, Farben, Schriften und Bildstil, die zusammenpassen, damit man Sie überall wiedererkennt.",
+      "page": {
+        "intro": "Menschen spüren in Sekunden, ob ein Unternehmen zu ihnen passt. Wir finden heraus, wie sich Ihres anfühlen soll, zeigen Ihnen zwei klare Richtungen und machen aus der gewählten eine Marke für jeden Tag.",
+        "process": [
+          {
+            "t": "Kennenlernen",
+            "d": "Ein kurzes Gespräch über Ihr Unternehmen, Ihre Kunden und den Eindruck, den Sie hinterlassen möchten."
+          },
+          {
+            "t": "Was gefällt und was nicht",
+            "d": "Sie zeigen uns drei Beispiele, die Ihnen gefallen, und drei, die es nicht tun. Das sagt mehr als ein langer Fragebogen."
+          },
+          {
+            "t": "Zwei Richtungen",
+            "d": "Zwei verschiedene Entwürfe, jeder mit Farben, Schriften, Bildstil und einer Beispielseite, damit Sie vergleichen können."
+          },
+          {
+            "t": "Feinschliff",
+            "d": "Wir arbeiten an der gewählten Richtung, bis jedes Detail stimmt."
+          },
+          {
+            "t": "Übergabe",
+            "d": "Sie bekommen alle Dateien und einen kurzen Styleguide, dem jeder folgen kann."
+          }
+        ],
+        "get": [
+          "Ein Logo für Bildschirm und Druck, in allen üblichen Formaten",
+          "Ihre Farben und Schriften, bereit zur Verwendung",
+          "Foto- und Bildstil mit Beispielen",
+          "Ein Styleguide auf einer Seite",
+          "Vorlagen für Beiträge in sozialen Medien",
+          "Visitenkarte und E-Mail-Signatur"
+        ],
+        "fit": [
+          "Neue Unternehmen ohne Logo",
+          "Eine Marke, die in die Jahre gekommen ist",
+          "Ein Logo, das unscharf ist oder sich nicht vergrößern lässt",
+          "Website, Karten und soziale Medien, die nicht zusammenpassen"
+        ],
+        "tools": [
+          "Vektorlogo (SVG, PDF)",
+          "Farben für Web und Druck",
+          "Canva-Vorlagen"
+        ]
+      }
+    },
+    "apps": {
+      "name": "Buchungen & Apps",
+      "line": "Online-Buchung, Bestellungen und Admin-Bereiche",
+      "long": "Kunden buchen oder bestellen online, und Sie sehen alles an einem Ort statt auf Zetteln und in Excel.",
+      "page": {
+        "intro": "Apps für Buchungen, Bestellungen und Verwaltung, gestaltet für die Menschen, die sie nutzen, von Ihren Kunden bis zu Ihrem Team. Sie sehen, wie sie Form annehmen, mit einer Testversion in den ersten Wochen, und der Code gehört Ihnen.",
         "process": [
           {
             "t": "Kennenlernen",
@@ -127,7 +236,7 @@
         "fit": [
           "Kundenportale und Terminbuchung",
           "Interne Tools: Lager, Bestellungen, Berichte",
-          "Präsentations-Websites mit echten Funktionen",
+          "Praxen, Salons und Studios, die telefonisch buchen",
           "Ein erstes Produkt (MVP) für eine neue Idee",
           "Buchungs-Apps, wie Lacta",
           "Ersatz für Excel-Dateien, in denen das ganze Team arbeitet"
@@ -143,221 +252,114 @@
         ]
       }
     },
-    "automation": {
-      "name": "Automatisierung",
-      "line": "Weniger Handarbeit",
-      "long": "Die Schritte, die sich wiederholen — Daten kopieren, E-Mails senden, Rechnungen und Berichte erstellen — laufen von selbst, korrekt und pünktlich.",
+    "search": {
+      "name": "Google & KI-Suche",
+      "line": "Gefunden von Menschen und von KI-Assistenten",
+      "long": "Wir richten Ihre Website und Ihr Google-Profil so ein, dass Suchmaschinen und KI-Assistenten verstehen, was Sie anbieten.",
       "page": {
-        "intro": "Die Schritte, die sich wiederholen — Daten kopieren, E-Mails senden, Dokumente erstellen — können von selbst laufen, korrekt und pünktlich, und Ihr Team gewinnt Stunden für die Arbeit, die zählt. Wir beginnen mit dem, was Sie am meisten Zeit kostet, und zeigen Ihnen in Zahlen, wie viele Stunden Sie zurückgewinnen.",
+        "intro": "Menschen suchen bei Google, auf der Karte und immer öfter mit einem KI-Assistenten. Wir sorgen dafür, dass alle klare und richtige Informationen über Sie finden. Den ersten Platz kann niemand versprechen; wir machen Sie leicht zu finden und leicht zu verstehen.",
         "process": [
           {
-            "t": "Bestandsaufnahme",
-            "d": "Wir verfolgen den Ablauf von Anfang bis Ende und sehen, was sich wiederholt und was von selbst laufen kann."
+            "t": "Der Stand heute",
+            "d": "Was man findet, wenn man nach Ihnen und Ihrem Angebot sucht."
           },
           {
-            "t": "Prioritäten",
-            "d": "Wir beginnen mit den Automatisierungen, die am meisten Zeit zurückgeben."
+            "t": "Die richtigen Fragen",
+            "d": "Wir sammeln, was Ihre Kunden fragen, in deren eigenen Worten."
           },
           {
-            "t": "Umsetzung",
-            "d": "Abläufe, Skripte und Integrationen, die die wiederkehrende Arbeit für Sie erledigen."
+            "t": "Klare Seiten",
+            "d": "Jede Leistung bekommt eine Seite, die diese Fragen beantwortet, mit guten Titeln und Beschreibungen."
           },
           {
-            "t": "Tests mit echten Daten",
-            "d": "Wir laufen parallel zu Ihrer heutigen Arbeitsweise, bis alles stimmt."
+            "t": "Technische Grundlagen",
+            "d": "Tempo, Handy-Ansicht, Seitenstruktur und Daten, die Suchmaschinen und KI-Assistenten lesen können."
           },
           {
-            "t": "Übergabe & Überwachung",
-            "d": "Wir zeigen Ihnen, wie alles funktioniert, und Sie werden benachrichtigt, wenn etwas Aufmerksamkeit braucht."
+            "t": "Ihr Google-Profil",
+            "d": "Öffnungszeiten, Fotos, Leistungen und Kontakt, vollständig und überall gleich."
+          },
+          {
+            "t": "Was sich verändert hat",
+            "d": "Wir verbinden die Google Search Console, damit Sie sehen, welche Suchen Menschen zu Ihnen bringen."
           }
         ],
         "get": [
-          "Dokumente, Rechnungen und Berichte automatisch erstellt",
-          "E-Mails und Benachrichtigungen zum richtigen Zeitpunkt versendet",
-          "Daten zwischen Anwendungen synchron, ohne manuelles Kopieren",
-          "Ein Dashboard mit allem, was läuft",
-          "KI, die E-Mails und Dokumente liest und die Daten selbst einträgt",
-          "Warnungen, wenn etwas nicht läuft, bevor es Ihre Kunden bemerken"
+          "Ein kurzer Bericht, was zuerst verbessert werden sollte",
+          "Titel, Beschreibungen und Überschriften, die zur Suche passen",
+          "Strukturierte Daten: wer Sie sind, wo Sie sind, was Sie anbieten",
+          "Ihr Google-Unternehmensprofil eingerichtet oder aufgeräumt",
+          "Sitemap und Search Console verbunden",
+          "Antworten auf häufige Fragen, die auch KI-Assistenten nutzen können",
+          "Die richtige Sprache für jeden Besucher, bei mehrsprachigen Websites"
         ],
         "fit": [
-          "Wöchentliche oder monatliche Berichte",
-          "Bearbeitung von Bestellungen und Rechnungen",
-          "Onboarding von Kunden oder Mitarbeitenden",
-          "Datenimporte und -exporte",
-          "Erinnerungen an Termine und Zahlungen",
-          "Angebote und Verträge aus Vorlagen"
+          "Lokale Unternehmen, die in der Nähe gefunden werden möchten",
+          "Neue Websites, die noch nicht erscheinen",
+          "Websites mit neuem Design oder neuer Adresse",
+          "Unternehmen mit Kunden in mehreren Ländern"
         ],
         "tools": [
-          "Python",
-          "Node.js",
-          "n8n",
-          "APIs",
-          "Google Workspace",
-          "Geplante Aufgaben"
+          "Google Search Console",
+          "Google-Unternehmensprofil",
+          "Schema.org",
+          "PageSpeed Insights"
         ]
       }
     },
     "ai": {
-      "name": "KI-Lösungen",
-      "line": "KI, die für Ihr Unternehmen arbeitet",
-      "long": "Wir bringen KI in Ihrem Unternehmen zum Einsatz: Sprachagenten, die ans Telefon gehen, Assistenten, die Ihre Dokumente kennen, und automatische Verarbeitung von Rechnungen und E-Mails.",
+      "name": "KI & Automatisierung",
+      "line": "Assistenten, Sprachagenten und weniger Routine",
+      "long": "Ein Assistent beantwortet Fragen und Anrufe, und wiederkehrende Aufgaben wie Erinnerungen, Rechnungen und Berichte laufen von selbst.",
       "page": {
-        "intro": "Sprachagenten, Assistenten, Dokumentenverarbeitung und intelligente Suche — KI, verbunden mit Ihren Daten und Tools. Wir beginnen mit einer konkreten Aufgabe, messen die Ergebnisse und behalten dort, wo es zählt, einen Menschen im Prozess.",
+        "intro": "Wir beginnen mit einer Aufgabe, die Ihre Zeit kostet: verpasste Anrufe, jeden Tag dieselben Fragen, Daten, die von einer App in die andere kopiert werden. Wir bauen etwas, das sie Ihnen abnimmt, testen es an echten Beispielen und lassen einen Menschen dort, wo es zählt.",
         "process": [
           {
             "t": "Die Aufgabe wählen",
-            "d": "Wir starten mit einer konkreten Aufgabe, bei der KI einen messbaren Nutzen bringt."
+            "d": "Wir suchen die Arbeit, die sich am häufigsten wiederholt und am meisten Zeit zurückbringt."
           },
           {
-            "t": "Daten & Zugriff",
-            "d": "Wir legen fest, welche Informationen sie nutzt und was sie tun darf — Ihre Daten bleiben unter Ihrer Kontrolle."
+            "t": "Daten und Zugriff",
+            "d": "Gemeinsam legen wir fest, was gelesen und was getan werden darf. Ihre Daten bleiben unter Ihrer Kontrolle."
           },
           {
             "t": "Prototyp",
-            "d": "Ein funktionierender Prototyp in wenigen Tagen, getestet an echten Beispielen."
+            "d": "Eine erste funktionierende Version, getestet an Ihren echten Beispielen."
           },
           {
-            "t": "Integration",
-            "d": "Wir verbinden die KI mit Ihren Anwendungen — Kalender, E-Mail, Datenbank, Rechnungsstellung — und, für den Sprachagenten, mit Ihrer Telefonleitung."
+            "t": "Verbinden",
+            "d": "Wir verknüpfen sie mit dem, was Sie schon nutzen: Kalender, E-Mail, Shop, Rechnungen oder Telefon."
           },
           {
-            "t": "Laufende Bewertung",
-            "d": "Wir messen die Qualität der Antworten und verbessern laufend."
+            "t": "Betrieb und Verbesserung",
+            "d": "Wir prüfen die Ergebnisse, werden benachrichtigt, wenn etwas stehen bleibt, und verbessern laufend."
           }
         ],
         "get": [
-          "Ein Sprachagent, der rund um die Uhr ans Telefon geht, auf Deutsch, Englisch und in anderen Sprachen",
-          "Termine, häufige Fragen und Bestellungen am Telefon, mit Übergabe an einen Menschen, wenn nötig",
-          "Transkript und Zusammenfassung nach jedem Anruf, direkt per E-Mail oder in Ihr CRM",
-          "Ein Assistent, der aus Ihren eigenen Dokumenten antwortet",
-          "Daten automatisch aus PDFs, Rechnungen und E-Mails ausgelesen",
-          "Suche in Dokumenten, in normaler Sprache",
-          "Agenten, die handeln: Termine, Bestellungen, Zusammenfassungen"
+          "Ein Chat-Assistent, der aus Ihren eigenen Informationen antwortet",
+          "Ein Sprachagent, der ans Telefon geht, Termine annimmt und bei Bedarf an einen Menschen übergibt",
+          "Erinnerungen, Bestätigungen und Berichte, die sich selbst verschicken",
+          "Bestellungen, die zu Rechnungen und Versandetiketten werden, ohne Kopieren",
+          "Daten, die automatisch aus E-Mails, PDFs und Rechnungen gelesen werden",
+          "Ihre Apps verbunden: Shop, Rechnungen, Versand, Zahlungen, Kalender",
+          "Eine Nachricht, wenn etwas Ihre Aufmerksamkeit braucht"
         ],
         "fit": [
-          "Praxen, Kliniken und Salons, die Anrufe verpassen",
-          "Support-Hotlines und Callcenter",
-          "Kundenfragen und FAQ",
-          "Verarbeitung von Rechnungen und Dokumenten",
-          "Zusammenfassungen von E-Mails und Berichten",
-          "Termine und Reservierungen"
+          "Praxen und Salons, die Anrufe verpassen",
+          "Onlineshops",
+          "Unternehmen mit vielen Rechnungen",
+          "Teams, die Daten zwischen Apps kopieren",
+          "Kundenfragen, die sich täglich wiederholen"
         ],
         "tools": [
           "Claude (Anthropic)",
           "OpenAI",
-          "RAG",
-          "Agenten & Tool-Nutzung",
-          "PostgreSQL + pgvector",
-          "Voice AI (STT / TTS)",
-          "VoIP-Telefonie"
-        ]
-      }
-    },
-    "integrations": {
-      "name": "Integrationen",
-      "line": "Ihre Tools — und KI — arbeiten zusammen",
-      "long": "Wir sorgen dafür, dass die Programme, die Sie schon nutzen — Shop, Rechnungsstellung, Versand, Kalender — miteinander sprechen, und verbinden KI mit Ihren Tools.",
-      "page": {
-        "intro": "Die Software, die Sie schon nutzen, kann zusammenarbeiten — Daten fließen von selbst zwischen Shop, Rechnungsstellung, Versand und Kalender. Kein manuelles Kopieren und keine Tippfehler: Eine neue Bestellung wird in Sekunden zu Rechnung, Versandetikett und E-Mail an den Kunden.",
-        "process": [
-          {
-            "t": "Bestandsaufnahme",
-            "d": "Wir listen Ihre Anwendungen auf und die Daten, die zwischen ihnen fließen müssen."
-          },
-          {
-            "t": "Ablaufplan",
-            "d": "Wir legen fest, wer was wann sendet und was in jedem Fall passiert."
-          },
-          {
-            "t": "Verbinden",
-            "d": "Wir bauen die Verbindungen über die offiziellen Schnittstellen (APIs) jedes Dienstes."
-          },
-          {
-            "t": "Tests",
-            "d": "Wir prüfen jeden Ablauf mit echten Daten, auch die selteneren Fälle."
-          },
-          {
-            "t": "Überwachung",
-            "d": "Sie werden benachrichtigt, wenn eine Verbindung Aufmerksamkeit braucht."
-          }
-        ],
-        "get": [
-          "E-Rechnungen automatisch aus Ihrem Shop oder Ihrer Anwendung",
-          "Ihr Rechnungsprogramm mit dem Onlineshop verbunden: Jede Bestellung wird zur Rechnung",
-          "Versandetiketten automatisch bei Ihrem Versanddienstleister erstellt",
-          "Termine synchron mit Google Calendar und Meet",
-          "Online-Zahlungen mit Stripe, PayPal oder anderen Anbietern",
-          "KI obendrauf: Zusammenfassungen, Antworten, ausgelesene Daten",
-          "Ein Ort, an dem Sie Kunden, Bestellungen und Zahlungen sehen"
-        ],
-        "fit": [
-          "Onlineshops",
-          "Praxen und Dienstleister mit Terminbuchung",
-          "Unternehmen mit vielen Rechnungen",
-          "Teams, die Daten zwischen Anwendungen hin- und herschieben",
-          "Unternehmen, die schneller wachsen als ihre Abläufe"
-        ],
-        "tools": [
-          "REST-APIs",
-          "Webhooks",
-          "E-Rechnung",
-          "WooCommerce",
+          "Sprach-KI",
+          "n8n",
+          "Python",
+          "Google Workspace",
           "Stripe",
-          "PayPal",
-          "Google APIs"
-        ]
-      }
-    },
-    "modernisation": {
-      "name": "Modernisierung",
-      "line": "Ältere Software, moderne Standards",
-      "long": "Wir bringen Ihre ältere Software auf moderne Standards — schneller, sicherer und leichter zu warten — ohne dass Ihr Betrieb stillsteht.",
-      "page": {
-        "intro": "Die Software, die Ihr Unternehmen am Laufen hält, lässt sich auf den neuesten Stand bringen — schneller, sicherer und leichter zu warten, ohne dass Ihr Betrieb stillsteht. Wir behalten, was funktioniert, übertragen Ihre Daten sicher und ergänzen, was gefehlt hat: Zugriff vom Handy, Berichte und Integrationen.",
-        "process": [
-          {
-            "t": "Analyse",
-            "d": "Wir sehen uns an, was Sie haben: Code, Daten, Hosting, Sicherheit — und was es wert ist, behalten zu werden."
-          },
-          {
-            "t": "Strategie",
-            "d": "Wir wählen den richtigen Weg: aktualisieren, schrittweise neu bauen oder ersetzen."
-          },
-          {
-            "t": "Migration in Etappen",
-            "d": "Wir übertragen Funktion für Funktion, ohne Ihren Betrieb zu unterbrechen."
-          },
-          {
-            "t": "Daten in Sicherheit",
-            "d": "Wir migrieren die Daten mit Prüfungen und Backups bei jedem Schritt."
-          },
-          {
-            "t": "Cloud & Betreuung",
-            "d": "Modernes Hosting, automatische Backups und regelmäßige Updates."
-          }
-        ],
-        "get": [
-          "Ihre Anwendung auf moderner Technologie",
-          "Umzug in die Cloud (AWS oder Vercel) mit automatischen Backups",
-          "Mehr Sicherheit und kontrollierter Zugriff",
-          "Bessere Leistung und klare Hosting-Kosten",
-          "Dokumentation für das gesamte System",
-          "Zugriff von überall, auch vom Handy"
-        ],
-        "fit": [
-          "Interne Anwendungen, die seit Jahren im Einsatz sind",
-          "Systeme, die mit dem Unternehmen gewachsen sind",
-          "Eigene Server, die in die Cloud wechseln können",
-          "Excel- oder Access-Listen, die zu groß geworden sind",
-          "Software, für die es keinen Support mehr gibt"
-        ],
-        "tools": [
-          "AWS",
-          "Terraform",
-          "Docker",
-          "Linux",
-          "PostgreSQL",
-          "CI/CD"
+          "REST-APIs"
         ]
       }
     },
@@ -367,9 +369,9 @@
     }
   },
   "home": {
-    "title": "Wir <services>digitalisieren</services> Unternehmen, modernisieren Software und erwecken Ideen zum Leben.",
-    "intro": "Hantari ist ein Studio für Software & KI — für Unternehmen, Organisationen und Menschen mit einer Idee. Von der ersten Skizze bis zum Start und darüber hinaus, mit klaren Preisen und Terminen, die von Anfang an feststehen.",
-    "ctaSecondary": "Was wir machen",
+    "title": "<services>Websites</services>, Marken und Apps, die für Ihr Unternehmen arbeiten.",
+    "intro": "Hantari gestaltet und baut, was Ihre Kunden sehen und was Ihr Team benutzt: von Logo und Website bis zu Online-Buchung und KI, mit Preis und Termin, die von Anfang an feststehen.",
+    "ctaSecondary": "Projekte ansehen",
     "featureEyebrow": "Software & KI",
     "featureTitle": "Weniger Handarbeit. Mehr Zeit für Ihre Kunden.",
     "featureCta": "So arbeiten wir",
@@ -378,7 +380,7 @@
     "motionPlay": "Animation abspielen",
     "servicesEyebrow": "Was wir machen",
     "servicesTitle": "Fünf Dinge, gut gemacht.",
-    "servicesIntro": "Ein kleines Team, das schnell arbeitet und liefert — vom ersten Gespräch bis zur Software, die in Ihrem Unternehmen läuft.",
+    "servicesIntro": "Beginnen Sie mit einem und ergänzen Sie die anderen, wenn Sie sie brauchen.",
     "workTitle": "Ausgewählte Projekte",
     "lactaEyebrow": "Fallstudie · Web-App",
     "lactaText": "Website mit Online-Buchung und KI-Chat-Assistent für eine Stillberaterin, auf Rumänisch und Spanisch.",
@@ -392,22 +394,29 @@
     "approachEyebrow": "Unsere Vision",
     "approachTitle": "Digital, für alle erreichbar.",
     "approachLead": "Wir glauben, dass jedes Unternehmen und jede Idee den Schritt ins Digitale verdient. Deshalb bauen wir: Wir digitalisieren Unternehmen, bringen ältere Software auf den neuesten Stand und machen aus Ideen echte Anwendungen — mit Sorgfalt gemacht, verständlich erklärt und zukunftssicher.",
-    "step1Label": "01 · Verstehen",
-    "step1Title": "Wir beginnen bei der Idee — oder bei Ihrer heutigen Arbeitsweise.",
-    "step1Text": "Ein Unternehmen, das digital werden soll, ein altes System zum Modernisieren oder eine ganz neue Idee: Zuerst verstehen wir, was es gibt, und vereinbaren gemeinsam, was „besser“ bedeutet.",
-    "step2Label": "02 · Bauen",
-    "step2Title": "Schritte, die Sie sehen.",
-    "step2Text": "Früh und oft funktionierende Versionen — Ihre Idee nimmt vor Ihren Augen Form an, und Sie wissen immer, wofür Sie bezahlen.",
-    "step3Label": "03 · Betreuen",
-    "step3Title": "Auf lange Sicht.",
-    "step3Text": "Wir bleiben auch nach dem Start an Ihrer Seite: Hosting, Überwachung und Updates. Wer es gebaut hat, kümmert sich weiter darum — damit morgen besser läuft als heute.",
     "ctaTitle": "Haben Sie eine Idee oder ein Unternehmen, das digital werden soll?",
-    "ctaText": "Erzählen Sie uns davon. Sie hören innerhalb eines Werktags von uns, mit einem klaren nächsten Schritt."
+    "ctaText": "Erzählen Sie uns davon. Sie hören innerhalb eines Werktags von uns, mit einem klaren nächsten Schritt.",
+    "refreshTitle": "Alte Website? Behalten, was gut ist, und den Rest erneuern.",
+    "refreshText": "Viele gute Unternehmen haben noch eine langsame, schwere WordPress-Seite von früher. Wir behalten Ihre Inhalte und Ihre Webadresse und bauen den Rest mit eigenem Code neu, mit einem Aussehen, das heute zu Ihnen passt. Ziehen Sie, um zu vergleichen.",
+    "change1Old": "WordPress mit fertiger Vorlage",
+    "change1New": "Eigener Code, nur für Sie gebaut",
+    "change2Old": "Ein paar Gigabyte, langsames Hosting",
+    "change2New": "Eine leichte Website auf schnellem, modernem Hosting",
+    "change3Old": "Alles auf eine Seite gedrängt",
+    "change3New": "Eine klare Botschaft und ein nächster Schritt",
+    "change4Old": "Niemand kümmert sich darum",
+    "change4New": "Hantari hostet sie und hält sie aktuell",
+    "zeroTitle": "Von null auf hundert, mit einem Team.",
+    "zeroText": "Sie brauchen keinen Designer, keinen Entwickler, keine Hosting-Firma und niemanden, der alle zusammenbringt. Hantari übernimmt alles, zu einem fairen Preis, der von Anfang an feststeht.",
+    "careTitle": "Nach dem Start bleiben wir da.",
+    "careText": "Hosting, Backups, Updates und kleine Änderungen für einen fairen Monatsbeitrag. Sie kümmern sich um Ihre Kunden, wir uns um Ihre Website.",
+    "careAdmin": "Sie möchten Texte und Fotos lieber selbst ändern? Wir ergänzen einen einfachen Admin-Bereich.",
+    "refreshNote": "Kestrova ist eine für dieses Beispiel erfundene Firma. Die Roboter sind unsere eigene 3D-Arbeit."
   },
   "about": {
     "eyebrow": "Über Hantari",
-    "title": "Ein kleines Studio für praktische Software.",
-    "intro": "Hantari ist ein Studio für Software & KI mit Sitz in Timișoara, Rumänien, und arbeitet mit Menschen überall. Unsere Vision ist einfach: Unternehmen beim Schritt ins Digitale helfen, ältere Software auf moderne Standards bringen und gute Ideen in funktionierende Produkte verwandeln — mit KI dort, wo sie ein echtes Problem löst.",
+    "title": "Ein kleines Studio für Websites, Marken und Apps.",
+    "intro": "Hantari ist ein Design- und Softwarestudio in Timișoara, Rumänien, und arbeitet mit Menschen überall. Wir bringen ein Unternehmen oder eine Idee ganz ins Netz: das Aussehen, die Website oder App, Hosting und Betreuung, mit KI dort, wo sie ein echtes Problem löst.",
     "imageLine": "Wir bringen Ideen ans Licht.",
     "howEyebrow": "So arbeiten wir",
     "p1Title": "Verständlich statt kompliziert.",
@@ -645,7 +654,7 @@
     "exitFullscreen": "Vollbild beenden",
     "introEyebrow": "Studio für Software & KI · Timișoara",
     "introTitle": "Digital, für alle erreichbar.",
-    "introText": "Wir digitalisieren Unternehmen, modernisieren Software und erwecken Ideen zum Leben — mit klaren Preisen und Terminen, die von Anfang an feststehen.",
+    "introText": "Wir gestalten und bauen Websites, Marken und Apps und betreuen sie, mit klaren Preisen und Terminen, die von Anfang an feststehen.",
     "servicesEyebrow": "Was wir bauen",
     "servicesTitle": "Fünf Dinge, gut gemacht.",
     "howEyebrow": "So arbeiten wir",
@@ -774,5 +783,175 @@
     "scan": "Scannen, um ein Projekt zu starten",
     "fillNow": "Jetzt gemeinsam das Formular ausfüllen",
     "orEmail": "oder schreiben Sie uns an"
+  },
+  "visuals": {
+    "care": {
+      "label": "Eine Liste mit allem, was Hantari für eine Website übernimmt, Punkt für Punkt abgehakt",
+      "url": "Hantari Betreuung",
+      "site": "Website Kestrova",
+      "live": "Online",
+      "title": "Heute geprüft",
+      "m1": "Überblick",
+      "m2": "Texte und Fotos",
+      "m3": "Nachrichten",
+      "m4": "Einstellungen",
+      "online": [
+        "Website ist online",
+        "Tag und Nacht geprüft"
+      ],
+      "backup": [
+        "Backup gespeichert",
+        "Letzte Nacht, 03:00"
+      ],
+      "updates": [
+        "Updates installiert",
+        "Sie müssen nichts tun"
+      ],
+      "emails": [
+        "E-Mails zugestellt",
+        "Anfragen kommen bei Ihnen an"
+      ],
+      "google": [
+        "Bei Google sichtbar",
+        "Alle Seiten sind auffindbar"
+      ],
+      "askWho": "Nachricht an Hantari",
+      "ask": "Am 2. und 3. Jänner haben wir zu. Können Sie das eintragen?",
+      "reply": "Erledigt, steht auf der Website."
+    },
+    "site": {
+      "label": "Eine Website nimmt auf Computer und Handy Form an",
+      "url": "pension-alba.example",
+      "n1": "Zimmer",
+      "n2": "Frühstück",
+      "n3": "Anreise",
+      "title": "Morgens über den Wolken.",
+      "text": "Sechs ruhige Zimmer auf 1.200 m, mit Frühstück aus unserem Garten.",
+      "btn": "Termine ansehen",
+      "f1": "6 Zimmer",
+      "f2": "Ganzjährig offen",
+      "done": "Website ist online"
+    },
+    "brand": {
+      "label": "Ein Logo wird konstruiert, eine Marke in drei Richtungen",
+      "letters": "Klar im Druck\nund am Handy",
+      "poster": "Morgens über den Wolken.",
+      "role": "Ihre Gastgeberin",
+      "direction": "Richtung {n}"
+    },
+    "search": {
+      "label": "Eine Pension, in der Suche gefunden und von einem KI-Assistenten empfohlen",
+      "tab": "Suche",
+      "query": "ruhige Pension in den Bergen",
+      "biz": "Pension Alba",
+      "url": "pension-alba.example",
+      "title": "Ruhige Zimmer über den Wolken",
+      "text": "Sechs Zimmer auf 1.200 m, Frühstück aus unserem Garten und gratis Parkplatz. Direkt bei uns buchen.",
+      "assistant": "KI-Assistent",
+      "question": "Wo können wir mit Hund zwei Nächte in den Bergen bleiben?",
+      "answer": "hat sechs ruhige Zimmer, nimmt Hunde auf und bietet Buchung auf der Website."
+    }
+  },
+  "zero": {
+    "label": "Ein Roboter wird von der Linienzeichnung zu einzelnen Teilen, geht an und winkt",
+    "play": "Animation abspielen",
+    "pause": "Animation anhalten",
+    "s1": {
+      "title": "Das Aussehen",
+      "i1": "Visuelle Richtung",
+      "i2": "Logo, Farben und Schriften",
+      "i3": "Seitendesign für Handy und Computer",
+      "i4": "Hilfe bei Texten und Fotos"
+    },
+    "s2": {
+      "title": "Die Umsetzung",
+      "i1": "Eigener Code, keine Vorlagen",
+      "i2": "Online-Buchung oder Bestellungen",
+      "i3": "Automatische E-Mails",
+      "i4": "Ihre bisherigen Dienste, verbunden"
+    },
+    "s3": {
+      "title": "Der Start",
+      "i1": "Domain und sichere Verbindung",
+      "i2": "E-Mail-Adressen für Ihr Unternehmen",
+      "i3": "Alte Links führen zu den neuen Seiten",
+      "i4": "Bereit für Google und KI-Suche"
+    },
+    "s4": {
+      "title": "Die Betreuung",
+      "i1": "Schnelles Hosting",
+      "i2": "Backups und Sicherheitsupdates",
+      "i3": "Änderungen, wenn Sie sie brauchen",
+      "i4": "Eine Person, der Sie schreiben"
+    },
+    "cards": {
+      "font": "Schrift mit Charakter",
+      "b1": "Buchung",
+      "b2": "E-Mails",
+      "b3": "Zahlungen",
+      "domain": "ihrefirma.at",
+      "online": "Online",
+      "result": "Ihre Firma, leicht zu finden",
+      "resultText": "Was Sie tun, wo Sie sind und wie man Sie erreicht, klar für Menschen, Google und KI-Assistenten.",
+      "c1": "Backup letzte Nacht gespeichert",
+      "c2": "Sicherheitsupdates installiert",
+      "c3": "Website ist online",
+      "ask": "Können Sie unsere neuen Öffnungszeiten eintragen?",
+      "reply": "Erledigt, steht auf der Website."
+    }
+  },
+  "refresh": {
+    "before": "2009",
+    "after": "Heute",
+    "label": "Alte und neue Website vergleichen",
+    "old": {
+      "tag": "Industrieroboter & Automatisierungssysteme",
+      "contact": "Tel./Fax: 0000-000.000",
+      "m1": "STARTSEITE",
+      "m2": "ÜBER UNS",
+      "m3": "PRODUKTE",
+      "m4": "DOWNLOADS",
+      "m5": "GALERIE",
+      "m6": "KONTAKT",
+      "cat": "Kategorien",
+      "c1": "Schweißroboter",
+      "c2": "Palettierung",
+      "c3": "Ersatzteile",
+      "c4": "Steuerungen",
+      "c5": "Gebrauchte",
+      "login": "Kundenlogin",
+      "title": "Willkommen auf unserer Homepage!",
+      "text": "Unsere Firma ist spezialisiert auf Verkauf, Installation und Service von Industrierobotern für verschiedene Anwendungen. Wir bieten Komplettlösungen auf höchstem Qualitätsniveau für alle Branchen. Für ein Angebot kontaktieren Sie uns bitte per Telefon oder Fax.",
+      "more": "mehr...",
+      "r1": "Modell|Traglast|Details",
+      "r2": "KV-6 S|6 kg|PDF (14 MB)",
+      "r3": "KV-16 S|16 kg|PDF (22 MB)",
+      "r4": "KV-45 L|45 kg|auf Anfrage",
+      "news": "Aktuelles",
+      "news1": "Besuchen Sie uns auf der Industriemesse, Halle 3.",
+      "news2": "Neuer Katalog zum Download verfügbar.",
+      "visits": "Besucher:",
+      "partners": "Unsere Partner",
+      "partnersText": "Seite im Aufbau. Bitte schauen Sie bald wieder vorbei!",
+      "foot": "Copyright 2009 Kestrova. Alle Rechte vorbehalten.",
+      "best": "Optimiert für 1024 x 768"
+    },
+    "new": {
+      "m1": "Roboter",
+      "m2": "Branchen",
+      "m3": "Support",
+      "m4": "Firma",
+      "cta": "Kontakt",
+      "p1": "Humanoid",
+      "p2": "Arme",
+      "p3": "Mobil",
+      "p4": "Software",
+      "title": "Arbeitet\nan Ihrer\nSeite.",
+      "text": "K1 hebt, sortiert, trägt und lernt durch Zusehen.",
+      "btn": "K1 kennenlernen",
+      "s1": "172 cm|groß",
+      "s2": "15 kg|pro Arm",
+      "s3": "8 h|pro Ladung"
+    }
   }
 }

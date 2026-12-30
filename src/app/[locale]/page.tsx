@@ -2,24 +2,21 @@ import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { Link } from "@/i18n/navigation";
-import { CONTACT_EMAIL, type ServiceId } from "@/lib/services";
+import { CONTACT_EMAIL, SERVICE_IDS, type ServiceId } from "@/lib/services";
 import { Reveal } from "@/components/Reveal";
 import { CallBack } from "@/components/CallBack";
 import { Work } from "@/components/Work";
 import { NightArt } from "@/components/art/Art";
+import { BeforeAfter } from "@/components/BeforeAfter";
+import { ZeroToHero } from "@/components/ZeroToHero";
+import { CareVisual } from "@/components/art/CareVisual";
 import { HeroMosaic } from "@/components/art/HeroMosaic";
 import { SERVICE_ART } from "@/components/art/serviceArt";
 
 const underline =
   "underline decoration-[3px] underline-offset-[10px] transition-colors hover:text-signal max-md:decoration-2 max-md:underline-offset-[6px]";
 
-const SERVICE_CARDS: { id: ServiceId; Art: React.ComponentType; big: boolean }[] = [
-  { id: "apps", Art: SERVICE_ART.apps, big: true },
-  { id: "ai", Art: SERVICE_ART.ai, big: true },
-  { id: "automation", Art: SERVICE_ART.automation, big: false },
-  { id: "integrations", Art: SERVICE_ART.integrations, big: false },
-  { id: "modernisation", Art: SERVICE_ART.modernisation, big: false },
-];
+const SERVICE_CARDS: { id: ServiceId; Art: React.ComponentType; big: boolean }[] = SERVICE_IDS.map((id, i) => ({ id, Art: SERVICE_ART[id], big: i < 2 }));
 
 export default function HomePage({ params }: PageProps<"/[locale]">) {
   const { locale } = use(params);
@@ -44,7 +41,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         <div className="flex flex-col gap-7 lg:col-span-4 lg:col-start-9 lg:pb-2">
           <p className="font-display text-[19px] leading-[1.45] md:text-[23px] md:leading-[1.4]">{t("intro")}</p>
           <div className="flex flex-wrap gap-3">
-            <Link href="/#services" className="rounded-lg border border-[#C9C4B8] px-[22px] py-[13px] text-[15px] transition-colors hover:border-ink">
+            <Link href="/#work" className="rounded-lg border border-[#C9C4B8] px-[22px] py-[13px] text-[15px] transition-colors hover:border-ink">
               {t("ctaSecondary")}
             </Link>
           </div>
@@ -108,26 +105,53 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         </div>
       </section>
 
-      <Work />
+      {/* Old website → new website */}
+      <section id="refresh" className="container-page scroll-mt-20 pb-16 md:pb-[150px]">
+        <div className="grid gap-6 pb-10 lg:grid-cols-12 lg:items-end lg:pb-14">
+          <h2 className="font-display text-[38px] leading-[1.05] md:text-[56px] lg:col-span-7">{t("refreshTitle")}</h2>
+          <p className="text-[17px] leading-relaxed text-graphite lg:col-span-4 lg:col-start-9">{t("refreshText")}</p>
+        </div>
+        <BeforeAfter />
+        <dl className="grid gap-x-10 gap-y-6 pt-8 sm:grid-cols-2 md:pt-10 lg:grid-cols-4">
+          {([1, 2, 3, 4] as const).map((n) => (
+            <div key={n} className="flex flex-col gap-2 border-t border-hairline pt-4">
+              <dt className="text-[15px] text-graphite">{t(`change${n}Old`)}</dt>
+              <dd className="text-[17px] font-medium leading-snug">{t(`change${n}New`)}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="pt-7 text-sm text-graphite">{t("refreshNote")}</p>
+      </section>
 
-      {/* Approach */}
-      <section id="approach" className="container-page scroll-mt-6">
-        <div className="flex flex-col gap-12 border-t border-hairline pb-16 pt-14 md:gap-16 md:pb-[150px] md:pt-[110px]">
-          <div className="flex flex-col gap-5">
-            <p className="eyebrow">{t("approachEyebrow")}</p>
-            <h2 className="font-display text-[38px] leading-[1.05] md:text-[64px]">{t("approachTitle")}</h2>
-            <p className="max-w-[860px] font-display text-[20px] leading-[1.45] text-graphite md:text-[26px]">{t("approachLead")}</p>
+      {/* From zero to online: everything one customer needs, from one team */}
+      <section id="approach" className="scroll-mt-6 bg-[#EDEAE2]">
+        <div className="container-page py-16 md:py-[130px]">
+          <div className="grid gap-6 pb-12 lg:grid-cols-12 lg:items-end lg:pb-[72px]">
+            <h2 className="font-display text-[38px] leading-[1.05] text-balance md:text-[56px] lg:col-span-7">{t("zeroTitle")}</h2>
+            <p className="text-[17px] leading-relaxed text-graphite lg:col-span-4 lg:col-start-9">{t("zeroText")}</p>
           </div>
-          <div className="grid gap-10 md:grid-cols-3 md:gap-12">
-            {([1, 2, 3] as const).map((n) => (
-              <div key={n} className="flex flex-col gap-3 border-t border-ink pt-6">
-                <span className="font-mono text-xs uppercase text-graphite">{t(`step${n}Label`)}</span>
-                <span className="text-xl font-medium">{t(`step${n}Title`)}</span>
-                <span className="leading-relaxed text-graphite">{t(`step${n}Text`)}</span>
-              </div>
-            ))}
+          <ZeroToHero />
+          <div className="mt-14 grid overflow-hidden rounded-2xl bg-paper md:mt-20 md:rounded-[22px] lg:grid-cols-[1.25fr_1fr]">
+            <div className="relative h-[250px] sm:h-[400px] lg:h-[480px]"><CareVisual /></div>
+            <div className="flex flex-col justify-center gap-5 p-7 md:p-12">
+              <h3 className="font-display text-[30px] leading-[1.08] md:text-[40px]">{t("careTitle")}</h3>
+              <p className="text-[17px] leading-relaxed text-graphite">{t("careText")}</p>
+              <p className="text-[17px] leading-relaxed text-graphite">{t("careAdmin")}</p>
+              <Link href="/start" className="mt-2 w-fit rounded-lg bg-signal px-[22px] py-[14px] text-[15px] font-medium text-white transition-colors hover:bg-[#233C99]">
+                {tn("start")}
+              </Link>
+            </div>
           </div>
         </div>
+      </section>
+
+      <Work />
+
+      {/* Vision */}
+      <section className="container-page flex flex-col gap-5 py-16 md:py-[130px]">
+        <p className="eyebrow">{t("approachEyebrow")}</p>
+        <h2 className="font-display text-[38px] leading-[1.05] md:text-[64px]">{t("approachTitle")}</h2>
+        <p className="max-w-[860px] font-display text-[20px] leading-[1.45] text-graphite md:text-[26px]">{t("approachLead")}</p>
       </section>
 
       {/* Call to action */}

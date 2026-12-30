@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
+import { routing } from "@/i18n/routing";
 import { Reveal } from "@/components/Reveal";
 import { NightArt } from "@/components/art/Art";
 import { SERVICE_ART } from "@/components/art/serviceArt";
@@ -14,6 +15,9 @@ type PageContent = {
   fit: string[];
   tools: string[];
 };
+
+/** Services were regrouped in January 2027: old addresses lead to the page that covers them now */
+const MOVED: Record<string, ServiceId> = { automation: "ai", integrations: "ai", modernisation: "websites" };
 
 const isService = (s: string): s is ServiceId => (SERVICE_IDS as readonly string[]).includes(s);
 
@@ -29,12 +33,16 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/services
   return {
     title: t(`${service}.name`),
     description: page.intro,
-    alternates: { canonical: `/${locale}/services/${service}` },
+    alternates: {
+      canonical: `/${locale}/services/${service}`,
+      languages: Object.fromEntries(routing.locales.map((l) => [l, `/${l}/services/${service}`])),
+    },
   };
 }
 
 export default async function ServicePage({ params }: PageProps<"/[locale]/services/[service]">) {
   const { locale, service } = await params;
+  if (Object.hasOwn(MOVED, service)) permanentRedirect(`/${locale}/services/${MOVED[service]}`);
   if (!isService(service)) notFound();
   setRequestLocale(locale);
 

@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { SERVICE_IDS } from "@/lib/services";
 
 const SITE = process.env.NEXT_PUBLIC_SITE_URL || "https://hantari.ro";
 const PAGES = [
@@ -6,7 +7,7 @@ const PAGES = [
   "/about",
   "/start",
   "/privacy",
-  ...["apps", "automation", "ai", "integrations", "modernisation"].map((s) => `/services/${s}`),
+  ...SERVICE_IDS.map((s) => `/services/${s}`),
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

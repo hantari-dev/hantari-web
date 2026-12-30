@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Hantari — Estudio de software & IA",
-    "description": "Hantari es un estudio de software & IA. Digitalizamos negocios, modernizamos software y damos vida a las ideas — para empresas, organizaciones y personas con una idea, desde Timișoara para todo el mundo.",
+    "title": "Hantari — Sitios web, marcas y aplicaciones",
+    "description": "Hantari diseña y crea sitios web, marcas, aplicaciones de reservas y asistentes de IA para negocios, organizaciones y personas con una idea. Del primer boceto al hosting y el cuidado, con precio acordado desde el principio.",
     "aboutTitle": "Nosotros",
     "startTitle": "Empieza un proyecto",
     "privacyTitle": "Privacidad"
@@ -83,12 +83,121 @@
     "privacy": "Privacidad"
   },
   "services": {
-    "apps": {
-      "name": "Aplicaciones web & de escritorio",
-      "line": "El software que tu negocio necesita",
-      "long": "Creamos las aplicaciones que necesitas — portales para clientes, herramientas internas y aplicaciones de escritorio — fáciles de usar y hechas para durar.",
+    "websites": {
+      "name": "Sitios y diseño web",
+      "line": "Rápidos, claros y pensados para el móvil",
+      "long": "Un sitio que se parece a ti y que cuenta en segundos qué haces y cómo encontrarte.",
       "page": {
-        "intro": "Aplicaciones web y de escritorio pensadas para las personas que las usan — desde herramientas internas hasta plataformas para tus clientes. Las ves tomar forma, con una versión de prueba desde las primeras semanas, y el código es tuyo.",
+        "intro": "Diseñamos tu sitio pensando en las personas que lo visitan y lo construimos con código propio, sin una plantilla ya hecha. Nuevo desde cero o tu sitio antiguo renovado: ves una versión de prueba en las primeras semanas y todo es tuyo.",
+        "process": [
+          {
+            "t": "Conocernos",
+            "d": "Qué haces, para quién y qué debería hacer después quien te visita."
+          },
+          {
+            "t": "Dirección visual",
+            "d": "Primero el aspecto: colores, tipografías, estilo de fotos y la primera página, en móvil y ordenador."
+          },
+          {
+            "t": "Contenido",
+            "d": "Te ayudamos a ordenar las páginas, escribir los textos y elegir las fotos."
+          },
+          {
+            "t": "Desarrollo",
+            "d": "Código propio, hecho para cargar rápido. Lo pruebas en un enlace y nos dices qué te parece."
+          },
+          {
+            "t": "Publicación",
+            "d": "Configuramos dominio, conexión segura y correo, y los enlaces antiguos llevan a las páginas nuevas."
+          },
+          {
+            "t": "Cuidado",
+            "d": "Hosting, copias de seguridad, actualizaciones y pequeños cambios, si quieres que nos ocupemos."
+          }
+        ],
+        "get": [
+          "Un diseño hecho para ti, en móvil, tableta y ordenador",
+          "Páginas que cargan rápido y se leen con facilidad",
+          "Uno o varios idiomas",
+          "Un formulario de contacto o de solicitud que llega a tu correo",
+          "Lo básico para Google: títulos, descripciones y estructura claros",
+          "Dominio, hosting y certificado de seguridad configurados",
+          "Un panel de administración sencillo, si quieres cambiar textos y fotos por tu cuenta",
+          "El código, el contenido y las cuentas son tuyos"
+        ],
+        "fit": [
+          "El primer sitio de un negocio o de una idea",
+          "Un WordPress antiguo, lento o difícil de cambiar",
+          "Consultorios, tiendas, estudios y oficios",
+          "Artistas y portafolios",
+          "ONG y asociaciones",
+          "Blogs"
+        ],
+        "tools": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "PostgreSQL",
+          "Vercel"
+        ]
+      }
+    },
+    "branding": {
+      "name": "Marca e identidad visual",
+      "line": "Logo, colores, tipografía y dirección visual",
+      "long": "Un logo, colores, tipografías y un estilo de fotos que combinan entre sí, para que te reconozcan en todas partes.",
+      "page": {
+        "intro": "La gente siente en segundos si un negocio le encaja. Descubrimos cómo debería sentirse el tuyo, te mostramos dos direcciones claras y convertimos la que elijas en una marca para usar todos los días.",
+        "process": [
+          {
+            "t": "Conocernos",
+            "d": "Una charla corta sobre tu negocio, tus clientes y la impresión que quieres dejar."
+          },
+          {
+            "t": "Lo que te gusta y lo que no",
+            "d": "Nos muestras tres ejemplos que te gustan y tres que no. Dicen más que un cuestionario largo."
+          },
+          {
+            "t": "Dos direcciones",
+            "d": "Dos propuestas distintas, cada una con colores, tipografías, estilo de fotos y una página de ejemplo, para que compares."
+          },
+          {
+            "t": "Ajustes",
+            "d": "Pulimos la que elijas hasta que encaje cada detalle."
+          },
+          {
+            "t": "Entrega",
+            "d": "Recibes todos los archivos y una guía de estilo breve que cualquiera puede seguir."
+          }
+        ],
+        "get": [
+          "Un logo para pantalla e impresión, en los formatos habituales",
+          "Tus colores y tipografías, listos para usar",
+          "Estilo de fotos e imágenes, con ejemplos",
+          "Una guía de estilo de una página",
+          "Plantillas para publicaciones en redes sociales",
+          "Tarjeta de visita y firma de correo"
+        ],
+        "fit": [
+          "Negocios nuevos sin logo",
+          "Una marca que ha envejecido",
+          "Un logo borroso o que no se puede ampliar",
+          "Un sitio, tarjetas y redes que no combinan entre sí"
+        ],
+        "tools": [
+          "Logo vectorial (SVG, PDF)",
+          "Colores para web e impresión",
+          "Plantillas de Canva"
+        ]
+      }
+    },
+    "apps": {
+      "name": "Reservas y aplicaciones",
+      "line": "Reservas online, pedidos y paneles de administración",
+      "long": "Tus clientes reservan o piden online y tú lo ves todo en un solo lugar, en vez de notas y Excel.",
+      "page": {
+        "intro": "Aplicaciones de reservas, pedidos y administración pensadas para quienes las usan, desde tus clientes hasta tu equipo. Las ves tomar forma, con una versión de prueba en las primeras semanas, y el código es tuyo.",
         "process": [
           {
             "t": "Descubrimiento",
@@ -127,7 +236,7 @@
         "fit": [
           "Portales para clientes y reservas",
           "Herramientas internas: inventario, pedidos, informes",
-          "Sitios de presentación con funciones reales",
+          "Consultorios, salones y estudios que reservan por teléfono",
           "Un primer producto (MVP) para una idea nueva",
           "Aplicaciones de reservas, como Lacta",
           "Sustituir las hojas de Excel que usa todo el equipo"
@@ -143,221 +252,114 @@
         ]
       }
     },
-    "automation": {
-      "name": "Automatización",
-      "line": "Menos trabajo manual, menos idas y vueltas",
-      "long": "Los pasos que se repiten — copiar datos, enviar correos, hacer facturas e informes — funcionan solos, sin errores y a tiempo.",
+    "search": {
+      "name": "Google y búsqueda con IA",
+      "line": "Que te encuentren las personas y los asistentes de IA",
+      "long": "Preparamos tu sitio y tu perfil de Google para que los buscadores y los asistentes de IA entiendan lo que ofreces.",
       "page": {
-        "intro": "Los pasos que se repiten — copiar datos, enviar correos, generar documentos — pueden funcionar solos, sin errores y a tiempo, y tu equipo recupera horas para el trabajo que importa. Empezamos por lo que más tiempo te quita y te mostramos, en cifras, cuántas horas recuperas.",
+        "intro": "La gente busca en Google, en el mapa y, cada vez más, preguntando a un asistente de IA. Nos ocupamos de que todos encuentren información clara y correcta sobre ti. Nadie puede prometer el primer puesto; sí podemos hacer que sea fácil encontrarte y entenderte.",
         "process": [
           {
-            "t": "Mapeo",
-            "d": "Seguimos el proceso de principio a fin y vemos qué se repite y qué puede funcionar solo."
+            "t": "Cómo estás hoy",
+            "d": "Qué encuentra la gente cuando te busca a ti y lo que ofreces."
           },
           {
-            "t": "Prioridades",
-            "d": "Empezamos por las automatizaciones que más tiempo te devuelven."
+            "t": "Las preguntas correctas",
+            "d": "Hacemos una lista de lo que preguntan tus clientes, con sus palabras."
           },
           {
-            "t": "Desarrollo",
-            "d": "Flujos, scripts e integraciones que hacen el trabajo repetitivo por ti."
+            "t": "Páginas claras",
+            "d": "Cada servicio tiene una página que responde a esas preguntas, con buenos títulos y descripciones."
           },
           {
-            "t": "Pruebas con datos reales",
-            "d": "Funcionamos en paralelo con tu forma actual de trabajar hasta que todo sale bien."
+            "t": "Base técnica",
+            "d": "Velocidad, versión móvil, estructura y datos que los buscadores y los asistentes de IA pueden leer."
           },
           {
-            "t": "Entrega y supervisión",
-            "d": "Te mostramos cómo funciona y recibes alertas si algo necesita atención."
+            "t": "Tu perfil de Google",
+            "d": "Horarios, fotos, servicios y contacto, completos e iguales en todas partes."
+          },
+          {
+            "t": "Qué ha cambiado",
+            "d": "Conectamos Google Search Console para que veas qué búsquedas te traen visitas."
           }
         ],
         "get": [
-          "Documentos, facturas e informes generados automáticamente",
-          "Correos y notificaciones enviados en el momento justo",
-          "Datos sincronizados entre aplicaciones, sin copiar a mano",
-          "Un panel donde ves todo lo que está funcionando",
-          "IA que lee correos y documentos y completa los datos sola",
-          "Alertas cuando algo falla, antes de que lo noten tus clientes"
+          "Un informe breve con lo que conviene mejorar primero",
+          "Títulos y descripciones que coinciden con lo que la gente busca",
+          "Datos estructurados: quién eres, dónde estás, qué ofreces",
+          "Tu perfil de Google Business creado o puesto al día",
+          "Mapa del sitio y Search Console conectados",
+          "Respuestas a preguntas frecuentes, escritas para que también las usen los asistentes de IA",
+          "El idioma adecuado para cada visitante, en sitios con varios idiomas"
         ],
         "fit": [
-          "Informes semanales o mensuales",
-          "Procesamiento de pedidos y facturas",
-          "Incorporación de clientes o empleados",
-          "Importación y exportación de datos",
-          "Recordatorios de citas y pagos",
-          "Presupuestos y contratos generados a partir de plantillas"
+          "Negocios locales que quieren que los encuentren cerca",
+          "Sitios nuevos que todavía no aparecen",
+          "Sitios que cambian de diseño o de dirección",
+          "Negocios con clientes en varios países"
         ],
         "tools": [
-          "Python",
-          "Node.js",
-          "n8n",
-          "APIs",
-          "Google Workspace",
-          "Tareas programadas"
+          "Google Search Console",
+          "Google Business Profile",
+          "Schema.org",
+          "PageSpeed Insights"
         ]
       }
     },
     "ai": {
-      "name": "Soluciones de IA",
-      "line": "IA que trabaja para tu negocio",
-      "long": "Ponemos la IA a trabajar en tu negocio: agentes de voz que atienden el teléfono, asistentes que conocen tus documentos y el procesamiento automático de facturas y correos.",
+      "name": "IA y automatización",
+      "line": "Asistentes, agentes de voz y menos rutina",
+      "long": "Un asistente responde preguntas y llamadas, y las tareas que se repiten, como recordatorios, facturas e informes, funcionan solas.",
       "page": {
-        "intro": "Agentes de voz, asistentes, procesamiento de documentos y búsqueda inteligente — IA conectada a tus datos y herramientas. Empezamos por una tarea concreta, medimos los resultados y mantenemos a una persona en el proceso donde importa.",
+        "intro": "Empezamos por una tarea que te quita tiempo: llamadas perdidas, las mismas preguntas cada día, datos copiados de una aplicación a otra. Creamos algo que la hace por ti, lo probamos con ejemplos reales y mantenemos a una persona donde importa.",
         "process": [
           {
             "t": "Elegir la tarea",
-            "d": "Partimos de una tarea concreta en la que la IA aporta un valor que se puede medir."
+            "d": "Buscamos el trabajo que más se repite y que más tiempo te devuelve."
           },
           {
             "t": "Datos y accesos",
-            "d": "Decidimos qué información usa y qué puede hacer — tus datos siguen bajo tu control."
+            "d": "Decidimos juntos qué puede leer y qué puede hacer. Tus datos siguen bajo tu control."
           },
           {
             "t": "Prototipo",
-            "d": "Un prototipo funcional en pocos días, probado con ejemplos reales."
+            "d": "Una primera versión funcional, probada con tus ejemplos reales."
           },
           {
-            "t": "Integración",
-            "d": "Conectamos la IA a tus aplicaciones — calendario, correo, base de datos, facturación — y, para el agente de voz, a tu línea telefónica."
+            "t": "Conexión",
+            "d": "La unimos a lo que ya usas: calendario, correo, tienda, facturación o línea telefónica."
           },
           {
-            "t": "Evaluación continua",
-            "d": "Medimos la calidad de las respuestas y seguimos mejorando."
+            "t": "Funcionamiento y mejora",
+            "d": "Revisamos los resultados, recibimos una alerta si algo se detiene y la mejoramos con el tiempo."
           }
         ],
         "get": [
-          "Un agente de voz que atiende el teléfono 24/7, en español, rumano y otros idiomas",
-          "Citas, preguntas frecuentes y pedidos por teléfono, con traspaso a una persona cuando hace falta",
-          "Transcripción y resumen de cada llamada, directo a tu correo o CRM",
-          "Un asistente que responde a partir de tus propios documentos",
-          "Datos extraídos automáticamente de PDF, facturas y correos",
-          "Búsqueda en tus documentos con lenguaje natural",
-          "Agentes que realizan acciones: reservas, pedidos, resúmenes"
+          "Un asistente de chat que responde con tu propia información",
+          "Un agente de voz que atiende el teléfono, toma reservas y pasa la llamada a una persona cuando hace falta",
+          "Recordatorios, confirmaciones e informes que se envían solos",
+          "Pedidos que se convierten en facturas y etiquetas de envío, sin copiar",
+          "Datos leídos automáticamente de correos, PDF y facturas",
+          "Tus aplicaciones conectadas: tienda, facturación, envíos, pagos, calendario",
+          "Una alerta cuando algo necesita tu atención"
         ],
         "fit": [
-          "Consultorios, clínicas y salones que pierden llamadas",
-          "Líneas de soporte y centros de llamadas",
-          "Preguntas de clientes y preguntas frecuentes",
-          "Procesamiento de facturas y documentos",
-          "Resúmenes de correos e informes",
-          "Citas y reservas"
+          "Consultorios y salones que pierden llamadas",
+          "Tiendas online",
+          "Negocios que emiten muchas facturas",
+          "Equipos que copian datos entre aplicaciones",
+          "Preguntas de clientes que se repiten cada día"
         ],
         "tools": [
           "Claude (Anthropic)",
           "OpenAI",
-          "RAG",
-          "Agentes y uso de herramientas",
-          "PostgreSQL + pgvector",
-          "IA de voz (STT / TTS)",
-          "Telefonía VoIP"
-        ]
-      }
-    },
-    "integrations": {
-      "name": "Integraciones",
-      "line": "Tus herramientas — y la IA — trabajando juntas",
-      "long": "Hacemos que los programas que ya usas — tienda, facturación, envíos, calendario — se comuniquen entre sí y conectamos la IA a tus herramientas.",
-      "page": {
-        "intro": "El software que ya usas puede trabajar en conjunto — los datos fluyen solos entre tu tienda, la facturación, los envíos y el calendario. Sin copiar a mano y sin errores de tecleo: un pedido nuevo se convierte en factura, etiqueta de envío y correo al cliente en segundos.",
-        "process": [
-          {
-            "t": "Inventario",
-            "d": "Hacemos una lista de tus aplicaciones y de los datos que deben moverse entre ellas."
-          },
-          {
-            "t": "Plan de flujos",
-            "d": "Decidimos quién envía qué, cuándo y qué pasa en cada caso."
-          },
-          {
-            "t": "Conexión",
-            "d": "Creamos los enlaces a través de las APIs oficiales de cada servicio."
-          },
-          {
-            "t": "Pruebas",
-            "d": "Revisamos cada flujo con datos reales, incluidos los casos menos frecuentes."
-          },
-          {
-            "t": "Supervisión",
-            "d": "Recibes alertas si una conexión necesita atención."
-          }
-        ],
-        "get": [
-          "Facturación electrónica emitida automáticamente desde tu tienda o aplicación",
-          "Tu sistema de facturación conectado a la tienda online: cada pedido se convierte en factura",
-          "Etiquetas de envío generadas automáticamente con tu empresa de mensajería",
-          "Reservas sincronizadas con Google Calendar y Meet",
-          "Pagos online con Stripe, PayPal u otras pasarelas",
-          "IA por encima: resúmenes, respuestas, datos extraídos",
-          "Un solo lugar para ver clientes, pedidos y pagos"
-        ],
-        "fit": [
-          "Tiendas online",
-          "Consultorios y servicios que trabajan con reservas",
-          "Negocios que emiten muchas facturas",
-          "Equipos que mueven datos entre aplicaciones",
-          "Negocios que crecen más rápido que sus procesos"
-        ],
-        "tools": [
-          "APIs REST",
-          "Webhooks",
-          "Facturación electrónica",
-          "WooCommerce",
+          "IA de voz",
+          "n8n",
+          "Python",
+          "Google Workspace",
           "Stripe",
-          "PayPal",
-          "Google APIs"
-        ]
-      }
-    },
-    "modernisation": {
-      "name": "Modernización",
-      "line": "Software antiguo, estándares modernos",
-      "long": "Llevamos tu software antiguo a los estándares actuales — más rápido, más seguro y más fácil de mantener — sin detener tu trabajo.",
-      "page": {
-        "intro": "El software que mantiene en marcha tu negocio se puede actualizar — más rápido, más seguro y más fácil de mantener, sin detener tu trabajo. Conservamos lo que funciona, migramos tus datos con seguridad y añadimos lo que faltaba: acceso desde el móvil, informes e integraciones.",
-        "process": [
-          {
-            "t": "Evaluación",
-            "d": "Analizamos lo que tienes: código, datos, hosting, seguridad — y lo que vale la pena conservar."
-          },
-          {
-            "t": "Estrategia",
-            "d": "Elegimos el camino adecuado: actualizar, reconstruir por etapas o reemplazar."
-          },
-          {
-            "t": "Migración por etapas",
-            "d": "Movemos las funciones una a una, sin detener tu negocio."
-          },
-          {
-            "t": "Datos protegidos",
-            "d": "Migramos los datos con verificaciones y copias de seguridad en cada paso."
-          },
-          {
-            "t": "Nube y soporte",
-            "d": "Hosting moderno, copias de seguridad automáticas y actualizaciones periódicas."
-          }
-        ],
-        "get": [
-          "Tu aplicación con tecnología actual",
-          "Migrada a la nube (AWS o Vercel) con copias de seguridad automáticas",
-          "Más seguridad y accesos controlados",
-          "Mejor rendimiento y gastos de hosting claros",
-          "Documentación de todo el sistema",
-          "Acceso desde cualquier lugar, también desde el móvil"
-        ],
-        "fit": [
-          "Aplicaciones internas usadas durante años",
-          "Sistemas que crecieron junto con el negocio",
-          "Servidores propios listos para pasar a la nube",
-          "Registros en Excel o Access que ya se quedaron pequeños",
-          "Programas que ya no tienen soporte"
-        ],
-        "tools": [
-          "AWS",
-          "Terraform",
-          "Docker",
-          "Linux",
-          "PostgreSQL",
-          "CI/CD"
+          "APIs REST"
         ]
       }
     },
@@ -367,9 +369,9 @@
     }
   },
   "home": {
-    "title": "<services>Digitalizamos</services> negocios, modernizamos software y damos vida a las ideas.",
-    "intro": "Hantari es un estudio de software & IA para empresas, organizaciones y personas con una idea — desde el primer boceto hasta el lanzamiento y después, con precios y plazos claros, acordados desde el principio.",
-    "ctaSecondary": "Qué hacemos",
+    "title": "<services>Sitios web</services>, marcas y aplicaciones que trabajan para tu negocio.",
+    "intro": "Hantari diseña y crea lo que ven tus clientes y lo que usa tu equipo: del logo y el sitio web a las reservas online y la IA, con precio y plazo acordados desde el principio.",
+    "ctaSecondary": "Ver proyectos",
     "featureEyebrow": "Software & IA",
     "featureTitle": "Menos trabajo manual. Más tiempo para tus clientes.",
     "featureCta": "Cómo trabajamos",
@@ -378,7 +380,7 @@
     "motionPlay": "Reproducir la animación",
     "servicesEyebrow": "Qué hacemos",
     "servicesTitle": "Cinco cosas, bien hechas.",
-    "servicesIntro": "Un equipo pequeño que avanza rápido y cumple — desde la primera conversación hasta el software funcionando en tu negocio.",
+    "servicesIntro": "Empieza por una y suma las demás cuando las necesites.",
     "workTitle": "Proyectos seleccionados",
     "lactaEyebrow": "Caso de estudio · Aplicación web",
     "lactaText": "Sitio con reservas online y un asistente de IA en chat para una consultora de lactancia, en rumano y español.",
@@ -392,22 +394,29 @@
     "approachEyebrow": "Nuestra visión",
     "approachTitle": "Lo digital, al alcance de todos.",
     "approachLead": "Creemos que todo negocio y toda idea merecen llegar a lo digital. Por eso construimos: digitalizamos negocios, actualizamos el software antiguo y convertimos ideas en aplicaciones reales — hechas con cuidado, explicadas con claridad y preparadas para el futuro.",
-    "step1Label": "01 · Entendemos",
-    "step1Title": "Partimos de la idea — o de cómo trabajas hoy.",
-    "step1Text": "Un negocio para digitalizar, un sistema antiguo para modernizar o una idea nueva: primero entendemos lo que existe y acordamos juntos qué significa “mejor”.",
-    "step2Label": "02 · Construimos",
-    "step2Title": "Pasos que puedes ver.",
-    "step2Text": "Versiones funcionales desde temprano y con frecuencia — tu idea toma forma frente a ti y siempre sabes por qué estás pagando.",
-    "step3Label": "03 · Mantenemos",
-    "step3Title": "A largo plazo.",
-    "step3Text": "Seguimos a tu lado después del lanzamiento: hosting, supervisión y actualizaciones. Quienes lo construyeron lo siguen cuidando — para que mañana funcione mejor que hoy.",
     "ctaTitle": "¿Tienes una idea o un negocio que quieres llevar a lo digital?",
-    "ctaText": "Cuéntanos. Te respondemos en un máximo de 1 día hábil, con un próximo paso claro."
+    "ctaText": "Cuéntanos. Te respondemos en un máximo de 1 día hábil, con un próximo paso claro.",
+    "refreshTitle": "¿Sitio antiguo? Conservamos lo que funciona y renovamos el resto.",
+    "refreshText": "Muchos buenos negocios siguen con un WordPress de hace años, lento y pesado. Conservamos tu contenido y tu dirección web, y reconstruimos el resto con código propio y un aspecto que encaja con quien eres hoy. Arrastra para comparar.",
+    "change1Old": "WordPress con una plantilla ya hecha",
+    "change1New": "Código propio, hecho solo para ti",
+    "change2Old": "Un par de gigabytes, hosting lento",
+    "change2New": "Un sitio ligero en un hosting rápido y moderno",
+    "change3Old": "Todo apretado en una sola página",
+    "change3New": "Un mensaje claro y un solo paso siguiente",
+    "change4Old": "Nadie se ocupa de él",
+    "change4New": "Hantari lo aloja y lo mantiene al día",
+    "zeroTitle": "De cero a cien, con un solo equipo.",
+    "zeroText": "No necesitas un diseñador, un programador, una empresa de hosting y alguien que los coordine. Hantari se ocupa de todo, a un precio justo acordado desde el principio.",
+    "careTitle": "Después del lanzamiento, seguimos contigo.",
+    "careText": "Hosting, copias de seguridad, actualizaciones y pequeños cambios por una cuota mensual justa. Tú cuidas de tus clientes y nosotros de tu sitio.",
+    "careAdmin": "¿Prefieres cambiar textos y fotos por tu cuenta? Añadimos un panel de administración sencillo.",
+    "refreshNote": "Kestrova es una empresa inventada para este ejemplo. Los robots son trabajo nuestro en 3D."
   },
   "about": {
     "eyebrow": "Sobre Hantari",
-    "title": "Un estudio pequeño para software práctico.",
-    "intro": "Hantari es un estudio de software & IA con base en Timișoara, Rumania, que trabaja con personas de todo el mundo. Nuestra visión es simple: ayudar a los negocios a digitalizarse, llevar el software antiguo a estándares actuales y convertir buenas ideas en productos que funcionan — usando IA donde resuelve un problema real.",
+    "title": "Un estudio pequeño para sitios web, marcas y aplicaciones.",
+    "intro": "Hantari es un estudio de diseño y software con base en Timișoara, Rumania, que trabaja con personas de todo el mundo. Llevamos un negocio o una idea hasta el final: el aspecto, el sitio o la aplicación, el hosting y el cuidado, con IA donde resuelve un problema real.",
     "imageLine": "Llevamos las ideas a la luz.",
     "howEyebrow": "Cómo trabajamos",
     "p1Title": "Claro antes que ingenioso.",
@@ -645,7 +654,7 @@
     "exitFullscreen": "Salir de pantalla completa",
     "introEyebrow": "Estudio de software & IA · Timișoara",
     "introTitle": "Lo digital, al alcance de todos.",
-    "introText": "Digitalizamos negocios, modernizamos software y damos vida a las ideas — con precios y plazos claros, acordados desde el principio.",
+    "introText": "Diseñamos y creamos sitios web, marcas y aplicaciones, y los cuidamos, con precios y plazos claros acordados desde el principio.",
     "servicesEyebrow": "Qué construimos",
     "servicesTitle": "Cinco cosas, bien hechas.",
     "howEyebrow": "Cómo trabajamos",
@@ -774,5 +783,175 @@
     "scan": "Escanea para empezar un proyecto",
     "fillNow": "Completemos el formulario ahora",
     "orEmail": "o escríbenos a"
+  },
+  "visuals": {
+    "care": {
+      "label": "Una lista con todo lo que Hantari cuida en un sitio, marcada paso a paso",
+      "url": "Cuidado Hantari",
+      "site": "Sitio de Kestrova",
+      "live": "En línea",
+      "title": "Revisado hoy",
+      "m1": "Resumen",
+      "m2": "Textos y fotos",
+      "m3": "Mensajes",
+      "m4": "Ajustes",
+      "online": [
+        "El sitio está en línea",
+        "Revisado día y noche"
+      ],
+      "backup": [
+        "Copia guardada",
+        "Anoche, 03:00"
+      ],
+      "updates": [
+        "Actualizaciones instaladas",
+        "No tienes que hacer nada"
+      ],
+      "emails": [
+        "Correos entregados",
+        "Las consultas llegan a tu correo"
+      ],
+      "google": [
+        "Visible en Google",
+        "Todas las páginas aparecen"
+      ],
+      "askWho": "Mensaje a Hantari",
+      "ask": "Cerramos el 2 y 3 de enero. ¿Pueden ponerlo?",
+      "reply": "Listo, ya está en el sitio."
+    },
+    "site": {
+      "label": "Un sitio web que toma forma en un ordenador y un móvil",
+      "url": "casa-alba.example",
+      "n1": "Habitaciones",
+      "n2": "Desayuno",
+      "n3": "Cómo llegar",
+      "title": "Por encima de las nubes.",
+      "text": "Seis habitaciones tranquilas a 1.200 m, con desayuno de nuestro huerto.",
+      "btn": "Ver fechas",
+      "f1": "6 habitaciones",
+      "f2": "Todo el año",
+      "done": "Sitio publicado"
+    },
+    "brand": {
+      "label": "Un logo que se construye y una marca en tres direcciones",
+      "letters": "Clara en papel\ny en el móvil",
+      "poster": "Por encima de las nubes.",
+      "role": "Tu anfitriona",
+      "direction": "Dirección {n}"
+    },
+    "search": {
+      "label": "Una casa rural que aparece en una búsqueda y que recomienda un asistente de IA",
+      "tab": "buscar",
+      "query": "casa rural tranquila en la montaña",
+      "biz": "Casa rural Alba",
+      "url": "casa-alba.example",
+      "title": "Habitaciones sobre las nubes",
+      "text": "Seis habitaciones a 1.200 m, desayuno de nuestro huerto y aparcamiento gratis. Reserva directa.",
+      "assistant": "Asistente de IA",
+      "question": "¿Dónde podemos pasar dos noches en la montaña con un perro?",
+      "answer": "tiene seis habitaciones tranquilas, admite perros y acepta reservas en su sitio."
+    }
+  },
+  "zero": {
+    "label": "Un robot pasa de un dibujo de líneas a piezas separadas, se enciende y saluda",
+    "play": "Reproducir la animación",
+    "pause": "Pausar la animación",
+    "s1": {
+      "title": "El aspecto",
+      "i1": "Dirección visual",
+      "i2": "Logo, colores y tipografías",
+      "i3": "Diseño de páginas para móvil y ordenador",
+      "i4": "Ayuda con textos y fotos"
+    },
+    "s2": {
+      "title": "La construcción",
+      "i1": "Código propio, sin plantillas",
+      "i2": "Reservas o pedidos online",
+      "i3": "Correos automáticos",
+      "i4": "Los servicios que ya usas, conectados"
+    },
+    "s3": {
+      "title": "La publicación",
+      "i1": "Dominio y conexión segura",
+      "i2": "Correos con tu propio dominio",
+      "i3": "Los enlaces antiguos llevan a las páginas nuevas",
+      "i4": "Preparado para Google y la búsqueda con IA"
+    },
+    "s4": {
+      "title": "El cuidado",
+      "i1": "Hosting rápido",
+      "i2": "Copias de seguridad y actualizaciones",
+      "i3": "Cambios cuando los necesites",
+      "i4": "Una sola persona a quien escribir"
+    },
+    "cards": {
+      "font": "Letras con carácter",
+      "b1": "Reservas",
+      "b2": "Correos",
+      "b3": "Pagos",
+      "domain": "tuempresa.com",
+      "online": "En línea",
+      "result": "Tu empresa, fácil de encontrar",
+      "resultText": "Qué haces, dónde estás y cómo contactarte, claro para personas, Google y asistentes de IA.",
+      "c1": "Copia de seguridad de anoche",
+      "c2": "Actualizaciones de seguridad instaladas",
+      "c3": "Sitio en línea",
+      "ask": "¿Pueden poner nuestro nuevo horario?",
+      "reply": "Listo, ya está en el sitio."
+    }
+  },
+  "refresh": {
+    "before": "2009",
+    "after": "Hoy",
+    "label": "Compara el sitio antiguo con el nuevo",
+    "old": {
+      "tag": "Robots industriales y sistemas de automatización",
+      "contact": "Tel./Fax: 0000-000.000",
+      "m1": "INICIO",
+      "m2": "EMPRESA",
+      "m3": "PRODUCTOS",
+      "m4": "DESCARGAS",
+      "m5": "GALERÍA",
+      "m6": "CONTACTO",
+      "cat": "Categorías",
+      "c1": "Soldadura",
+      "c2": "Paletizado",
+      "c3": "Repuestos",
+      "c4": "Controladores",
+      "c5": "Segunda mano",
+      "login": "Acceso clientes",
+      "title": "¡Bienvenidos a nuestra web!",
+      "text": "Nuestra empresa está especializada en la venta, instalación y servicio de robots industriales para diversas aplicaciones. Ofrecemos soluciones completas con los más altos estándares de calidad, para todo tipo de industria. Para un presupuesto contáctenos por teléfono o fax.",
+      "more": "leer más...",
+      "r1": "Modelo|Carga|Detalles",
+      "r2": "KV-6 S|6 kg|PDF (14 MB)",
+      "r3": "KV-16 S|16 kg|PDF (22 MB)",
+      "r4": "KV-45 L|45 kg|a consultar",
+      "news": "Noticias",
+      "news1": "Estaremos presentes en la feria industrial, pabellón 3.",
+      "news2": "Nuevo catálogo disponible para descargar.",
+      "visits": "Visitas:",
+      "partners": "Nuestros socios",
+      "partnersText": "Página en construcción. ¡Vuelva pronto!",
+      "foot": "Copyright 2009 Kestrova. Todos los derechos reservados.",
+      "best": "Optimizado para 1024 x 768"
+    },
+    "new": {
+      "m1": "Robots",
+      "m2": "Sectores",
+      "m3": "Soporte",
+      "m4": "Empresa",
+      "cta": "Hablemos",
+      "p1": "Humanoide",
+      "p2": "Brazos",
+      "p3": "Móviles",
+      "p4": "Software",
+      "title": "Trabaja\na tu\nlado.",
+      "text": "K1 levanta, clasifica y transporta, y aprende mirando.",
+      "btn": "Conoce a K1",
+      "s1": "172 cm|de altura",
+      "s2": "15 kg|por brazo",
+      "s3": "8 h|con una carga"
+    }
   }
 }

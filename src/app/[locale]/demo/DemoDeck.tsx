@@ -208,19 +208,19 @@ function Services() {
 /* ── 3 · How we work ───────────────────────────────────── */
 function How() {
   const t = useTranslations("demo");
-  const th = useTranslations("home");
+  const tz = useTranslations("zero");
   return (
     <div className={`flex h-full flex-col justify-center gap-[clamp(28px,7vh,72px)] bg-paper text-ink ${pad}`}>
       <div className="flex flex-col gap-3">
         <p className="eyebrow">{t("howEyebrow")}</p>
         <h2 className="max-w-[900px] font-display text-[clamp(36px,5vw,64px)] leading-[1.04]">{t("howTitle")}</h2>
       </div>
-      <div className="grid gap-8 md:grid-cols-3 md:gap-12">
-        {([1, 2, 3] as const).map((n) => (
+      <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-4 md:gap-8">
+        {([1, 2, 3, 4] as const).map((n) => (
           <div key={n} className="flex flex-col gap-3 border-t-2 border-ink pt-6">
-            <span className="font-mono text-sm uppercase text-graphite">{th(`step${n}Label`)}</span>
-            <span className="font-display text-[clamp(24px,2.6vw,34px)] leading-tight">{th(`step${n}Title`)}</span>
-            <span className="text-[clamp(16px,1.5vw,19px)] leading-relaxed text-graphite">{th(`step${n}Text`)}</span>
+            <span className="font-mono text-sm uppercase text-graphite">0{n}</span>
+            <span className="font-display text-[clamp(24px,2.6vw,34px)] leading-tight">{tz(`s${n}.title`)}</span>
+            <ul className="flex flex-col gap-1.5 text-[clamp(16px,1.4vw,18px)] leading-snug text-graphite">{([1, 2, 3, 4] as const).map((k) => <li key={k}>{tz(`s${n}.i${k}`)}</li>)}</ul>
           </div>
         ))}
       </div>

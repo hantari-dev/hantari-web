@@ -14,19 +14,19 @@ export function generateStaticParams() {
 
 const COPY = {
   ro: {
-    title: "Digitalizăm afaceri, modernizăm software și dăm viață ideilor.",
+    title: "Site-uri, branduri și aplicații care lucrează pentru afacerea ta.",
     line: "Studio de software & AI · Timișoara",
   },
   es: {
-    title: "Digitalizamos negocios, modernizamos software y damos vida a las ideas.",
+    title: "Sitios web, marcas y aplicaciones que trabajan para tu negocio.",
     line: "Estudio de software & IA · Timișoara",
   },
   de: {
-    title: "Wir digitalisieren Unternehmen, modernisieren Software und erwecken Ideen zum Leben.",
+    title: "Websites, Marken und Apps, die für Ihr Unternehmen arbeiten.",
     line: "Studio für Software & KI · Timișoara",
   },
   en: {
-    title: "We digitalise businesses, modernise software and bring ideas to life.",
+    title: "Websites, brands and apps that work for your business.",
     line: "Software & AI studio · Timișoara",
   },
 } as const;

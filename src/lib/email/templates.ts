@@ -1,39 +1,40 @@
 import type { LeadInput } from "../leadSchema";
+import type { FormOption } from "../services";
 import type { CallbackRequest } from "../callback/shared";
 
 type Lang = "en" | "ro" | "es" | "de";
 
-const SERVICE_NAMES: Record<Lang, Record<string, string>> = {
+const SERVICE_NAMES: Record<Lang, Record<FormOption, string>> = {
   en: {
-    apps: "Web & desktop apps",
-    automation: "Automation",
-    ai: "AI solutions",
-    integrations: "Integrations",
-    modernisation: "Modernisation",
+    websites: "Websites & web design",
+    branding: "Branding & visual identity",
+    apps: "Booking & business apps",
+    search: "Google & AI search",
+    ai: "AI & automation",
     unsure: "Not sure yet",
   },
   ro: {
-    apps: "Aplicații web & desktop",
-    automation: "Automatizare",
-    ai: "Soluții AI",
-    integrations: "Integrări",
-    modernisation: "Modernizare",
+    websites: "Site-uri & web design",
+    branding: "Branding & identitate vizuală",
+    apps: "Programări & aplicații",
+    search: "Căutare Google & AI",
+    ai: "AI & automatizare",
     unsure: "Nu știu încă",
   },
   es: {
-    apps: "Aplicaciones web & de escritorio",
-    automation: "Automatización",
-    ai: "Soluciones de IA",
-    integrations: "Integraciones",
-    modernisation: "Modernización",
+    websites: "Sitios y diseño web",
+    branding: "Marca e identidad visual",
+    apps: "Reservas y aplicaciones",
+    search: "Google y búsqueda con IA",
+    ai: "IA y automatización",
     unsure: "Todavía no lo sé",
   },
   de: {
-    apps: "Web- & Desktop-Apps",
-    automation: "Automatisierung",
-    ai: "KI-Lösungen",
-    integrations: "Integrationen",
-    modernisation: "Modernisierung",
+    websites: "Websites & Webdesign",
+    branding: "Branding & visuelle Identität",
+    apps: "Buchungen & Apps",
+    search: "Google & KI-Suche",
+    ai: "KI & Automatisierung",
     unsure: "Noch nicht sicher",
   },
 };

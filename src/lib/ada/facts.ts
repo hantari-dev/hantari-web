@@ -5,7 +5,7 @@
  */
 export const ADA_FACTS = `
 # Hantari
-- A small web design and software studio from Timișoara, Romania, working remotely with clients anywhere in the world.
+- A small studio for websites, brands and apps from Timișoara, Romania, working remotely with clients anywhere in the world.
 - For everyone with a real need or an idea: small businesses, practices, organisations, NGOs, artists, private people. A simple blog is as welcome as a business app.
 - Founded by Ben, who builds the projects. Clients talk directly to him.
 - Email: hello@hantari.ro. Instagram and X: @hantari_ro.
@@ -13,15 +13,32 @@ export const ADA_FACTS = `
 - Ben speaks English, Romanian, Spanish and French on calls. People can write in German and get a written answer in German.
 - Contracts, invoices, payment steps and company details: Ben explains these personally. Don't describe Hantari's legal form.
 
+# The five services (each has its own page on this website)
+1. Websites & web design. 2. Branding & visual identity. 3. Booking & business apps. 4. Google & AI search. 5. AI & automation.
+- A client can start with one and add others later. Hantari can also cover everything from start to finish: the look, the build, going online, and hosting and care.
+
 # Websites and web apps (the main offer)
+- Custom code, not a ready-made theme.
 - Presentation websites, blogs, online booking, customer portals, admin panels, internal tools, online shops, and first versions of new products. Desktop apps for Windows when needed.
 - Every website works on phone and computer. Several languages are possible.
 - Online booking: customers see free times, pick one and get a confirmation and reminders by email. The owner manages appointments in an admin panel, on phone or computer. SMS notifications and online payments can be added where needed.
 - An admin panel lets the owner change content or manage requests without technical knowledge.
 - Domain, hosting, security certificate and backups can be set up by Hantari.
-- Google and SEO: the basics are part of every website, which means good speed, clear page titles and descriptions, and a layout that works on phones. Nobody can promise a position on Google, and Hantari doesn't offer ongoing SEO campaigns.
+- The basics for Google are part of every website: good speed, clear page titles and descriptions, and a layout that works on phones.
+
+# Branding & visual identity
+- Logo, colours, fonts and photo style that belong together.
+- How it runs: a short talk, examples the client likes and doesn't like, two different directions to compare, refining the chosen one, then handover of all files.
+- The client gets a logo for screen and print, colours and fonts, photo style with examples, a one-page style guide, templates for social media posts, a business card and an email signature.
+- It can be ordered on its own or together with a website.
+
+# Google & AI search
+- For businesses that want to be found on Google, on the map and by AI assistants. Works for new websites and existing ones.
+- Includes a short report on what to improve first, clear pages that answer customers' questions, page titles and descriptions, data that search engines and AI assistants can read, the Google Business Profile, and Google Search Console, where the owner sees which searches bring visitors.
+- Nobody can promise a position on Google or a mention by an AI assistant. Hantari doesn't run ads or ongoing monthly SEO campaigns.
 
 # Existing websites and software
+- Old, slow WordPress websites are a typical case: the content and the web address stay, old links lead to the new pages, and the rest is rebuilt in custom code.
 - Hantari looks at what exists, keeps what works, and rebuilds or modernises it, also when someone else built it. Data is moved safely, and the business keeps running meanwhile.
 - Small repairs on websites built by others are not what Hantari focuses on.
 - Excel or Access files that have grown too big can become a proper app.
@@ -38,7 +55,6 @@ export const ADA_FACTS = `
 
 # Extras Hantari can help with
 - Texts for the website and translations.
-- A logo, colours and fonts for people who don't have them yet.
 - Images for launching on social media.
 - An email address at the client's own domain.
 
@@ -53,7 +69,7 @@ export const ADA_FACTS = `
 # What the price depends on
 - What the website or app has to do: a few pages, or also booking, payments, an admin panel, AI or connections to other tools.
 - How many pages and languages, and whether texts, logo or images are needed.
-- For modernisation, what already exists.
+- For an existing website or app, what is already there.
 
 # Projects to mention (pick the one closest to what the visitor needs)
 - Lacta (lacta.ro), for a lactation consultant: website in two languages with online booking, an AI chat assistant and a free guide.

@@ -11,6 +11,67 @@
  *
  */
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { useLocale } from "next-intl";
+
+/* ─────────────── texts: written in Romanian, shown in the visitor's language [en, es, de] ─────────────── */
+
+const TEXTS: Record<string, [string, string, string]> = {
+  "PASUL 2 DIN 3": ["STEP 2 OF 3", "PASO 2 DE 3", "SCHRITT 2 VON 3"],
+  "Alege ziua consultației": ["Choose a day for your visit", "Elige el día de la consulta", "Tag für den Termin wählen"],
+  "Asistent Lacta": ["Lacta assistant", "Asistente Lacta", "Lacta-Assistent"],
+  "Bună! Cu ce te pot ajuta azi?": ["Hi! How can I help you today?", "¡Hola! ¿En qué te ayudo hoy?", "Hallo! Wie kann ich helfen?"],
+  "Când pot programa o consultație?": ["When can I book a consultation?", "¿Cuándo puedo reservar una consulta?", "Wann ist ein Termin frei?"],
+  "Joi la 11:30 e liber. Îl rezerv?": ["Thursday at 11:30 is free. Shall I book it?", "El jueves a las 11:30 hay sitio. ¿Lo reservo?", "Donnerstag, 11:30 ist frei. Soll ich buchen?"],
+  "Mai puțină muncă manuală.": ["Less manual work.", "Menos trabajo manual.", "Weniger Handarbeit."],
+  "Mai mult timp pentru clienți.": ["More time for customers.", "Más tiempo para tus clientes.", "Mehr Zeit für Kunden."],
+  "Comenzi": ["Orders", "Pedidos", "Bestellungen"],
+  "Venit": ["Revenue", "Ingresos", "Umsatz"],
+  "Timp economisit": ["Time saved", "Tiempo ahorrado", "Zeit gespart"],
+  "AGENT VOCAL AI": ["AI VOICE AGENT", "AGENTE DE VOZ IA", "KI-SPRACHAGENT"],
+  "Apel în curs · 02:14": ["On a call · 02:14", "En llamada · 02:14", "Im Gespräch · 02:14"],
+  "„Da, am notat programarea pentru joi.”": ["“Yes, you’re booked in for Thursday.”", "«Sí, le he apuntado la cita del jueves».", "„Ja, Ihr Termin am Donnerstag steht.“"],
+  "Facturi": ["Invoices", "Facturas", "Rechnungen"],
+  "Calendar": ["Calendar", "Calendario", "Kalender"],
+  "AUTOMATIZARE": ["AUTOMATION", "AUTOMATIZACIÓN", "AUTOMATISIERUNG"],
+  "Formular nou primit": ["New form received", "Formulario recibido", "Neues Formular erhalten"],
+  "AI clasifică cererea": ["AI sorts the request", "La IA clasifica la solicitud", "KI ordnet die Anfrage ein"],
+  "Ofertă trimisă pe email": ["Quote sent by email", "Presupuesto enviado por email", "Angebot per E-Mail gesendet"],
+  "Client adăugat în CRM": ["Customer added to CRM", "Cliente añadido al CRM", "Kunde im CRM angelegt"],
+  "rezerva": ["book", "reservar", "buchen"],
+  "  // verifică disponibilitatea": ["  // check availability", "  // comprueba disponibilidad", "  // Verfügbarkeit prüfen"],
+  "liber = ": ["free = ", "libre = ", "frei = "],
+  "(!liber) ": ["(!free) ", "(!libre) ", "(!frei) "],
+  "'ocupat'": ["'taken'", "'ocupado'", "'belegt'"],
+  ".confirmare(slot)": [".confirm(slot)", ".confirmar(slot)", ".bestaetigen(slot)"],
+  "'confirmat'": ["'confirmed'", "'confirmado'", "'bestaetigt'"],
+  "api/programari.ts": ["api/bookings.ts", "api/reservas.ts", "api/termine.ts"],
+  "Programări azi": ["Bookings today", "Citas de hoy", "Termine heute"],
+  "Joi · 6 clienți": ["Thursday · 6 customers", "Jueves · 6 clientes", "Donnerstag · 6 Kunden"],
+  "Gestiune v2.3": ["Inventory v2.3", "Gestión v2.3", "Lager v2.3"],
+  "ÎNAINTE": ["BEFORE", "ANTES", "VORHER"],
+  "DUPĂ": ["AFTER", "DESPUÉS", "NACHHER"],
+  "Stocuri": ["Stock", "Inventario", "Lager"],
+  "Service Auto · bot": ["Car service · bot", "Taller · bot", "Werkstatt · Bot"],
+  "răspunde 24/7": ["answers 24/7", "responde 24/7", "antwortet 24/7"],
+  "Aveți loc mâine pentru revizie?": ["Any space tomorrow for a service?", "¿Tienen sitio mañana para una revisión?", "Ist morgen ein Service möglich?"],
+  "Da 🙂 la 9:00 sau 13:00. Pe care o preferi?": ["Yes 🙂 at 9:00 or 13:00. Which do you prefer?", "Sí 🙂 a las 9:00 o a las 13:00. ¿Cuál prefieres?", "Ja 🙂 um 9:00 oder 13:00. Was passt besser?"],
+  "De făcut": ["To do", "Pendiente", "Offen"],
+  "În lucru": ["In progress", "En curso", "In Arbeit"],
+  "Gata": ["Done", "Hecho", "Fertig"],
+  "Plată primită": ["Payment received", "Pago recibido", "Zahlung erhalten"],
+  "Factura #2041 · 1.250 lei": ["Invoice #2041 · €250", "Factura #2041 · 250 €", "Rechnung #2041 · 250 €"],
+  "Raport trimis": ["Report sent", "Informe enviado", "Bericht gesendet"],
+  "Luni, 08:00 · automat": ["Monday, 08:00 · automatic", "Lunes, 08:00 · automático", "Montag, 08:00 · automatisch"],
+  "Programare confirmată": ["Booking confirmed", "Cita confirmada", "Termin bestätigt"],
+  "Joi, 11:30 · email trimis": ["Thursday, 11:30 · email sent", "Jueves, 11:30 · email enviado", "Donnerstag, 11:30 · E-Mail gesendet"],
+  "Cerere nouă": ["New enquiry", "Nueva consulta", "Neue Anfrage"],
+  "Formular site · acum 2 min": ["Website form · 2 min ago", "Formulario web · hace 2 min", "Website-Formular · vor 2 Min."],
+};
+
+function T({ children }: { children: string }) {
+  const i = ["en", "es", "de"].indexOf(useLocale());
+  return TEXTS[children]?.[i] ?? children;
+}
 
 /* ─────────────── mini UI building blocks (drawn at a 900 × 900 px design size) ─────────────── */
 
@@ -25,7 +86,7 @@ function Browser({ url, children, dark = false, w, h }: { url: string; children:
     <div className="hm-win" style={{ width: w, height: h, background: dark ? "#10131C" : "#FFFFFF" }}>
       <div className="hm-bar" style={{ background: dark ? "#1A1E2A" : "#F1EFEA" }}>
         <i style={{ background: "#E8695E" }} /><i style={{ background: "#E9B949" }} /><i style={{ background: "#5DBB63" }} />
-        <span style={{ background: dark ? "#252A38" : "#FFFFFF", color: dark ? "#8C93A8" : "#7A7C80" }}>{url}</span>
+        <span style={{ background: dark ? "#252A38" : "#FFFFFF", color: dark ? "#8C93A8" : "#7A7C80" }}><T>{url}</T></span>
       </div>
       <div style={{ position: "relative", height: h - 22, overflow: "hidden" }}>{children}</div>
     </div>
@@ -53,9 +114,9 @@ const LactaBooking = () => (
     <div style={{ background: "#FDF1E8", height: "100%", padding: "12px 14px", fontFamily: SANS }}>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <b style={{ fontFamily: SERIF, fontSize: 15, color: "#BD5B83", fontStyle: "italic" }}>Lacta</b>
-        <span style={{ fontSize: 7, color: "#9A6B7E", letterSpacing: ".12em" }}>PASUL 2 DIN 3</span>
+        <span style={{ fontSize: 7, color: "#9A6B7E", letterSpacing: ".12em" }}><T>{"PASUL 2 DIN 3"}</T></span>
       </div>
-      <div style={{ fontSize: 12, fontWeight: 600, color: "#4A2A38", marginTop: 8 }}>Alege ziua consultației</div>
+      <div style={{ fontSize: 12, fontWeight: 600, color: "#4A2A38", marginTop: 8 }}><T>{"Alege ziua consultației"}</T></div>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(7,1fr)", gap: 4, marginTop: 8 }}>
         {Array.from({ length: 21 }, (_, i) => (
           <div key={i} className={i === 10 ? "hm-pick" : undefined}
@@ -77,11 +138,11 @@ const LactaChat = () => (
     <div style={{ padding: "26px 10px 0", fontFamily: SANS }}>
       <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
         <span style={{ width: 18, height: 18, borderRadius: 9, background: "linear-gradient(135deg,#BD5B83,#D9956B)" }} />
-        <div><div style={{ fontSize: 8.5, fontWeight: 600, color: "#4A2A38" }}>Asistent Lacta</div><div style={{ fontSize: 6.5, color: "#5DBB63" }}>● online</div></div>
+        <div><div style={{ fontSize: 8.5, fontWeight: 600, color: "#4A2A38" }}><T>{"Asistent Lacta"}</T></div><div style={{ fontSize: 6.5, color: "#5DBB63" }}>● online</div></div>
       </div>
-      <div className="hm-bub" style={{ marginTop: 12, background: "#F3E3EA", color: "#4A2A38", borderRadius: "10px 10px 10px 3px" }}>Bună! Cu ce te pot ajuta azi?</div>
-      <div className="hm-bub" style={{ marginLeft: "auto", background: "#BD5B83", color: "#fff", borderRadius: "10px 10px 3px 10px" }}>Când pot programa o consultație?</div>
-      <div className="hm-bub" style={{ background: "#F3E3EA", color: "#4A2A38", borderRadius: "10px 10px 10px 3px" }}>Joi la 11:30 e liber. Îl rezerv?</div>
+      <div className="hm-bub" style={{ marginTop: 12, background: "#F3E3EA", color: "#4A2A38", borderRadius: "10px 10px 10px 3px" }}><T>{"Bună! Cu ce te pot ajuta azi?"}</T></div>
+      <div className="hm-bub" style={{ marginLeft: "auto", background: "#BD5B83", color: "#fff", borderRadius: "10px 10px 3px 10px" }}><T>{"Când pot programa o consultație?"}</T></div>
+      <div className="hm-bub" style={{ background: "#F3E3EA", color: "#4A2A38", borderRadius: "10px 10px 10px 3px" }}><T>{"Joi la 11:30 e liber. Îl rezerv?"}</T></div>
       <div className="hm-typing"><i /><i /><i /></div>
     </div>
   </Phone>
@@ -113,7 +174,7 @@ const HantariSite = () => (
   <Browser url="hantari.ro" w={300} h={190}>
     <div style={{ height: "100%", background: "linear-gradient(180deg,#0B1122 0%,#1B2A55 40%,#3F5596 62%,#7F8BDA 84%,#DDE2FF 100%)", position: "relative", fontFamily: SERIF, textAlign: "center", color: "#F4F2ED" }}>
       <div style={{ fontFamily: MONO, fontSize: 6, letterSpacing: ".25em", paddingTop: 30, opacity: 0.8 }}>SOFTWARE &amp; AI</div>
-      <div style={{ fontSize: 16, lineHeight: 1.08, marginTop: 6 }}>Mai puțină muncă manuală.<br />Mai mult timp pentru clienți.</div>
+      <div style={{ fontSize: 16, lineHeight: 1.08, marginTop: 6 }}><T>{"Mai puțină muncă manuală."}</T><br /><T>{"Mai mult timp pentru clienți."}</T></div>
       <svg viewBox="0 0 300 70" style={{ position: "absolute", left: 0, bottom: 0, width: "100%" }} preserveAspectRatio="none">
         <path d="M0 40L40 22L80 34L130 12L170 30L220 10L260 26L300 18V70H0Z" fill="#3A416E" opacity=".8" />
         <path d="M0 55L50 36L100 50L150 30L200 48L250 34L300 46V70H0Z" fill="#20274A" />
@@ -131,7 +192,7 @@ const Dashboard = () => (
         <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 6 }}>
           {[["Comenzi", "1.284", "+12%"], ["Venit", "86.4k", "+8%"], ["Timp economisit", "41 h", "AI"]].map(([k, v, d]) => (
             <div key={k} style={{ border: "1px solid #ECE9E2", borderRadius: 6, padding: 6 }}>
-              <div style={{ fontSize: 6, color: "#8A8C90" }}>{k}</div>
+              <div style={{ fontSize: 6, color: "#8A8C90" }}><T>{k}</T></div>
               <div style={{ fontSize: 12, fontWeight: 600, color: ink, marginTop: 2 }}>{v}</div>
               <div style={{ fontSize: 6, color: "#3C9A5F" }}>{d}</div>
             </div>
@@ -150,13 +211,13 @@ const Dashboard = () => (
 // AI voice agent
 const Voice = () => (
   <div className="hm-card" style={{ width: 210, height: 210, background: "radial-gradient(circle at 50% 38%,#24356F 0%,#10162B 62%)", color: "#F4F2ED", fontFamily: SANS, textAlign: "center", padding: 16 }}>
-    <div style={{ fontSize: 7, letterSpacing: ".22em", color: "#8FA6F0" }}>AGENT VOCAL AI</div>
+    <div style={{ fontSize: 7, letterSpacing: ".22em", color: "#8FA6F0" }}><T>{"AGENT VOCAL AI"}</T></div>
     <div className="hm-orb" />
     <div style={{ display: "flex", gap: 3, justifyContent: "center", alignItems: "center", height: 28, marginTop: 6 }}>
       {Array.from({ length: 17 }, (_, i) => <i key={i} className="hm-wave" style={{ animationDelay: `${(i * 0.13) % 1}s` }} />)}
     </div>
-    <div style={{ fontSize: 9, marginTop: 8 }}>Apel în curs · 02:14</div>
-    <div style={{ fontSize: 7, color: "#9FA7BF", marginTop: 3 }}>„Da, am notat programarea pentru joi.”</div>
+    <div style={{ fontSize: 9, marginTop: 8 }}><T>{"Apel în curs · 02:14"}</T></div>
+    <div style={{ fontSize: 7, color: "#9FA7BF", marginTop: 3 }}><T>{"„Da, am notat programarea pentru joi.”"}</T></div>
   </div>
 );
 
@@ -177,7 +238,7 @@ const Integrations = () => {
         <svg viewBox="0 0 66 76" width="22"><path d={MARK_PATH} fill="#F4F2ED" /></svg>
       </div>
       {nodes.map(([x, y, t]) => (
-        <span key={t} style={{ position: "absolute", left: x, top: y, transform: "translate(-50%,-50%)", fontSize: 8, fontWeight: 600, color: ink, background: "#fff", border: "1px solid #E4E1DA", borderRadius: 8, padding: "5px 8px", boxShadow: "0 2px 6px rgba(0,0,0,.05)" }}>{t}</span>
+        <span key={t} style={{ position: "absolute", left: x, top: y, transform: "translate(-50%,-50%)", fontSize: 8, fontWeight: 600, color: ink, background: "#fff", border: "1px solid #E4E1DA", borderRadius: 8, padding: "5px 8px", boxShadow: "0 2px 6px rgba(0,0,0,.05)" }}><T>{t}</T></span>
       ))}
     </div>
   );
@@ -186,13 +247,13 @@ const Integrations = () => {
 // Automation flow
 const Automation = () => (
   <div className="hm-card" style={{ width: 230, height: 220, background: "#FFFFFF", fontFamily: SANS, padding: 14 }}>
-    <div style={{ fontSize: 7, letterSpacing: ".2em", color: "#8A8C90" }}>AUTOMATIZARE</div>
+    <div style={{ fontSize: 7, letterSpacing: ".2em", color: "#8A8C90" }}><T>{"AUTOMATIZARE"}</T></div>
     {[["Formular nou primit", "#E9EEFC"], ["AI clasifică cererea", "#EEE7FB"], ["Ofertă trimisă pe email", "#E7F5EC"], ["Client adăugat în CRM", "#FDF1E8"]].map(([t, c], i) => (
       <div key={t}>
         {i > 0 && <div style={{ width: 2, height: 10, background: "#E4E1DA", marginLeft: 13 }} />}
         <div style={{ display: "flex", alignItems: "center", gap: 8, marginTop: i ? 0 : 10, background: c, borderRadius: 8, padding: "7px 8px" }}>
           <span className="hm-check" style={{ animationDelay: `${i * 0.9}s` }}>✓</span>
-          <span style={{ fontSize: 8.5, color: ink, fontWeight: 500 }}>{t}</span>
+          <span style={{ fontSize: 8.5, color: ink, fontWeight: 500 }}><T>{t}</T></span>
         </div>
       </div>
     ))}
@@ -212,7 +273,7 @@ const Code = () => (
         [["#8FA6F0", "  return "], ["#9BD89F", "'confirmat'"]],
         [["#C9D1E8", "}"]],
       ].map((ln, i) => (
-        <div key={i}><span style={{ color: "#4A5270", marginRight: 10 }}>{i + 1}</span>{ln.map(([c, t], j) => <span key={j} style={{ color: c }}>{t}</span>)}{i === 5 && <span className="hm-caret" />}</div>
+        <div key={i}><span style={{ color: "#4A5270", marginRight: 10 }}>{i + 1}</span>{ln.map(([c, t], j) => <span key={j} style={{ color: c }}><T>{t}</T></span>)}{i === 5 && <span className="hm-caret" />}</div>
       ))}
     </div>
   </Browser>
@@ -222,8 +283,8 @@ const Code = () => (
 const AppList = () => (
   <Phone>
     <div style={{ padding: "26px 10px 0", fontFamily: SANS }}>
-      <div style={{ fontSize: 11, fontWeight: 600, color: ink }}>Programări azi</div>
-      <div style={{ fontSize: 7, color: "#8A8C90", marginTop: 2 }}>Joi · 6 clienți</div>
+      <div style={{ fontSize: 11, fontWeight: 600, color: ink }}><T>{"Programări azi"}</T></div>
+      <div style={{ fontSize: 7, color: "#8A8C90", marginTop: 2 }}><T>{"Joi · 6 clienți"}</T></div>
       {[["09:00", "Ana M.", signal], ["10:30", "Radu P.", "#0E8A7E"], ["12:00", "Ioana T.", "#5DBB63"], ["14:30", "Mihai C.", signal], ["16:00", "Elena V.", "#BD5B83"]].map(([h, n, c]) => (
         <div key={h} style={{ display: "flex", alignItems: "center", gap: 7, marginTop: 8, padding: 6, borderRadius: 8, background: "#F7F6F2" }}>
           <span style={{ width: 4, height: 20, borderRadius: 2, background: c }} />
@@ -238,19 +299,19 @@ const AppList = () => (
 const Modern = () => (
   <div className="hm-card" style={{ width: 300, height: 170, display: "grid", gridTemplateColumns: "1fr 1fr", fontFamily: SANS, overflow: "hidden" }}>
     <div style={{ background: "#D4D0C8", padding: 8, fontFamily: "Tahoma, Verdana, sans-serif" }}>
-      <div style={{ background: "#0A246A", color: "#fff", fontSize: 7, padding: "2px 4px" }}>Gestiune v2.3</div>
+      <div style={{ background: "#0A246A", color: "#fff", fontSize: 7, padding: "2px 4px" }}><T>{"Gestiune v2.3"}</T></div>
       {Array.from({ length: 7 }, (_, i) => <div key={i} style={{ display: "flex", gap: 2, marginTop: 3 }}>{[30, 22, 26].map((w, j) => <span key={j} style={{ width: w, height: 8, background: "#fff", border: "1px solid #808080" }} />)}</div>)}
-      <div style={{ fontSize: 6, color: "#444", marginTop: 6 }}>ÎNAINTE</div>
+      <div style={{ fontSize: 6, color: "#444", marginTop: 6 }}><T>{"ÎNAINTE"}</T></div>
     </div>
     <div style={{ background: "#FFFFFF", padding: 10 }}>
-      <div style={{ fontSize: 9, fontWeight: 600, color: ink }}>Stocuri</div>
+      <div style={{ fontSize: 9, fontWeight: 600, color: ink }}><T>{"Stocuri"}</T></div>
       {[78, 54, 91, 36].map((v, i) => (
         <div key={i} style={{ marginTop: 8 }}>
           <Line w="50%" h={4} mt={0} />
           <div style={{ height: 5, borderRadius: 3, background: "#EEF1FB", marginTop: 3 }}><div className="hm-grow" style={{ width: `${v}%`, height: "100%", borderRadius: 3, background: i === 3 ? "#E0485A" : signal, animationDelay: `${i * 0.2}s` }} /></div>
         </div>
       ))}
-      <div style={{ fontSize: 6, color: signal, marginTop: 8 }}>DUPĂ</div>
+      <div style={{ fontSize: 6, color: signal, marginTop: 8 }}><T>{"DUPĂ"}</T></div>
     </div>
   </div>
 );
@@ -258,10 +319,10 @@ const Modern = () => (
 // Messaging bot
 const Bot = () => (
   <div className="hm-card" style={{ width: 210, height: 190, background: "#ECE5DD", fontFamily: SANS, padding: 0 }}>
-    <div style={{ background: "#1F6F5C", color: "#fff", fontSize: 8.5, padding: "8px 10px", fontWeight: 600 }}>Service Auto · bot<div style={{ fontSize: 6.5, fontWeight: 400, opacity: 0.8 }}>răspunde 24/7</div></div>
+    <div style={{ background: "#1F6F5C", color: "#fff", fontSize: 8.5, padding: "8px 10px", fontWeight: 600 }}><T>{"Service Auto · bot"}</T><div style={{ fontSize: 6.5, fontWeight: 400, opacity: 0.8 }}><T>{"răspunde 24/7"}</T></div></div>
     <div style={{ padding: 8 }}>
-      <div className="hm-bub" style={{ marginLeft: "auto", background: "#DCF8C6", color: ink, borderRadius: 8 }}>Aveți loc mâine pentru revizie?</div>
-      <div className="hm-bub" style={{ background: "#fff", color: ink, borderRadius: 8 }}>Da 🙂 la 9:00 sau 13:00. Pe care o preferi?</div>
+      <div className="hm-bub" style={{ marginLeft: "auto", background: "#DCF8C6", color: ink, borderRadius: 8 }}><T>{"Aveți loc mâine pentru revizie?"}</T></div>
+      <div className="hm-bub" style={{ background: "#fff", color: ink, borderRadius: 8 }}><T>{"Da 🙂 la 9:00 sau 13:00. Pe care o preferi?"}</T></div>
       <div className="hm-bub" style={{ marginLeft: "auto", background: "#DCF8C6", color: ink, borderRadius: 8 }}>13:00</div>
     </div>
   </div>
@@ -271,7 +332,7 @@ const Bot = () => (
 const Toast = ({ title, text, color }: { title: string; text: string; color: string }) => (
   <div className="hm-card" style={{ width: 210, padding: "9px 11px", background: "#FFFFFF", fontFamily: SANS, display: "flex", gap: 9, alignItems: "center" }}>
     <span style={{ width: 22, height: 22, borderRadius: 7, background: color, flex: "none" }} />
-    <div><div style={{ fontSize: 8.5, fontWeight: 600, color: ink }}>{title}</div><div style={{ fontSize: 7, color: "#6B6E73", marginTop: 2 }}>{text}</div></div>
+    <div><div style={{ fontSize: 8.5, fontWeight: 600, color: ink }}><T>{title}</T></div><div style={{ fontSize: 7, color: "#6B6E73", marginTop: 2 }}><T>{text}</T></div></div>
   </div>
 );
 
@@ -281,7 +342,7 @@ const Kanban = () => (
     <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 7, padding: 9, fontFamily: SANS, background: "#F7F6F2", height: "100%" }}>
       {[["De făcut", 3], ["În lucru", 2], ["Gata", 3]].map(([t, n], c) => (
         <div key={t as string}>
-          <div style={{ fontSize: 7, fontWeight: 600, color: "#5B5E63" }}>{t}</div>
+          <div style={{ fontSize: 7, fontWeight: 600, color: "#5B5E63" }}><T>{t as string}</T></div>
           {Array.from({ length: n as number }, (_, i) => (
             <div key={i} style={{ background: "#fff", borderRadius: 5, padding: 6, marginTop: 5, borderLeft: `3px solid ${[signal, "#7B5BD6", "#5DBB63"][c]}` }}><Line w="85%" h={4} mt={0} /><Line w="55%" h={4} mt={4} /></div>
           ))}

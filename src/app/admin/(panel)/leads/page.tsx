@@ -12,7 +12,11 @@ import { NextStep, StatusSelect } from "./LeadFields";
 
 export const metadata: Metadata = { title: "Leads" };
 
-const SERVICES: Record<string, string> = { apps: "Website or web app", automation: "Automation", ai: "AI", integrations: "Integrations", modernisation: "Modernisation", unsure: "Not sure yet" };
+const SERVICES: Record<string, string> = {
+  websites: "Website", branding: "Branding", apps: "Booking or business app", search: "Google & AI search", ai: "AI & automation", unsure: "Not sure yet",
+  // from requests sent before January 2027
+  automation: "Automation", integrations: "Integrations", modernisation: "Modernisation",
+};
 const BUDGETS: Record<string, string> = { unsure: "Not sure yet", small: "Under €5,000", medium: "€5,000 – €15,000", large: "Over €15,000" };
 
 export default async function LeadsPage() {
