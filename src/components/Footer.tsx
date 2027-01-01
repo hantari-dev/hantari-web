@@ -2,13 +2,13 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { SERVICE_IDS, CONTACT_EMAIL, SOCIAL } from "@/lib/services";
+import { Copyright } from "./Copyright";
 import { Wordmark } from "./Logo";
 
 export function Footer() {
   const t = useTranslations("footer");
   const tn = useTranslations("nav");
   const ts = useTranslations("services");
-  const year = new Date().getFullYear();
 
   return (
     <footer className="container-page">
@@ -73,7 +73,7 @@ export function Footer() {
         </div>
         <div className="flex justify-between gap-6 border-t border-hairline pt-6 text-[13px] text-graphite">
           {/* Add the legal entity (name · CUI · Reg. Com.) here once the company is registered. */}
-          <span>{t("rights", { year })}</span>
+          <Copyright builtIn={new Date().getFullYear()} />
           <Link href="/privacy" className="hover:text-ink">{t("privacy")}</Link>
         </div>
       </div>
